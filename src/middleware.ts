@@ -28,7 +28,27 @@ export function middleware(req: NextRequest) {
 }
 
 // Only the paths that can end up proxied: the marketplace, the public API, and
-// single-segment (+ sub-path) handles. Static files and Next internals never.
+// single-segment (+ sub-path) business handles. Static files and Next internals
+// never — and neither do this site's OWN marketing routes, which are statically
+// served (an unknown junk sub-path like /pricing/zzz can still fall through to
+// the app rewrite without the forwarded IP, but only such non-existent URLs do).
+// On Vercel the middleware is metered per
+// invocation and runs ahead of the edge cache, so firing it on every /pricing,
+// /features/* etc. (and their RSC prefetches) was pure cost for no effect. The
+// negative lookahead below lists every dotless top-level marketing segment and
+// anchors each on a segment boundary — `(?:/|$)` — so a genuine business slug
+// like `about-studio` or `forge-labs` is NOT swallowed by the `about`/`for`
+// prefixes and still gets its real IP forwarded. Dotted paths (llms.txt,
+// sitemap.xml, every static asset) are already excluded by `.*\\..*`. A new
+// marketing route that is forgotten here simply keeps today's behaviour
+// (middleware runs) — safe, just unoptimised — so keep this in sync with the
+// top-level folders in src/app. The app reserves all of these as RESERVED_SLUGS,
+// so none can collide with a real business handle.
 export const config = {
-  matcher: ['/agencies/:path*', '/agencies', '/api/public/:path*', '/((?!_next/|api/|.*\\..*).+)'],
+  matcher: [
+    '/agencies/:path*',
+    '/agencies',
+    '/api/public/:path*',
+    '/((?!_next/|api/|(?:about|alternatives|blog|business-management-software|client-management-software|client-portal-for-web-design-clients|compare|contact|cookies|crm-for-freelancers|crm-for-web-development-agency|demo|docs|download|faq|features|for|glossary|help|how-it-works|invoice|opengraph-image|pricing|privacy|project-management-crm|refund|security|templates|terms|time-converter|tools)(?:/|$)|.*\\..*).+)',
+  ],
 }

@@ -122,6 +122,7 @@ export function SiteFooter({ dark = false }: { dark?: boolean }) {
                     <li key={link.href}>
                       <Link
                         href={link.href}
+                        prefetch={false}
                         className={`focus-ember group inline-flex items-center gap-1 rounded transition-colors ${linkCls}`}
                       >
                         {link.label}
@@ -158,12 +159,14 @@ export function SiteFooter({ dark = false }: { dark?: boolean }) {
               <div className={`flex flex-wrap items-center gap-x-4 gap-y-2 ${body}`}>
                 <Link
                   href="/privacy"
+                  prefetch={false}
                   className={`focus-ember rounded transition-colors ${dark ? 'hover:text-orange-400' : 'hover:text-lp-brand'}`}
                 >
                   Privacy Notice
                 </Link>
                 <Link
                   href="/cookies"
+                  prefetch={false}
                   className={`focus-ember rounded transition-colors ${dark ? 'hover:text-orange-400' : 'hover:text-lp-brand'}`}
                 >
                   Cookies
