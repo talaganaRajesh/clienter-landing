@@ -221,7 +221,7 @@ export function StackConverge() {
               <span aria-hidden className="sc-hub-ring" />
               <span aria-hidden className="sc-hub-ring sc-hub-ring--2" />
               <div className="sc-hub-core">
-                <Image src="/logo.png" alt="Clienter" width={46} height={46} className="h-auto w-[46px]" />
+                <Image src="/logo.png" alt="Clienter" width={46} height={46} className="h-auto w-[46px] rounded-xl" />
                 <span className="sc-hub-name">Clienter</span>
               </div>
             </div>
@@ -272,7 +272,7 @@ export function StackConverge() {
 
         {/* hub — white, matching the desktop hub so the orange logo stays legible */}
         <div className="mx-auto flex w-max items-center gap-3 rounded-full border border-lp-line bg-white px-6 py-3.5 text-lp-heading shadow-lp-raise">
-          <Image src="/logo.png" alt="Clienter" width={28} height={28} className="h-7 w-7" />
+          <Image src="/logo.png" alt="Clienter" width={28} height={28} className="h-7 w-7 rounded-lg" />
           <span className="font-display text-lg font-semibold">Clienter</span>
         </div>
 

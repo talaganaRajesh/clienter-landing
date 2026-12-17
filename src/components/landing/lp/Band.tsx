@@ -24,7 +24,7 @@ export function Band({
   id,
 }: {
   children: ReactNode
-  tone?: 'page' | 'tint' | 'brand' | 'brandFlat'
+  tone?: 'page' | 'tint' | 'brand' | 'brandFlat' | 'brandLight'
   className?: string
   innerClassName?: string
   /**
@@ -49,7 +49,9 @@ export function Band({
       ? 'lp-ground text-white'
       : tone === 'brandFlat'
         ? 'lp-ground-flat text-white'
-        : 'bg-lp-tint text-lp-ink'
+        : tone === 'brandLight'
+          ? 'lp-ground-light text-white'
+          : 'bg-lp-tint text-lp-ink'
 
   const pad = bare ? '' : 'py-16 sm:py-24'
 

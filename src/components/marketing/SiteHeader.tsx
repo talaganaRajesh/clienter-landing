@@ -17,7 +17,6 @@ import {
   BadgeCheck,
   Clock,
   FileText,
-  Smartphone,
   Percent,
   Calculator,
   LayoutTemplate,
@@ -76,34 +75,18 @@ const NAV_ICONS: Record<string, ComponentType<{ className?: string }>> = {
  * it scrolls they resolve to solid white. Every other page leaves the prop
  * off and gets the solid treatment the whole way down.
  */
-const APP_BANNER_DISMISSED_KEY = 'clienter-app-banner-dismissed'
-
 export function SiteHeader({ onBrand = false }: { onBrand?: boolean } = {}) {
   const [scrolled, setScrolled] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
   const [openGroup, setOpenGroup] = useState<string | null>(null)
-  const [showAppBanner, setShowAppBanner] = useState(false)
 
   useEffect(() => {
-    // Over the brand hero the header holds its glass state until the visitor
-    // is about halfway through the hero, not on the first nudge of scroll.
     const onScroll = () =>
       setScrolled(window.scrollY > (onBrand ? window.innerHeight * 0.5 : 12))
     onScroll()
     window.addEventListener('scroll', onScroll, { passive: true })
     return () => window.removeEventListener('scroll', onScroll)
   }, [onBrand])
-
-  useEffect(() => {
-    if (localStorage.getItem(APP_BANNER_DISMISSED_KEY) !== '1') {
-      setShowAppBanner(true)
-    }
-  }, [])
-
-  const dismissAppBanner = () => {
-    setShowAppBanner(false)
-    localStorage.setItem(APP_BANNER_DISMISSED_KEY, '1')
-  }
 
   const condensed = scrolled || menuOpen
   // Glass-on-colour only while the hero block is still behind the header.
@@ -118,8 +101,8 @@ export function SiteHeader({ onBrand = false }: { onBrand?: boolean } = {}) {
       ? 'border-white/25 bg-white/15 shadow-[inset_0_1px_0_rgba(255,255,255,0.3)]'
       : 'border-white/60 bg-white/55 shadow-[inset_0_1px_0_rgba(255,255,255,0.6),0_8px_24px_-10px_rgba(67,36,16,0.18)]'
   }`
-  const navItem = `rounded-full px-3.5 py-2 text-sm font-medium transition-colors duration-200 ${
-    overBrand ? 'text-white/85 hover:bg-white/15 hover:text-white' : 'text-lp-copy hover:bg-lp-tint hover:text-lp-heading'
+  const navItem = `nav-glass rounded-full px-3.5 py-2 text-sm font-medium transition-all duration-300 ${
+    overBrand ? 'text-white/85 hover:text-white' : 'text-lp-copy hover:text-lp-heading'
   }`
 
   return (
@@ -131,35 +114,6 @@ export function SiteHeader({ onBrand = false }: { onBrand?: boolean } = {}) {
         onBrand ? 'pt-8 sm:pt-11' : 'pt-4 sm:pt-5'
       }`}
     >
-      {showAppBanner && (
-        <div className="fixed bottom-5 right-5 z-[60] hidden w-[320px] sm:block">
-          <Link
-            href="/download"
-            className="group flex items-center gap-3 rounded-2xl border border-line/80 bg-white/95 p-3.5 pr-10 shadow-[0_18px_50px_-12px_rgba(24,16,8,0.28)] backdrop-blur-md transition-transform duration-200 hover:-translate-y-0.5"
-          >
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-orange-50 text-orange-600">
-              <Smartphone className="h-5 w-5" />
-            </span>
-            <span className="min-w-0 text-left">
-              <span className="block text-[13px] font-semibold leading-tight text-lp-heading">
-                The Clienter mobile app is here
-              </span>
-              <span className="mt-1 inline-flex items-center gap-1 text-xs font-semibold text-lp-brand">
-                Download it now
-                <ArrowRight className="h-3 w-3 transition-transform duration-200 group-hover:translate-x-0.5" />
-              </span>
-            </span>
-          </Link>
-          <button
-            type="button"
-            onClick={dismissAppBanner}
-            aria-label="Dismiss"
-            className="absolute right-2.5 top-2.5 flex h-6 w-6 items-center justify-center rounded-full bg-stone-100 text-stone-500 transition-colors hover:bg-stone-200 hover:text-gray-800"
-          >
-            <X className="h-3.5 w-3.5" />
-          </button>
-        </div>
-      )}
       <nav className="mx-auto flex max-w-[1340px] items-center justify-between gap-3">
         <Link
           href="/"

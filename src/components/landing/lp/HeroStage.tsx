@@ -40,10 +40,13 @@ export function HeroStage({ children }: { children: ReactNode }) {
     const apply = () => {
       const w = el.clientWidth
       const radius = w < 640 ? '1.75rem' : '2.5rem'
-      // How far each side must be clipped in for the ground to sit at 1400px.
-      const startInset = Math.max((w - CONTENT) / 2, FLOOR)
+      // On narrow viewports the content is already narrower than 1400px, so we
+      // use a fixed mobile inset so there is a visible expand on scroll.
+      const mobileFloor = 1
+      const startInset = w < 640 ? 4 : Math.max((w - CONTENT) / 2, FLOOR)
+      const floor = w < 640 ? mobileFloor : FLOOR
       const p = reduce ? 0 : Math.min(Math.max(window.scrollY / DISTANCE, 0), 1)
-      const hx = FLOOR + (startInset - FLOOR) * (1 - p)
+      const hx = floor + (startInset - floor) * (1 - p)
       el.style.clipPath = `inset(0 ${hx}px 0 ${hx}px round ${radius})`
 
       // Pin the top edge: the ground's top follows the scroll so it stays a

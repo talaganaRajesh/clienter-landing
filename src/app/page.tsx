@@ -24,6 +24,7 @@ import {
   Clock,
   HelpCircle,
   Quote,
+  Smartphone,
   type LucideIcon,
 } from 'lucide-react'
 import { signupUrl, PRIMARY_CTA } from '@/lib/cta'
@@ -160,13 +161,14 @@ export default function LandingPage() {
             <Reveal>
               <Link
                 href="/agencies"
-                className="group inline-flex items-center gap-2 rounded-full bg-white/15 py-1.5 pl-1.5 pr-4 text-[13px] font-medium text-white ring-1 ring-inset ring-white/20 backdrop-blur-sm transition-colors duration-200 hover:bg-white/25"
+                className="group inline-flex items-center gap-1.5 rounded-full bg-white/15 py-1.5 pl-1.5 pr-3 text-[11px] font-medium text-white ring-1 ring-inset ring-white/20 backdrop-blur-sm transition-colors duration-200 hover:bg-white/25 sm:gap-2 sm:pr-4 sm:text-[13px]"
               >
-                <span className="inline-flex items-center gap-1 rounded-full bg-white px-2.5 py-1 text-[11px] font-bold text-lp-brand">
+                <span className="inline-flex items-center gap-1 rounded-full bg-white px-2 py-0.5 text-[10px] font-bold text-lp-brand sm:px-2.5 sm:py-1 sm:text-[11px]">
                   <Sparkles className="h-3 w-3" />
                   New
                 </span>
-                Introducing the Marketplace: find verified agencies
+                <span className="sm:hidden">Marketplace: verified agencies</span>
+                <span className="hidden sm:inline">Introducing the Marketplace: find verified agencies</span>
                 <ArrowRight className="h-3.5 w-3.5 -translate-x-0.5 transition-transform duration-200 group-hover:translate-x-0" />
               </Link>
             </Reveal>
@@ -216,8 +218,9 @@ export default function LandingPage() {
 
             {/* Plain CSS fade-in rather than <Reveal>'s IntersectionObserver, so
                 this paints immediately instead of waiting on a scroll check. */}
+            {/* Desktop: static row. Mobile: infinite horizontal marquee. */}
             <div
-              className="animate-fade-in mt-11 flex max-w-4xl flex-wrap items-center justify-center gap-x-7 gap-y-2.5 text-[13px] font-medium text-white/65"
+              className="animate-fade-in mt-11 hidden max-w-4xl flex-wrap items-center justify-center gap-x-7 gap-y-2.5 text-[13px] font-medium text-white/65 sm:flex"
               style={{ animationDelay: '300ms' }}
             >
               {TRUST.map(({ icon: Icon, label }) => (
@@ -226,6 +229,21 @@ export default function LandingPage() {
                   {label}
                 </span>
               ))}
+            </div>
+            <div
+              className="animate-fade-in relative mt-8 overflow-hidden text-[12px] font-medium text-white/65 sm:hidden"
+              style={{ animationDelay: '300ms' }}
+            >
+              <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-6 bg-gradient-to-r from-[var(--hero-ground,#ea580c)] to-transparent" />
+              <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-6 bg-gradient-to-l from-[var(--hero-ground,#ea580c)] to-transparent" />
+              <div className="trust-marquee flex w-max gap-6">
+                {[...TRUST, ...TRUST].map(({ icon: Icon, label }, i) => (
+                  <span key={`${label}-${i}`} className="inline-flex shrink-0 items-center gap-1.5">
+                    <Icon className="h-3.5 w-3.5 text-white/55" />
+                    {label}
+                  </span>
+                ))}
+              </div>
             </div>
           </div>
 
@@ -387,9 +405,10 @@ export default function LandingPage() {
         {/* ───────── Final CTA ─────────
             The page closes on the colour it opened with, so the two ends
             bookend everything between them. */}
-        <Band tone="brandFlat" className="py-4 sm:py-6" bare>
+        <Band tone="brandLight" className="py-4 sm:py-6" bare>
+          <span aria-hidden className="lp-dots-scattered" />
           <span aria-hidden className="lp-dots-on-brand" />
-          <div className="relative z-[2] flex flex-col items-center px-6 py-20 text-center sm:px-12 sm:py-28">
+          <div className="relative z-[2] flex flex-col items-center px-6 py-14 text-center sm:px-12 sm:py-18">
             <Reveal>
               <Eyebrow tone="onBrand" icon={ShieldCheck}>
                 Free plan, no credit card
@@ -439,7 +458,26 @@ export default function LandingPage() {
           </div>
         </Band>
 
-        <div className="h-16 sm:h-24" />
+        {/* ───────── Mobile app banner ───────── */}
+        <Band tone="page" className="pb-4 pt-0 sm:pb-6">
+          <Reveal>
+            <Link
+              href="/download"
+              className="group mx-auto flex max-w-xl items-center gap-4 rounded-2xl border border-lp-line bg-white px-5 py-4 shadow-lp-pill transition-transform duration-200 hover:-translate-y-0.5"
+            >
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-orange-50 text-orange-600">
+                <Smartphone className="h-5 w-5" />
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="text-[14px] font-semibold text-lp-heading">Clienter is now on mobile</span>
+                <span className="mt-0.5 block text-[13px] text-lp-copy">Download the Android app</span>
+              </span>
+              <ArrowRight className="h-4 w-4 flex-none text-lp-muted transition-transform duration-200 group-hover:translate-x-0.5" />
+            </Link>
+          </Reveal>
+        </Band>
+
+        <div className="h-8 sm:h-12" />
       </main>
 
       <SiteFooter />

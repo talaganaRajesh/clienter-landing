@@ -8,11 +8,11 @@ import { signupUrl, PRIMARY_CTA } from '@/lib/cta'
 import { Reveal } from '@/components/landing/Reveal'
 import { Eyebrow, Title, Accent, Lede } from '@/components/landing/lp'
 import { ACTS, CLIENT, SCENES, SLOTS, TOTAL_WEIGHT, VH_PER_WEIGHT, slotRange } from './data'
-import { CROP_DEFAULT, Frame } from './Frame'
+import { CROP_DEFAULT, VIEW_FULL, Frame } from './Frame'
 import { ActDivider } from './ActCard'
 import { Cursor, TapRipple } from './Cursor'
-import { Thread, ThreadMobile } from './Thread'
-import { useBeatOnView, useJourney, useLayoutMode, useReducedMotion, useViewportHeight } from './useJourney'
+import { Thread } from './Thread'
+import { useJourney, useLayoutMode, useReducedMotion, useViewportHeight, type JourneyState } from './useJourney'
 import { LeadDrawer, LeadsBoard } from './scenes/act1'
 import { ClientPage, ConvertForm, PortalInvited } from './scenes/act2'
 import {
@@ -130,24 +130,21 @@ export function ClientJourney() {
             without this a visitor has no idea how much of it there is or
             where it is going. Titles and lines are the acts' own copy, so
             this cannot drift out of step with what it indexes. */}
-        <ol className="mt-14 grid gap-x-6 gap-y-9 sm:grid-cols-2 lg:mt-16 lg:grid-cols-5 lg:gap-x-4">
+        <ol className="mt-10 grid grid-cols-2 gap-x-4 gap-y-6 sm:gap-x-6 sm:gap-y-9 lg:mt-16 lg:grid-cols-5 lg:gap-x-4">
           {ACTS.map((act, i) => (
             <Reveal as="li" key={act.title} delay={i * 80} className="relative">
-              <div className="flex items-center gap-3">
-                <span className="flex h-8 w-8 flex-none items-center justify-center rounded-full bg-lp-brand text-[13px] font-semibold text-white">
+              <div className="flex items-center gap-2 lg:gap-3">
+                <span className="act-num flex h-7 w-7 flex-none items-center justify-center rounded-full text-[13px] font-semibold lg:h-9 lg:w-9 lg:text-[15px]">
                   {i + 1}
                 </span>
-                {/* The connecting rule, drawn between the numerals rather than
-                    behind them — it stops at the last one instead of running
-                    off the edge of the grid. */}
                 {i < ACTS.length - 1 && (
-                  <span aria-hidden className="hidden h-px flex-1 bg-lp-lineStrong/40 lg:block" />
+                  <span aria-hidden className="h-px flex-1 bg-lp-lineStrong/40" />
                 )}
               </div>
-              <h3 className="mt-4 font-display text-[17px] font-semibold tracking-[-0.015em] text-lp-heading">
+              <h3 className="mt-3 font-display text-[15px] font-semibold tracking-[-0.015em] text-lp-heading lg:mt-4 lg:text-[17px]">
                 {act.title}
               </h3>
-              <p className="mt-2 max-w-[34ch] text-[14px] leading-[1.6] text-lp-copy">{act.line}</p>
+              <p className="mt-1.5 text-[13px] leading-[1.5] text-lp-copy lg:mt-2 lg:max-w-[34ch] lg:text-[14px] lg:leading-[1.6]">{act.line}</p>
             </Reveal>
           ))}
         </ol>
@@ -159,8 +156,8 @@ export function ClientJourney() {
           though one screen shows at a time. Only the window is decorative. */}
       <div
         ref={trackRef}
-        className="relative h-0 overflow-hidden lg:h-[var(--journey-track)] lg:overflow-visible"
-        style={{ '--journey-track': trackHeight } as React.CSSProperties}
+        className="relative overflow-visible"
+        style={{ '--journey-track': trackHeight, height: trackHeight } as React.CSSProperties}
       >
         {/* Dropped entirely on a phone once we know it's a phone: a clipped-but-
             present copy would still be read aloud alongside the stacked version
@@ -220,9 +217,12 @@ export function ClientJourney() {
                     this appears for exactly that stretch of the scroll. */}
                 <button
                   type="button"
-                  onClick={() =>
-                    endRef.current?.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' })
-                  }
+                  onClick={() => {
+                    const el = endRef.current
+                    if (!el) return
+                    const y = el.getBoundingClientRect().top + window.scrollY - 80
+                    window.scrollTo({ top: y, behavior: reduced ? 'auto' : 'smooth' })
+                  }}
                   className="absolute bottom-6 right-0 z-30 inline-flex items-center gap-2 rounded-full border border-stone-200/80 bg-white/95 px-4 py-2 text-[13px] font-semibold text-lp-heading shadow-[0_8px_24px_-12px_rgba(28,25,23,0.35)] backdrop-blur transition hover:bg-white hover:text-lp-brand focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lp-brand"
                 >
                   Skip demo
@@ -232,28 +232,22 @@ export function ClientJourney() {
             </div>
           </div>
         )}
-      </div>
 
-      {/* ── The journey · mobile ───────────────────────────────────────── */}
-      {mode !== 'wide' && (
-        <div className="relative lg:hidden">
-          <ThreadMobile />
-          <ol className="py-4">
-            {SCENES.map((s, i) => (
-              <li key={s.id}>
-                {/* An act divider precedes the first scene of each act, so the
-                    five chapters are as legible stacked as they are pinned. */}
-                {(i === 0 || SCENES[i - 1].act !== s.act) && (
-                  <div className="px-4 pb-8 pl-12 pt-10 first:pt-2">
-                    <ActDivider act={s.act} />
-                  </div>
-                )}
-                <MobileScene index={i} reduced={reduced} />
-              </li>
-            ))}
-          </ol>
-        </div>
-      )}
+        {/* ── The journey · mobile (sticky, same as desktop) ─────────────── */}
+        {mode !== 'wide' && (
+          <MobileStickyJourney
+            trackRef={trackRef}
+            endRef={endRef}
+            slot={slot}
+            scene={scene}
+            act={act}
+            intro={intro}
+            beat={beat}
+            reduced={reduced}
+            progress={progress}
+          />
+        )}
+      </div>
 
       {/* ── The resolution beat ────────────────────────────────────────── */}
       <div ref={endRef} className="mx-auto max-w-[1400px] scroll-mt-24 px-5 pb-16 pt-16 sm:px-7 sm:pb-24 sm:pt-24">
@@ -380,60 +374,145 @@ function Rail({
   )
 }
 
-/* ── Mobile ────────────────────────────────────────────────────────────────
-   Not a degraded desktop: a stacked editorial sequence where each scene plays
-   its beat once as it arrives. No pinning and no fake cursor — a tap ripple
-   instead, because a pointer on a touch device is a lie about how the product
-   is used. The frame crops past the app rail so the content is still legible
-   after scaling down.
+/* ── Mobile sticky journey ─────────────────────────────────────────────────
+   Same sticky scroll-driven approach as desktop: one pinned viewport, scenes
+   cross-fade as the user scrolls. Adapted for narrow screens with a cropped
+   frame and compact scene info below the window.
    ────────────────────────────────────────────────────────────────────────── */
-function MobileScene({ index, reduced }: { index: number; reduced: boolean }) {
-  const { ref, beat, seen } = useBeatOnView<HTMLDivElement>(reduced)
-  const s = SCENES[index]
-  const Screen = SCREENS[s.id]
-  const sceneNo = SCENES.slice(0, index + 1).filter((x) => x.act === s.act).length
+function MobileStickyJourney({
+  trackRef,
+  endRef,
+  slot,
+  scene,
+  act,
+  intro,
+  beat,
+  reduced,
+  progress,
+}: {
+  trackRef: React.RefObject<HTMLDivElement>
+  endRef: React.RefObject<HTMLDivElement>
+  slot: number
+  scene: number
+  act: number
+  intro: boolean
+  beat: number
+  reduced: boolean
+  progress: JourneyState['progress']
+}) {
+  const live = SCENES[scene]
+  const introRange = intro ? slotRange(slot) : null
+  const loading = useTransform(
+    progress,
+    introRange ? [introRange[0] + 0.002, introRange[1] * 0.999] : [0, 1],
+    introRange ? [0, 1] : [0, 0],
+    { clamp: true }
+  )
+
+  const sceneCount = SCENES.filter((s) => s.act === act).length
+  const sceneNo = SCENES.slice(0, scene + 1).filter((s) => s.act === act).length
 
   return (
-    <div ref={ref} className="relative pb-12">
-      <div className="pl-12 pr-4">
-        <span
-          aria-hidden
-          className={`absolute left-[0.875rem] top-1.5 h-2.5 w-2.5 rounded-full transition-all duration-700 ${
-            seen ? 'bg-orange-500/80 ring-4 ring-orange-500/12' : 'bg-orange-500/25'
-          }`}
-        />
-        <span className="flex items-baseline gap-2">
-          <span className="font-serif-display text-lg italic leading-none text-orange-600/85">
-            {ACTS[s.act].n}.{sceneNo}
-          </span>
-          <span className="h-px flex-1 bg-line" />
-        </span>
-        <h3 className="mt-3 font-display text-lg font-extrabold leading-tight tracking-tight text-gray-900">
-          {s.title}
-        </h3>
-        <p className="mt-2 text-sm leading-relaxed text-gray-600">{s.line}</p>
-      </div>
+    <div className="absolute inset-0 lg:hidden">
+      {/* The sticky box — takes the full viewport height so the frame is pinned
+          while the scroll track passes through. */}
+      <div className="sticky top-0 z-10 flex h-[100dvh] flex-col justify-center pb-3">
+        {/* Scene info + frame grouped together and vertically centered */}
+        <div className="flex min-h-0 flex-1 flex-col justify-center px-3">
+          {/* Scene info — compact bar above the frame */}
+          <div className="relative min-h-[88px] px-1 pb-3">
+            {SCENES.map((s, i) => {
+              const on = i === scene && !intro
+              return (
+                <div
+                  key={s.id}
+                  className={`absolute inset-x-0 top-0 px-1 transition-all duration-[400ms] ease-[cubic-bezier(0.16,1,0.3,1)] ${
+                    on
+                      ? 'translate-y-0 opacity-100'
+                      : i < scene
+                        ? 'pointer-events-none -translate-y-2 opacity-0'
+                        : 'pointer-events-none translate-y-2 opacity-0'
+                  }`}
+                >
+                  <span className="font-serif-display text-sm italic text-orange-600/85">
+                    Act {ACTS[s.act].n}
+                  </span>
+                  <h3 className="mt-1 font-display text-[15px] font-extrabold leading-tight tracking-tight text-gray-900">
+                    {s.title}
+                  </h3>
+                  <p className="mt-1 text-[12px] leading-snug text-gray-500">{s.line}</p>
+                </div>
+              )
+            })}
+            {/* Act intro overlay */}
+            <div
+              className={`absolute inset-x-0 top-0 px-1 transition-all duration-[400ms] ${
+                intro ? 'translate-y-0 opacity-100' : 'pointer-events-none translate-y-2 opacity-0'
+              }`}
+            >
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-lp-tint px-2.5 py-0.5 text-[11px] font-semibold text-lp-brand ring-1 ring-inset ring-[rgba(194,65,12,0.12)]">
+                <span className="h-1 w-1 rounded-full bg-lp-brandLit" />
+                New chapter
+              </span>
+              <h3 className="mt-2 font-serif-display text-xl font-normal italic leading-tight text-gray-900">
+                {ACTS[act].title}
+              </h3>
+            </div>
+          </div>
 
-      <div className="mt-4 px-3" aria-hidden>
-        <Frame
-          url={s.url}
-          reduced={reduced}
-          view={{
-            x: s.crop?.x ?? CROP_DEFAULT.x,
-            y: s.crop?.y ?? CROP_DEFAULT.y,
-            w: s.crop?.w ?? CROP_DEFAULT.w,
-            h: s.crop?.h ?? CROP_DEFAULT.h,
-          }}
-        >
-          {seen ? (
-            <>
-              <Screen beat={beat} reduced={reduced} />
-              {s.cursor && !reduced && <TapRipple on={beat >= 2} />}
-            </>
-          ) : (
-            <span className="block h-full w-full bg-canvas" />
-          )}
-        </Frame>
+          {/* The frame — full view on mobile so nothing is cropped */}
+          <div aria-hidden>
+          <Frame
+            url={live.url}
+            reduced={reduced}
+            loading={loading}
+            view={VIEW_FULL}
+          >
+            {SCENES.map((s, i) => {
+              if (Math.abs(i - scene) > 1) return null
+              const Screen = SCREENS[s.id]
+              const on = i === scene
+              return (
+                <div
+                  key={s.id}
+                  className={`absolute inset-0 transition-opacity duration-[460ms] ease-[cubic-bezier(0.4,0,0.2,1)] ${
+                    on ? 'opacity-100' : 'opacity-0'
+                  }`}
+                >
+                  <Screen beat={on ? beat : i < scene ? 3 : 0} reduced={reduced} />
+                </div>
+              )
+            })}
+            {live.cursor && !intro && !reduced && <TapRipple on={beat >= 2} />}
+          </Frame>
+          </div>
+        </div>
+
+        {/* Progress bar + skip */}
+        <div className="flex items-center gap-3 px-4 pt-2">
+          <span className="font-display text-[10px] font-bold tabular-nums tracking-[0.14em] text-stone-400">
+            {intro ? `ACT ${ACTS[act].n}` : `${sceneNo}/${sceneCount}`}
+          </span>
+          <span className="relative h-0.5 flex-1 overflow-hidden rounded-full bg-stone-200">
+            <span
+              className="absolute inset-y-0 left-0 bg-orange-500 transition-[width] duration-500 ease-out"
+              style={{ width: `${((slot + 1) / SLOTS.length) * 100}%` }}
+            />
+          </span>
+          <button
+            type="button"
+            onClick={() => {
+              const el = endRef.current
+              if (!el) return
+              const y = el.getBoundingClientRect().top + window.scrollY - 80
+              window.scrollTo({ top: y, behavior: reduced ? 'auto' : 'smooth' })
+            }}
+            className="inline-flex items-center gap-1 text-[11px] font-semibold text-stone-500"
+          >
+            Skip
+            <ChevronsDown className="h-3 w-3" />
+          </button>
+        </div>
       </div>
     </div>
   )

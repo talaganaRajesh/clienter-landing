@@ -49,6 +49,7 @@ import {
   Globe,
   MousePointer2,
   IndianRupee,
+  MoreHorizontal,
   type LucideIcon,
 } from 'lucide-react'
 
@@ -268,7 +269,12 @@ export function DashboardShowcase() {
     <div ref={rootRef} className="relative">
       <TipProvider rootRef={rootRef}>
         <TiltStage>
-          <ShowcaseFrame />
+          <div className="hidden sm:block">
+            <ShowcaseFrame />
+          </div>
+          <div className="sm:hidden">
+            <MobileDashboard />
+          </div>
         </TiltStage>
       </TipProvider>
     </div>
@@ -300,7 +306,7 @@ function TiltStage({ children }: { children: ReactNode }) {
       return
     }
 
-    const MAX_DEG = 26 // laid-back angle at rest
+    const MAX_DEG = 32 // laid-back angle at rest — tilted a bit more
     let raf = 0
     let active = false
 
@@ -309,9 +315,10 @@ function TiltStage({ children }: { children: ReactNode }) {
       const r = outer.getBoundingClientRect()
       const vh = window.innerHeight || 1
       // 1 while the frame is still low in the viewport, 0 once its top edge has
-      // risen to 38% of the viewport height — flat and facing the viewer.
-      const start = vh * 0.9
-      const end = vh * 0.38
+      // risen to 22% of the viewport height — stays tilted longer, only flattens
+      // when the user fully scrolls it into the center of the viewport.
+      const start = vh * 0.95
+      const end = vh * 0.22
       const t = Math.min(Math.max((r.top - end) / (start - end), 0), 1)
       const deg = t * MAX_DEG
       const scale = 0.96 + (1 - t) * 0.04
@@ -1246,6 +1253,184 @@ function TipArrow({ isTop, tone }: { isTop: boolean; tone: 'dark' | 'light' }) {
         tone === 'dark' ? 'bg-espresso' : 'border-b border-r border-stone-200/80 bg-white'
       } ${isTop ? 'bottom-[-4px]' : 'top-[-4px]'}`}
     />
+  )
+}
+
+// ── Mobile dashboard ────────────────────────────────────────────────────────
+
+const MOBILE_NAV: { icon: LucideIcon; label: string; active?: boolean }[] = [
+  { icon: Home, label: 'Dashboard', active: true },
+  { icon: Target, label: 'Leads' },
+  { icon: Users, label: 'Clients' },
+  { icon: FolderKanban, label: 'Projects' },
+  { icon: MoreHorizontal, label: 'More' },
+]
+
+function MobileDashboard() {
+  return (
+    <div className="overflow-hidden rounded-[2rem] border border-stone-200/80 bg-stone-50 shadow-lift-4 ring-1 ring-black/[0.03]">
+      {/* App header */}
+      <div className="flex items-center justify-between border-b border-stone-100 bg-white px-4 py-3">
+        <div className="flex items-center gap-2.5">
+          <span className="flex h-7 w-7 flex-none items-center justify-center overflow-hidden rounded-lg">
+            <Image src="/logo.png" alt="Clienter" width={28} height={28} className="h-full w-full object-contain" />
+          </span>
+          <span className="text-[16px] font-bold tracking-tight text-ink">Clienter</span>
+        </div>
+        <div className="flex items-center gap-3">
+          <Bell className="h-5 w-5 text-stone-500" strokeWidth={1.75} />
+          <span className="flex h-8 w-8 flex-none items-center justify-center overflow-hidden rounded-full ring-1 ring-stone-200/70">
+            <Image src="/webcros-logo.jpg" alt="WEBCROS" width={32} height={32} className="h-full w-full object-cover" />
+          </span>
+        </div>
+      </div>
+
+      {/* Content */}
+      <div className="relative overflow-hidden" style={{ maxHeight: 480 }}>
+        <div className="px-4 pt-4 pb-2">
+          <p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-stone-400">
+            Thursday, December 17
+          </p>
+          <h2 className="mt-1 text-[22px] font-semibold tracking-tight text-ink">Hey, Rajesh</h2>
+        </div>
+
+        <div className="flex items-center gap-2 px-4 pb-3">
+          <button className="flex items-center gap-1.5 rounded-lg border border-stone-200/70 bg-white px-2.5 py-1.5 text-[11px] font-medium text-stone-600 shadow-sm">
+            <Moon className="h-3 w-3" />
+            Dark mode
+          </button>
+          <button className="flex items-center justify-center rounded-lg border border-stone-200/70 bg-white p-1.5 shadow-sm">
+            <LineChart className="h-3.5 w-3.5 text-stone-500" />
+          </button>
+          <button className="flex items-center justify-center rounded-lg border border-stone-200/70 bg-white p-1.5 shadow-sm">
+            <SlidersHorizontal className="h-3.5 w-3.5 text-stone-500" />
+          </button>
+        </div>
+
+        <div className="px-4 pt-2">
+          <div className="mb-2.5 flex items-center gap-2.5">
+            <h3 className="text-[11px] font-semibold uppercase tracking-[0.1em] text-stone-400">This month</h3>
+            <button className="flex items-center gap-1.5 rounded-lg border border-stone-200/70 bg-white px-2 py-1 text-[11px] font-medium text-stone-600 shadow-sm">
+              December 2026
+              <ChevronDown className="h-3 w-3 text-stone-400" />
+            </button>
+          </div>
+
+          <div className="grid grid-cols-2 gap-2">
+            {MONTH_CARDS.map((c) => {
+              const Icon = c.icon
+              return (
+                <div
+                  key={c.label}
+                  className={`relative overflow-hidden rounded-xl border p-3 ${
+                    c.highlight
+                      ? 'border-emerald-200/70 bg-emerald-50/40'
+                      : 'border-stone-200/70 bg-white'
+                  }`}
+                >
+                  {c.highlight && <span className="absolute inset-x-0 top-0 h-0.5 bg-emerald-400/80" />}
+                  <div className="flex items-center justify-between">
+                    <span className="text-[10px] font-semibold uppercase tracking-wide text-stone-400">
+                      {c.label}
+                    </span>
+                    <Icon
+                      className={`h-4 w-4 ${
+                        c.highlight
+                          ? 'text-emerald-500'
+                          : c.accent === 'red'
+                            ? 'text-red-500'
+                            : 'text-stone-400'
+                      }`}
+                      strokeWidth={1.75}
+                    />
+                  </div>
+                  <p
+                    className={`mt-2 text-[20px] font-semibold leading-none tracking-tight tabular-nums ${
+                      c.highlight ? 'text-emerald-700' : c.valueClass || 'text-ink'
+                    }`}
+                  >
+                    {c.value}
+                  </p>
+                  <p className="mt-1.5 text-[10px] leading-snug text-stone-400">{c.sub}</p>
+                </div>
+              )
+            })}
+          </div>
+        </div>
+
+        {/* Revenue trend (compact) */}
+        <div className="mt-3 px-4 pb-4">
+          <div className="rounded-xl border border-stone-200/70 bg-white p-3">
+            <h4 className="text-[13px] font-semibold tracking-tight text-ink">Revenue trend</h4>
+            <p className="text-[10px] text-stone-400">Received, expenses &amp; new revenue</p>
+            <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[9px] text-ink-muted">
+              <span className="flex items-center gap-1">
+                <span className="h-2 w-2 rounded-full" style={{ background: COLORS.revenue }} />
+                Revenue (New)
+              </span>
+              <span className="flex items-center gap-1">
+                <span className="h-2 w-2 rounded-full" style={{ background: COLORS.received }} />
+                Received
+              </span>
+              <span className="flex items-center gap-1">
+                <span className="h-2 w-2 rounded-full" style={{ background: COLORS.expenses }} />
+                Expenses
+              </span>
+            </div>
+            <div className="mt-2 flex items-center gap-1.5 text-[10px] text-stone-400">
+              <Calendar className="h-3 w-3" />
+              July 2026 &ndash; December 2026
+              <ChevronDown className="h-3 w-3" />
+            </div>
+            <MiniTrendChart />
+          </div>
+        </div>
+
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 z-10 h-16 bg-gradient-to-t from-stone-50 via-stone-50/70 to-transparent" />
+      </div>
+
+      {/* Bottom navigation */}
+      <div className="flex items-center justify-around border-t border-stone-200/70 bg-white px-2 py-2.5">
+        {MOBILE_NAV.map((item) => {
+          const Icon = item.icon
+          return (
+            <div
+              key={item.label}
+              className={`flex flex-col items-center gap-0.5 ${
+                item.active ? 'text-orange-600' : 'text-stone-400'
+              }`}
+            >
+              <Icon className="h-5 w-5" strokeWidth={1.75} />
+              <span className={`text-[9px] ${item.active ? 'font-semibold' : 'font-medium'}`}>
+                {item.label}
+              </span>
+            </div>
+          )
+        })}
+      </div>
+    </div>
+  )
+}
+
+function MiniTrendChart() {
+  const W = 300
+  const H = 100
+  const plotH = H - 6
+  const n = TREND_MONTHS.length
+  const yMax = 1000000
+
+  const xAt = (i: number) => (i / (n - 1)) * W
+  const yAt = (v: number) => 6 + plotH - (v / yMax) * plotH
+
+  const pts = (data: readonly number[]) =>
+    data.map((v, i) => [xAt(i), yAt(v)] as [number, number])
+
+  return (
+    <svg viewBox={`0 0 ${W} ${H}`} className="mt-2 h-auto w-full" aria-hidden>
+      <path d={smoothPath(pts(TREND_REVENUE))} fill="none" stroke={COLORS.revenue} strokeWidth={2} strokeLinejoin="round" strokeLinecap="round" />
+      <path d={smoothPath(pts(TREND_RECEIVED))} fill="none" stroke={COLORS.received} strokeWidth={2} strokeLinejoin="round" strokeLinecap="round" />
+      <path d={smoothPath(pts(TREND_EXPENSES))} fill="none" stroke={COLORS.expenses} strokeWidth={2} strokeLinejoin="round" strokeLinecap="round" />
+    </svg>
   )
 }
 
