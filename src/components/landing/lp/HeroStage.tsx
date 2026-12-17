@@ -37,28 +37,36 @@ export function HeroStage({ children }: { children: ReactNode }) {
 
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
+    // On mobile the ground starts at top-0 so its natural offset is 0.
+    // Cache it once so we never need to clear the inline style mid-frame
+    // (that reset-read-set cycle was causing visible flicker).
+    let cachedBase: number | null = null
+
     const apply = () => {
       const w = el.clientWidth
-      const radius = w < 640 ? '1.75rem' : '2.5rem'
-      // On narrow viewports the content is already narrower than 1400px, so we
-      // use a fixed mobile inset so there is a visible expand on scroll.
-      const mobileFloor = 1
-      const startInset = w < 640 ? 4 : Math.max((w - CONTENT) / 2, FLOOR)
-      const floor = w < 640 ? mobileFloor : FLOOR
-      const p = reduce ? 0 : Math.min(Math.max(window.scrollY / DISTANCE, 0), 1)
+      const mobile = w < 640
+      const dist = mobile ? 120 : DISTANCE
+      const p = reduce ? 0 : Math.min(Math.max(window.scrollY / dist, 0), 1)
+      const radius = mobile ? `${1.75 * (1 - p)}rem` : '2.5rem'
+      const startInset = mobile ? 4 : Math.max((w - CONTENT) / 2, FLOOR)
+      const floor = mobile ? 0 : FLOOR
       const hx = floor + (startInset - floor) * (1 - p)
       el.style.clipPath = `inset(0 ${hx}px 0 ${hx}px round ${radius})`
+      if (mobile) el.style.borderRadius = radius
 
-      // Pin the top edge: the ground's top follows the scroll so it stays a
-      // fixed gap below the viewport top (rounded corners and all) instead of
-      // sliding off-screen. Its bottom stays anchored to the section.
-      el.style.top = ''
-      const base = el.offsetTop
+      // Pin the top edge so the ground sticks below the viewport top.
+      // On mobile base is always 0 (top-0); on desktop read it once and cache.
+      if (cachedBase === null) {
+        const prev = el.style.top
+        el.style.top = ''
+        cachedBase = el.offsetTop
+        el.style.top = prev
+      }
+      const base = cachedBase
       const room = (el.parentElement?.clientHeight ?? 0) - base - 160
       const push = reduce ? 0 : Math.min(Math.max(window.scrollY, 0), Math.max(room, 0))
-      // As the ground widens it also grows a little taller: its top edge rises
-      // so the canvas gap above it narrows (never closes) while scrolled.
-      const gap = base - (base - MIN_GAP) * p
+      const minGap = mobile ? 0 : MIN_GAP
+      const gap = base - (base - minGap) * p
       el.style.top = `${base + push - (base - gap)}px`
       el.parentElement?.style.setProperty('--hero-gap', `${gap}px`)
     }
@@ -74,10 +82,11 @@ export function HeroStage({ children }: { children: ReactNode }) {
 
     apply()
     window.addEventListener('scroll', onScroll, { passive: true })
-    window.addEventListener('resize', apply)
+    const onResize = () => { cachedBase = null; apply() }
+    window.addEventListener('resize', onResize)
     return () => {
       window.removeEventListener('scroll', onScroll)
-      window.removeEventListener('resize', apply)
+      window.removeEventListener('resize', onResize)
       if (raf) cancelAnimationFrame(raf)
     }
   }, [])
@@ -140,14 +149,14 @@ export function HeroStage({ children }: { children: ReactNode }) {
   }, [])
 
   return (
-    <section ref={sectionRef} className="relative px-3 pt-3 sm:px-5 sm:pt-5">
+    <section ref={sectionRef} className="relative px-0 pt-0 sm:px-5 sm:pt-5">
       {/* The orange ground — a full-width layer behind the content, clipped
           inward at rest and opening out on scroll, always keeping a small gap
           of canvas on every side. */}
       <div
         ref={groundRef}
         aria-hidden
-        className="lp-ground pointer-events-none absolute bottom-0 left-3 right-3 top-3 overflow-hidden rounded-[1.75rem] text-white will-change-[clip-path] sm:left-5 sm:right-5 sm:top-5 sm:rounded-lp [--hr:1.75rem] sm:[--hr:2.5rem]"
+        className="lp-ground pointer-events-none absolute bottom-0 left-0 right-0 top-0 overflow-hidden rounded-[1.75rem] text-white will-change-[clip-path] sm:left-5 sm:right-5 sm:top-5 sm:rounded-lp [--hr:1.75rem] sm:[--hr:2.5rem]"
         // First paint (SSR, before the effect runs) must already be the inset
         // 1400px width, or the ground flashes full-width then snaps in.
         style={{
@@ -168,8 +177,8 @@ export function HeroStage({ children }: { children: ReactNode }) {
           behind this strip instead of showing over the white gap. Being sticky
           inside the section, it leaves with the hero rather than masking the
           rest of the page. */}
-      <div aria-hidden className="pointer-events-none sticky top-0 z-[3] -mt-3 mb-3 h-0 sm:-mt-5 sm:mb-5">
-        <div className="absolute inset-x-0 top-0 h-[var(--hero-gap,0.75rem)] bg-lp-page sm:h-[var(--hero-gap,1.25rem)]" />
+      <div aria-hidden className="pointer-events-none sticky top-0 z-[3] h-0 sm:-mt-5 sm:mb-5">
+        <div className="absolute inset-x-0 top-0 h-[var(--hero-gap,0px)] bg-lp-page sm:h-[var(--hero-gap,1.25rem)]" />
       </div>
 
       {/* The content column — fixed width, never moves. */}
