@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useEffect, useState, useCallback } from 'react'
 import type { ComponentType } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
@@ -80,6 +80,24 @@ export function SiteHeader({ onBrand = false }: { onBrand?: boolean } = {}) {
   const [menuOpen, setMenuOpen] = useState(false)
   const [openGroup, setOpenGroup] = useState<string | null>(null)
 
+  const clampDropdown = useCallback((groupEl: HTMLDivElement | null) => {
+    if (!groupEl) return
+    const panel = groupEl.querySelector('[data-dropdown]') as HTMLElement | null
+    if (!panel) return
+    panel.style.left = '50%'
+    panel.style.right = ''
+    panel.style.transform = 'translateX(-50%) translateY(0)'
+    const rect = panel.getBoundingClientRect()
+    const pad = 16
+    if (rect.left < pad) {
+      const shift = pad - rect.left
+      panel.style.transform = `translateX(calc(-50% + ${shift}px)) translateY(0)`
+    } else if (rect.right > window.innerWidth - pad) {
+      const shift = rect.right - (window.innerWidth - pad)
+      panel.style.transform = `translateX(calc(-50% - ${shift}px)) translateY(0)`
+    }
+  }, [])
+
   useEffect(() => {
     const onScroll = () =>
       setScrolled(window.scrollY > (onBrand ? window.innerHeight * 0.5 : 12))
@@ -148,7 +166,11 @@ export function SiteHeader({ onBrand = false }: { onBrand?: boolean } = {}) {
                 // stays short instead of a tall two-column list.
                 const xwide = l.children.length > 8
                 return (
-                  <div key={l.label} className="group relative">
+                  <div
+                    key={l.label}
+                    className="group relative"
+                    onMouseEnter={(e) => clampDropdown(e.currentTarget as HTMLDivElement)}
+                  >
                     <button className={`flex items-center gap-1 ${navItem}`}>
                       {l.label}
                       <ChevronDown
@@ -158,39 +180,46 @@ export function SiteHeader({ onBrand = false }: { onBrand?: boolean } = {}) {
                       />
                     </button>
                     <div
-                      className={`invisible absolute top-full mt-2 translate-y-2 opacity-0 transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 ${
+                      data-dropdown
+                      className={`invisible absolute top-full mt-2 opacity-0 transition-[visibility,opacity] duration-200 group-hover:visible group-hover:opacity-100 ${
                         xwide
-                          ? 'left-1/2 w-[min(60rem,calc(100vw-2rem))] -translate-x-1/2 group-hover:translate-x-[-50%]'
+                          ? 'w-[min(60rem,calc(100vw-2rem))]'
                           : wide
-                            ? 'left-1/2 w-[42rem] -translate-x-1/2 group-hover:translate-x-[-50%]'
-                            : 'left-1/2 w-80 -translate-x-1/2 group-hover:translate-x-[-50%]'
+                            ? 'w-[42rem] max-w-[calc(100vw-2rem)]'
+                            : 'w-80'
                       }`}
+                      style={{ left: '50%', transform: 'translateX(-50%)' }}
                     >
                       {/* Invisible hover bridge */}
                       <div className="absolute inset-x-0 -top-4 h-4 bg-transparent" />
-                      <div className="overflow-hidden rounded-3xl border border-stone-200/80 bg-white/95 p-2.5 shadow-[0_24px_60px_-15px_rgba(28,25,23,0.22)] backdrop-blur-xl">
-                        <div className="px-3 pb-2 pt-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-stone-400">
-                          {l.label}
-                        </div>
-                        <div
-                          className={
-                            xwide
-                              ? 'grid grid-cols-3 gap-1'
-                              : wide
-                                ? 'grid grid-cols-2 gap-1'
-                                : 'grid grid-cols-1 gap-1'
-                          }
-                        >
+                      <div className="relative overflow-hidden rounded-3xl border border-amber-200/60 bg-gradient-to-br from-amber-50 via-orange-50 to-amber-50 p-2.5 shadow-[0_24px_60px_-15px_rgba(28,25,23,0.22)]">
+                        {/* Subtle noise texture */}
+                        <div className="pointer-events-none absolute inset-0 rounded-3xl opacity-[0.035]" style={{ backgroundImage: 'url("data:image/svg+xml,%3Csvg width=\'40\' height=\'40\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cfilter id=\'n\'%3E%3CfeTurbulence baseFrequency=\'0.9\' numOctaves=\'4\' stitchTiles=\'stitch\'/%3E%3C/filter%3E%3Crect width=\'100%25\' height=\'100%25\' filter=\'url(%23n)\'/%3E%3C/svg%3E")', backgroundSize: '120px 120px' }} />
+                        <div className="pointer-events-none absolute -right-8 -top-8 h-32 w-32 rounded-full bg-orange-200/20 blur-2xl" />
+                        <div className="pointer-events-none absolute -bottom-6 -left-6 h-24 w-24 rounded-full bg-amber-200/15 blur-2xl" />
+                        <div className="relative">
+                          <div className="px-3 pb-2 pt-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-amber-600/70">
+                            {l.label}
+                          </div>
+                          <div
+                            className={
+                              xwide
+                                ? 'grid grid-cols-3 gap-1'
+                                : wide
+                                  ? 'grid grid-cols-2 gap-1'
+                                  : 'grid grid-cols-1 gap-1'
+                            }
+                          >
                           {l.children.map((child) => {
                             const Icon = NAV_ICONS[child.href]
                             return (
                               <Link
                                 key={child.href}
                                 href={child.href}
-                                className="group/card relative flex items-start gap-3 rounded-2xl p-3 transition-colors duration-150 hover:bg-stone-50"
+                                className="group/card relative flex items-start gap-3 rounded-2xl p-3 transition-colors duration-150 hover:bg-white/60"
                               >
                                 {Icon && (
-                                  <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-stone-200/80 bg-white text-stone-500 shadow-sm transition-all duration-150 group-hover/card:border-orange-200 group-hover/card:bg-orange-50 group-hover/card:text-orange-600">
+                                  <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-amber-200/60 bg-white/80 text-amber-700/60 shadow-sm transition-all duration-150 group-hover/card:border-orange-300 group-hover/card:bg-orange-50 group-hover/card:text-orange-600">
                                     <Icon className="h-[18px] w-[18px]" />
                                   </span>
                                 )}
@@ -208,6 +237,7 @@ export function SiteHeader({ onBrand = false }: { onBrand?: boolean } = {}) {
                               </Link>
                             )
                           })}
+                          </div>
                         </div>
                       </div>
                     </div>
