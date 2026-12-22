@@ -86,9 +86,19 @@ const ClientJourney = dynamic(
 
 export const metadata: Metadata = {
   ...pageMetadata({
-    // 58 characters. Agencies first, because they are the primary ICP and the
-    // page previously read as freelancer-only.
-    title: 'Client Management Software for Agencies & Freelancers',
+    // 55 characters, and it leads with the brand. The previous title —
+    // 'Client Management Software for Agencies & Freelancers' — was 53
+    // characters, so brandedTitle() could not fit ' · Clienter' inside the
+    // 60-character budget and dropped it. The result: the single most
+    // important page for the brand entity was the ONE page on the site whose
+    // title never said "Clienter" — while clienter.ai, a different company,
+    // outranks us for the bare brand token in the US (verified 18 Dec 2026 on
+    // a depersonalised SERP). Only the word "Software" was dropped to make
+    // room: both audiences stay, and the exact phrase "client management
+    // software" keeps its own dedicated page at /client-management-software.
+    // REVERSIBLE: one string. The old title ranks #1 in India today; if
+    // brand-in-title does not earn its keep, put it back.
+    title: 'Clienter — Client Management for Agencies & Freelancers',
     description:
       'One workspace for leads, quotes, e-signed contracts, projects, a client portal, invoices and payment tracking. For agencies and freelancers. Start free.',
     path: '/',

@@ -1,5 +1,27 @@
 # SEO overhaul — changelog
 
+> **18 December 2026 — defect-fix pass.** Found by crawling all 413 live URLs and checking
+> real Google SERPs in a browser, not by reading the repo. Full write-up and the strategy
+> that goes with it: **`docs/seo-audit-2026-12.md`**. Build and type-check green; verified
+> by re-crawling a local production build of all 413 URLs. Not committed, not pushed.
+>
+> | Change | Files | Before → after |
+> |---|---|---|
+> | `pageMetadata()` emits `og:image` explicitly (w/h/alt + Twitter image) | `src/lib/site.ts` | og:image missing on **409 of 413** URLs → **0** |
+> | `/docs` + `/help` routed through `buildMetadata()` | `app/docs/*`, `app/help/*` | 218 URLs with no hreflang/og:locale → **0** |
+> | `brandedTitle()` no longer double-brands a title that already names the brand | `src/lib/site.ts` | 103 double-branded titles → **0** |
+> | `stripDocsBrandTail()` drops the redundant "— Clienter Docs" tail | `src/lib/docs/content.ts` | titles > 60 chars: **86 → 24**; > 65: **40 → 2** |
+> | Homepage title now leads with the brand | `src/app/page.tsx` | the one page whose title never said "Clienter" |
+> | Founder's personal profiles moved off `Organization.sameAs` onto a `founder` Person node with a stable `@id`; `/about` Person joined by `@id` | `src/lib/structured-data.ts`, `app/about` | one identity claimed by two entities → one graph |
+> | Off-niche + India-locked copy rewritten | `/about`, `/for`, `/blog`, `/compare` | `/for` was still advertising four retired audiences |
+> | IndexNow key + submitter added (**not run** — needs deploy first) | `public/<key>.txt`, `scripts/indexnow-submit.mjs` | Bing/Yandex/Naver/Seznam/Yep/Amazon. Not Google. |
+> | `manifest.ts` `lang` | `src/app/manifest.ts` | `en-IN` → `en` |
+> | Logo filename with a space renamed | `public/clienter-logo.png` | unblocks directory uploads |
+>
+> Unchanged and verified healthy: status codes (413/413 200), canonicals, H1 counts,
+> JSON-LD validity, robots.txt, the retired-`/for` redirects, and the `www` → apex redirect
+> (now 308, resolving `needs-owner-input.md` §1.4).
+
 **Branch:** `seo/overhaul` (local only, never pushed, `main` untouched).
 **Date:** 4 October 2026.
 **Scale:** 230 files changed, ~27,400 insertions. Build, lint and type-check green at every phase.

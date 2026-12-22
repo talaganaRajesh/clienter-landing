@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildMetadata } from '@/lib/seo/metadata'
 import {
   User, CreditCard, Users, FolderKanban, Filter, FileText, Receipt,
   CheckSquare, Calendar, MessageSquare, UserPlus, Globe, Plug, Gift,
@@ -13,12 +14,12 @@ import { DocsSearch } from '@/components/docs/DocsSearch'
 import { buildSearchIndex } from '@/lib/docs/content'
 import { HELP_CATEGORIES } from '@/lib/docs/sections'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: 'Help Center',
   description:
     'Get answers to common questions about Clienter — account setup, billing, clients, projects, invoicing, and troubleshooting.',
-  alternates: { canonical: '/help' },
-}
+  path: '/help',
+})
 
 const CATEGORY_ICONS: Record<string, typeof User> = {
   User, CreditCard, Users, FolderKanban, Filter, FileText, Receipt,

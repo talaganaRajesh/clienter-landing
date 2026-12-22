@@ -13,11 +13,15 @@ import { buildMetadata } from '@/lib/seo/metadata'
 import { BLOG_POSTS, BLOG_CATEGORIES, readingMinutes } from '@/lib/content/blog'
 
 export const metadata: Metadata = buildMetadata({
-  title: 'The Clienter Blog — Freelance & Agency Guides',
+  title: 'The Clienter Blog — Web Freelance & Agency Guides',
   description:
-    'Practical guides for freelancers and agencies in India — managing clients, pricing, invoicing, getting clients, contracts, and running an agency. From Clienter.',
+    'Practical guides for freelancers and agencies who build websites and software for clients — pricing, scoping, contracts, handover, retainers and winning work.',
   path: '/blog',
-  keywords: ['freelance blog', 'freelance business guides', 'agency operations'],
+  keywords: [
+    'web agency blog',
+    'freelance web developer guides',
+    'agency operations',
+  ],
 })
 
 export default function BlogIndexPage() {
@@ -53,9 +57,9 @@ export default function BlogIndexPage() {
             <Newspaper className="h-4 w-4" /> Blog
           </>
         }
-        title="Guides for freelancers &"
-        highlight="agencies"
-        subtitle="Practical, no-fluff advice on running a freelance business in India — clients, pricing, invoicing, contracts, and scaling into an agency."
+        title="Guides for the people who"
+        highlight="build the web"
+        subtitle="Practical, no-fluff advice for freelancers and agencies building client websites and software — scoping, pricing, contracts, handover, retainers and winning work."
         crumbs={[
           { name: 'Home', href: '/' },
           { name: 'Blog', href: '/blog' },

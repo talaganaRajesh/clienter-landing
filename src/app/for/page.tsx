@@ -12,11 +12,15 @@ import { buildMetadata } from '@/lib/seo/metadata'
 import { AUDIENCE_PAGES } from '@/lib/content/audience-pages'
 
 export const metadata: Metadata = buildMetadata({
-  title: 'Clienter for Freelancers, Agencies & Creatives',
+  title: 'Clienter for Freelancers, Agencies & Studios',
   description:
-    'See how Clienter fits your work — whether you’re a freelancer, web or design agency, marketer, writer, photographer, consultant, or creative. Built for India.',
+    'See how Clienter fits your work — whether you freelance, run a web design or development agency, ship software, or maintain client sites. Used worldwide.',
   path: '/for',
-  keywords: ['client management for freelancers', 'agency management software', 'crm by profession'],
+  keywords: [
+    'client management for freelance web developers',
+    'web development agency software',
+    'crm by role',
+  ],
 })
 
 export default function ForHubPage() {

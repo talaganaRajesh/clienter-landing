@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildMetadata } from '@/lib/seo/metadata'
 import {
   Rocket, Users, FolderKanban, Filter, FileText, Receipt,
   CheckSquare, Calendar, MessageSquare, UserPlus, LayoutDashboard,
@@ -13,12 +14,12 @@ import { DocsSearch } from '@/components/docs/DocsSearch'
 import { buildSearchIndex } from '@/lib/docs/content'
 import { DOC_SECTIONS } from '@/lib/docs/sections'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: 'Documentation',
   description:
     'Complete documentation for Clienter — learn how to manage clients, projects, invoices, leads, and your entire agency from one platform.',
-  alternates: { canonical: '/docs' },
-}
+  path: '/docs',
+})
 
 const SECTION_ICONS: Record<string, typeof Rocket> = {
   'Getting Started': Rocket,

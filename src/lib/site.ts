@@ -383,6 +383,11 @@ const TITLE_MAX = 60
  * be mangled to make room for it.
  */
 export function brandedTitle(title: string): string {
+  // Never brand a title that already names the brand. The /docs and /help
+  // trees ship their own "— Clienter Docs" tails and /about opens with "About
+  // Clienter", so appending the suffix produced live titles like
+  // "Task Cards — … — Clienter Docs · Clienter" (86 characters, brand twice).
+  if (title.includes(SITE_NAME)) return title
   const withBrand = `${title} · ${SITE_NAME}`
   return withBrand.length <= TITLE_MAX ? withBrand : title
 }
@@ -407,6 +412,22 @@ export function pageMetadata(opts: {
   const url = opts.path === '/' ? SITE_URL : `${SITE_URL}${opts.path}`
   const ogTitle = opts.ogTitle ?? opts.title
   const ogDescription = opts.ogDescription ?? opts.description
+
+  // Observed on the live site (crawl of all 413 sitemap URLs, 18 Dec 2026):
+  // og:image was present on only 4 of them — `/`, `/time-converter`, `/docs`
+  // and `/help` — even though `app/opengraph-image.tsx` generates correctly and
+  // is referenced by those four. Every other URL, including /pricing and every
+  // /compare, /for and feature page, shared as a bare link with no card image.
+  // The exact Next.js metadata-merge rule that produced that split was NOT
+  // pinned down (/ and /time-converter both use this helper, and only one had
+  // the image), so rather than rely on the file convention at all, the image is
+  // emitted explicitly here. Deterministic on every page, whatever the rule is.
+  const ogImage = {
+    url: opts.image ?? `${SITE_URL}/opengraph-image`,
+    width: 1200,
+    height: 630,
+    alt: `${SITE_NAME} — ${SITE_TAGLINE}`,
+  }
 
   // Full crawler directives. IMPORTANT: because Next.js replaces (does not deep
   // -merge) the `robots` field when a page sets it, we must repeat the detailed
@@ -450,14 +471,14 @@ export function pageMetadata(opts: {
       locale: 'en_US',
       title: ogTitle,
       description: ogDescription,
-      ...(opts.image ? { images: [{ url: opts.image }] } : {}),
+      images: [ogImage],
     },
     twitter: {
       card: 'summary_large_image',
       title: ogTitle,
       description: ogDescription,
       creator: '@talaganaRajesh',
-      ...(opts.image ? { images: [opts.image] } : {}),
+      images: [ogImage.url],
     },
   }
 }

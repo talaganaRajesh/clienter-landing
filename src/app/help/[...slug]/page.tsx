@@ -4,8 +4,8 @@ import Link from 'next/link'
 import { PageShell } from '@/components/marketing/PageShell'
 import { JsonLd } from '@/components/marketing/JsonLd'
 import { breadcrumbSchema, faqSchema } from '@/lib/structured-data'
-import { SITE_URL } from '@/lib/site'
-import { getHelpArticle, buildSearchIndex } from '@/lib/docs/content'
+import { buildMetadata } from '@/lib/seo/metadata'
+import { getHelpArticle, buildSearchIndex, stripDocsBrandTail } from '@/lib/docs/content'
 import { getAllHelpSlugs, getHelpCategoryForSlug } from '@/lib/docs/sections'
 import { Breadcrumbs } from '@/components/docs/Breadcrumbs'
 import { Callout } from '@/components/docs/Callout'
@@ -18,21 +18,18 @@ export function generateStaticParams() {
   return getAllHelpSlugs().map((slug) => ({ slug: slug.split('/') }))
 }
 
+// See the note in app/docs/[...slug]/page.tsx — same fix, same reason, for the
+// 79 /help URLs.
 export function generateMetadata({ params }: { params: { slug: string[] } }): Metadata {
   const slug = params.slug.join('/')
   const article = getHelpArticle(slug)
   if (!article) return {}
-  return {
-    title: article.metaTitle ?? article.title,
+  return buildMetadata({
+    title: stripDocsBrandTail(article.metaTitle ?? article.title),
     description: article.metaDescription,
-    alternates: { canonical: `/help/${slug}` },
-    openGraph: {
-      title: article.metaTitle ?? article.title,
-      description: article.metaDescription,
-      url: `${SITE_URL}/help/${slug}`,
-      type: 'article',
-    },
-  }
+    path: `/help/${slug}`,
+    ogType: 'article',
+  })
 }
 
 export default function HelpArticlePage({ params }: { params: { slug: string[] } }) {

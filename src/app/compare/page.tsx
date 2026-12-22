@@ -13,11 +13,11 @@ import { COMPARE_PAGES } from '@/lib/content/compare-pages'
 import { ALTERNATIVE_PAGES } from '@/lib/content/alternative-pages'
 
 export const metadata: Metadata = buildMetadata({
-  title: 'Compare Clienter to Other CRM & Freelance Tools',
+  title: 'Compare Clienter — CRM, Invoicing & PM Tools',
   description:
-    'Honest, side-by-side comparisons of Clienter against popular CRM, invoicing, and project tools — features, ₹ pricing, and who each is really for.',
+    'Honest, side-by-side comparisons of Clienter against popular CRM, invoicing and project tools — features, pricing, and who each one is really for.',
   path: '/compare',
-  keywords: ['clienter comparison', 'crm comparison', 'freelance tool comparison'],
+  keywords: ['clienter comparison', 'crm comparison', 'agency tool comparison'],
 })
 
 export default function CompareHubPage() {

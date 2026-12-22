@@ -28,11 +28,11 @@ import { pageMetadata, FOUNDER, SOCIALS, SITE_URL } from '@/lib/site'
 import { breadcrumbSchema } from '@/lib/structured-data'
 
 export const metadata: Metadata = pageMetadata({
-  title: 'About Clienter — Built for Indian Freelancers',
+  title: 'About Clienter — Built for Web & Software Work',
   description:
-    'Clienter is built by Rajesh Talagana to help agencies and freelancers run client work in one place. The story, the mission and the values behind it.',
+    'Clienter is built by Rajesh Talagana for freelancers and agencies who build websites and software for clients. The story, the mission and the values behind it.',
   path: '/about',
-  keywords: ['about Clienter', 'Rajesh Talagana', 'freelancer software India founder'],
+  keywords: ['about Clienter', 'Rajesh Talagana', 'Clienter founder'],
 })
 
 // Honest journey beats — no fabricated dates or traction, just the story.
@@ -91,17 +91,22 @@ const STATS = [
 ]
 
 // Who Clienter is built for — sliding keyword pills.
+// Kept in step with the Nov 2026 niche decision: Clienter is positioned for
+// people who build websites and software for clients. The earlier list named
+// retired audiences (photographers, consultants, copywriters, content
+// creators), which contradicted the positioning stated on /llms.txt and in the
+// audience page set.
 const AUDIENCE = [
-  'Freelancers',
-  'Design studios',
-  'Marketing agencies',
-  'Consultants',
-  'Developers',
-  'Photographers',
-  'Content creators',
-  'Solo founders',
-  'Small teams',
-  'Copywriters',
+  'Freelance developers',
+  'Freelance designers',
+  'Web design agencies',
+  'Dev shops',
+  'Software studios',
+  'App developers',
+  'WordPress specialists',
+  'Shopify partners',
+  'SaaS teams',
+  'Maintenance providers',
 ]
 
 const SOCIAL_LINKS = [
@@ -127,9 +132,13 @@ export default function AboutPage() {
   const personSchema = {
     '@context': 'https://schema.org',
     '@type': 'Person',
+    // Same @id as the `founder` node in organizationSchema, and worksFor points
+    // at the Organization by @id rather than restating it inline — so the two
+    // nodes join into one graph instead of sitting beside each other.
+    '@id': `${SITE_URL}/#founder`,
     name: FOUNDER.name,
     jobTitle: 'Founder',
-    worksFor: { '@type': 'Organization', name: 'Clienter', url: SITE_URL },
+    worksFor: { '@id': `${SITE_URL}/#organization` },
     sameAs: Object.values(SOCIALS),
   }
 
@@ -147,9 +156,9 @@ export default function AboutPage() {
 
       <PageHero
         eyebrow="Our story"
-        title="Built to help freelancers run their business"
+        title="Built to help freelancers and agencies run client work"
         highlight="without the chaos"
-        subtitle="Clienter started with a simple frustration: running a freelance business means juggling too many tools. So we built one calm place for all of it."
+        subtitle="Clienter started with a simple frustration: shipping websites and software for clients means juggling too many tools. So we built one calm place for all of it."
       />
 
       {/* ───────── Story (editorial lead + prose) ───────── */}

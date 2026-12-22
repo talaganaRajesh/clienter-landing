@@ -36,6 +36,19 @@ export const ALL_HELP: Record<string, HelpArticle> = {
   ...HELP_REMAINING,
 }
 
+/**
+ * Drop the redundant "— Clienter Docs" / "| Clienter Docs" tail that 100 of the
+ * authored doc titles carry. The branded-title policy in `@/lib/site` adds the
+ * brand itself, so the tail only ate SERP characters: it pushed 69 of the
+ * /docs and /help titles past the 60-character budget, truncating the words
+ * that actually describe the page. Descriptive tails that merely begin with
+ * the brand ("— Clienter Security", "— Clienter Marketplace") are left alone:
+ * they carry meaning, not duplication.
+ */
+export function stripDocsBrandTail(title: string): string {
+  return title.replace(/\s*[—|·-]\s*Clienter Docs\s*$/, '').trim()
+}
+
 export function getDocPage(slug: string): DocPage | undefined {
   return ALL_DOCS[slug]
 }

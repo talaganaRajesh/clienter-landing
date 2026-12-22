@@ -1,5 +1,26 @@
 # Needs owner input
 
+> **Update, 18 December 2026.** A fresh audit supersedes parts of this file — see
+> **`docs/seo-audit-2026-12.md`**, which carries the current owner-action list.
+> Changes to what is written below:
+>
+> - **§1.4 (the `www` 307) is RESOLVED.** `https://www.clienter.co.in/` now answers **308
+>   Permanent**. Someone changed it in the Vercel dashboard. Verified live.
+> - **§1.3 (the four assets blocking directory submission) is still open and is now the
+>   single biggest off-page blocker.** One of the four is done: `public/clienter logo.png`
+>   has been renamed `clienter-logo.png`. Screenshots, square logo variants and a
+>   publishable postal address remain missing, and between them they block roughly ten
+>   destinations.
+> - **§1.5 (Google Search Console) is still open and is still the #1 blocker overall.**
+>   Without it there is no way to know how the site performs outside India.
+> - **§3.3 ("18 not indexed")** — the site is confirmed indexed. On depersonalised Google it
+>   ranks **#1 in India** for both `clienter` and `crm for web development agency`, and is
+>   **absent in the US** for the commercial term while `clienter.ai` takes the brand term
+>   there. That country split is the central finding — see the new audit, §0.
+> - **New, not known in October:** a different company, Clienter Technologies Pvt Ltd, holds
+>   `clienter.ai`; `.co.in` carries a non-overridable India signal; and `clienter.app`
+>   (a gTLD) is already owned. All three in the new audit, §4.3 and §4.3a.
+
 **Written:** 4 October 2026, from the `seo/overhaul` branch.
 
 Everything I could not verify, every decision I made on your behalf, and everything that belongs to

@@ -7,8 +7,9 @@ import { pageMetadata } from '@/lib/site'
  * This is the SEO-layer entry point named in the overhaul brief. It delegates
  * to `pageMetadata` in `@/lib/site` (the original implementation ~30 pages
  * already import) so there is exactly one implementation: canonical URL,
- * hreflang (en-IN + x-default), full googleBot directives, Open Graph (en_IN),
- * and a summary_large_image Twitter card. New pages should import from here.
+ * hreflang (en + x-default), full googleBot directives, Open Graph (en_US) with
+ * an explicit 1200×630 image, and a summary_large_image Twitter card. New pages
+ * should import from here.
  *
  * Guidelines enforced by convention (not code) when calling this:
  *  - title: 50–60 characters, primary keyword near the front

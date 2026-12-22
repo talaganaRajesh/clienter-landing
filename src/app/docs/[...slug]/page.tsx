@@ -3,8 +3,13 @@ import { notFound } from 'next/navigation'
 import { PageShell } from '@/components/marketing/PageShell'
 import { JsonLd } from '@/components/marketing/JsonLd'
 import { breadcrumbSchema, faqSchema } from '@/lib/structured-data'
-import { SITE_URL } from '@/lib/site'
-import { getDocPage, getDocPagesMap, buildSearchIndex } from '@/lib/docs/content'
+import { buildMetadata } from '@/lib/seo/metadata'
+import {
+  getDocPage,
+  getDocPagesMap,
+  buildSearchIndex,
+  stripDocsBrandTail,
+} from '@/lib/docs/content'
 import { DOC_SECTIONS, getAllDocSlugs, getAdjacentDocs } from '@/lib/docs/sections'
 import { DocsSidebar } from '@/components/docs/DocsSidebar'
 import { TableOfContents } from '@/components/docs/TableOfContents'
@@ -21,21 +26,20 @@ export function generateStaticParams() {
   return getAllDocSlugs().map((slug) => ({ slug: slug.split('/') }))
 }
 
+// Built through buildMetadata like the rest of the site. Hand-rolling this
+// object left all 139 /docs URLs without hreflang, og:locale or og:image, and
+// let the root title template append a second brand to titles that already
+// ended in "— Clienter Docs".
 export function generateMetadata({ params }: { params: { slug: string[] } }): Metadata {
   const slug = params.slug.join('/')
   const page = getDocPage(slug)
   if (!page) return {}
-  return {
-    title: page.metaTitle ?? page.title,
+  return buildMetadata({
+    title: stripDocsBrandTail(page.metaTitle ?? page.title),
     description: page.metaDescription,
-    alternates: { canonical: `/docs/${slug}` },
-    openGraph: {
-      title: page.metaTitle ?? page.title,
-      description: page.metaDescription,
-      url: `${SITE_URL}/docs/${slug}`,
-      type: 'article',
-    },
-  }
+    path: `/docs/${slug}`,
+    ogType: 'article',
+  })
 }
 
 export default function DocsArticlePage({ params }: { params: { slug: string[] } }) {

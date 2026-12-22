@@ -32,10 +32,32 @@ export function organizationSchema() {
     logo: LOGO,
     description: SITE_DESCRIPTION,
     email: CONTACT.general,
-    founder: { '@type': 'Person', name: FOUNDER.name },
-    sameAs: SOCIAL_URLS,
-    // Sold worldwide. 'IN' here told Google the brand serves one country, which
-    // suppressed the entity for exactly the US/UK/AU/CA queries we want.
+    // The founder's personal profiles belong on the Person, not on the
+    // Organization. `sameAs` is an identity claim: listing instagram.com/
+    // talagana.rajesh and linkedin.com/in/talaganarajesh under the Organization
+    // told Google the company and the person are the same entity, which blurs a
+    // brand already competing for its own name against clienter.ai.
+    founder: {
+      '@type': 'Person',
+      // Stable @id so this and the Person node on /about are understood as one
+      // node rather than two unconnected assertions about the same human.
+      '@id': `${SITE_URL}/#founder`,
+      name: FOUNDER.name,
+      jobTitle: FOUNDER.role,
+      url: `${SITE_URL}/about`,
+      sameAs: SOCIAL_URLS,
+    },
+    // TODO(owner): add brand-owned profiles here once they exist (a Clienter
+    // LinkedIn company page, a Clienter X account, Crunchbase, a claimed G2 or
+    // Capterra listing). Deliberately omitted rather than filled with the
+    // founder's personal URLs — a wrong `sameAs` is worse than none.
+    // Sold worldwide, so this says so rather than naming a single country.
+    // NOTE: an earlier comment here claimed that setting 'IN' had suppressed
+    // the entity for US/UK/AU/CA queries. That causal claim is unsupported —
+    // `areaServed` is not among the Organization properties Google documents
+    // as recognised. Keep the honest value; do not build theory on it. The
+    // real worldwide-vs-India signal is the .co.in ccTLD (see
+    // docs/seo-audit-2026-12.md §4).
     areaServed: 'Worldwide',
     contactPoint: {
       '@type': 'ContactPoint',
