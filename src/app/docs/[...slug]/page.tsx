@@ -16,6 +16,7 @@ import { TableOfContents } from '@/components/docs/TableOfContents'
 import { Breadcrumbs } from '@/components/docs/Breadcrumbs'
 import { PlanBadge } from '@/components/docs/PlanBadge'
 import { Callout } from '@/components/docs/Callout'
+import { InlineText } from '@/components/docs/InlineText'
 import { StepList } from '@/components/docs/StepList'
 import { PrevNextNav } from '@/components/docs/PrevNextNav'
 import { RelatedArticles } from '@/components/docs/RelatedArticles'
@@ -106,7 +107,7 @@ export default function DocsArticlePage({ params }: { params: { slug: string[] }
                         )}
                       </Tag>
                       <div className="mt-3 text-lp-copy leading-relaxed whitespace-pre-line">
-                        {section.content}
+                        <InlineText>{section.content}</InlineText>
                       </div>
                       {section.callout && (
                         <Callout type={section.callout.type}>{section.callout.text}</Callout>

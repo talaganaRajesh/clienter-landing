@@ -5,7 +5,7 @@ export const POST: BlogPost = {
   title: 'Why Freelancers Need a CRM (And When You’ve Outgrown Spreadsheets)',
   metaTitle: 'Why Freelancers Need a CRM',
   description:
-    'A plain-language guide to CRM for freelancers — what it actually does, the signs you’ve outgrown spreadsheets and WhatsApp, and how to choose one without overpaying.',
+    'A plain-language guide to CRM for freelancers: what it does, the signs you’ve outgrown spreadsheets and WhatsApp, and how to choose without overpaying.',
   date: '2026-11-20',
   author: 'Talagana Rajesh',
   category: 'Software & tools',
@@ -71,7 +71,7 @@ export const POST: BlogPost = {
     { type: 'callout', text: 'A fair rule of thumb: pay for depth in the one thing your business lives on, and refuse to pay for the basics around it. If no single function dominates how you earn, a solid free all-in-one usually beats a stack of subscriptions you half-use.' },
 
     { type: 'h2', text: 'Where Clienter fits in', id: 'where-clienter-fits' },
-    { type: 'p', text: 'Clienter is one of the free options worth knowing about, so it’s only fair to be plain about it rather than oversell. It’s an all-in-one client management tool built for freelancers and small agencies, with a focus on the Indian market: a lead pipeline, one profile per client, project boards, GST-ready invoicing, payment tracking, and a client portal, all in a single workspace. Every feature is free to use — what scales with the paid plans is usage, not access, so you’re never locked out of a core function for not paying.' },
+    { type: 'p', text: 'Clienter is one of the free options worth knowing about, so it’s only fair to be plain about it rather than oversell. It’s an all-in-one client management tool for people who build websites and software for clients: a lead pipeline, one profile per client, project boards, invoicing (GST-ready in India), payment tracking, and a client portal, all in a single workspace. The core tools are on every plan, including Free; paid plans raise the limits and add automation.' },
     { type: 'p', text: 'It won’t be the right call for everyone. If one function is the heart of your business — deep hourly time tracking, say, or proper double-entry accounting — a specialist will serve you better there, and you can pair it with something lighter for the rest. But if your days look like the scattered column above, and no single tool deserves to be the centre of your stack, consolidating into one free workspace is a reasonable place to start. You can try it with one real client, end to end, and see whether it takes the holding off your head. Start free; if it doesn’t fit, your data exports and you’ve lost nothing.' },
 
     { type: 'h2', text: 'The bottom line', id: 'the-bottom-line' },

@@ -10,11 +10,11 @@ export type Faq = { q: string; a: string }
 export const FAQS: Faq[] = [
   {
     q: 'What is Clienter?',
-    a: 'Clienter is an all-in-one client management platform for agencies and freelancers. It brings leads, quotations, e-signed contracts, projects, a branded client portal, invoices and payment tracking into one login, so you can stop juggling spreadsheets, chat threads and half a dozen separate tools.',
+    a: 'Clienter is client management software for freelancers and agencies who build and maintain websites and software for clients. It brings leads, quotes, e-signed contracts, projects, a client portal, invoices and payment tracking into one login, so you can stop juggling spreadsheets, chat threads and half a dozen separate tools.',
   },
   {
     q: 'Who is Clienter built for?',
-    a: 'Agencies of roughly 2 to 15 people and established freelancers with five or more clients, anywhere in the world. India is the largest early user base, and GST-compliant invoicing is one of Clienter’s strengths, but it is not an India-only product. It works for developers, designers, writers, marketers and any service business. If you have one or two clients and a notes app is coping, you probably do not need it yet.',
+    a: 'Web developers, web designers and software studios: agencies of roughly 2 to 15 people and established freelancers with five or more clients, anywhere in the world. India is the largest early user base, and GST-compliant invoicing is one of Clienter’s strengths, but it is not an India-only product. If you have one or two clients and a notes app is coping, you probably do not need it yet.',
   },
   {
     q: 'Do I need a credit card to start?',
@@ -22,7 +22,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: 'How much does Clienter cost?',
-    a: 'Three plans. Free is $0 forever: up to 3 clients, 5 projects, 1 teammate and 20 active leads, plus the client portal for one client and Google Calendar sync. Pro is $19 a month, or ₹399 a month if you bill in India: up to 20 clients, 40 projects, 5 team members and 200 active leads, the portal for every client, auto-invoiced retainers and lead reminders. Ultra is $39 a month, or ₹799 in India: unlimited clients, projects, leads and team members, plus payroll, white-label branding, a custom portal domain and lead integrations. Outside India you pay in USD through PayPal; in India you pay in INR through Razorpay. Start free and upgrade whenever you outgrow it.',
+    a: 'Three plans. Free is $0 forever: up to 3 clients, 5 projects, 1 teammate and 20 active leads, plus the client portal for one client, lead follow-up reminders and Google Calendar sync. Pro is $19 a month, or ₹399 a month if you bill in India: up to 20 clients, 40 projects, 5 team members and 200 active leads, the portal for every client, auto-invoiced retainers, invoice payment reminders and lead integrations. Ultra is $39 a month, or ₹799 in India: unlimited clients, projects, leads and team members, plus payroll, white-label branding and a custom portal domain. Outside India you pay in USD through PayPal; in India you pay in INR through Razorpay. Start free and upgrade whenever you outgrow it.',
   },
   {
     q: 'Which currencies can I invoice my clients in?',
@@ -38,7 +38,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: 'Does Clienter collect payments from my clients?',
-    a: 'No. Your clients pay you directly: bank transfer, UPI, card, however you already work. Clienter issues the invoice, sends the reminders, lets you record the payment and review proof of payment, and keeps the running total of what each client owes. The money never passes through Clienter, so there is no payment fee and no settlement wait.',
+    a: 'No. Your clients pay you directly: bank transfer, UPI, card, however you already work. Clienter issues the invoice, can send payment reminders on Pro and Ultra, lets you record the payment and review proof of payment, and keeps the running total of what each client owes. The money never passes through Clienter, so there is no payment fee and no settlement wait.',
   },
   {
     q: 'Is my data secure?',
@@ -54,7 +54,11 @@ export const FAQS: Faq[] = [
   },
   {
     q: 'Do you offer refunds?',
-    a: 'Plans are billed monthly rather than annually, so the most you are ever exposed to is one month. Cancelling stops future charges and you keep access to the end of the period you have paid for. We do not refund a charge already taken; the Free plan is there so you can try the whole product first. See our Refund & Cancellation Policy for details.',
+    a: 'Plans are billed monthly rather than annually, so the most you are ever exposed to is one month. Cancelling stops future charges and you keep access to the end of the period you have paid for. We do not refund a charge already taken; the Free plan is there so you can try Clienter first. See our Refund & Cancellation Policy for details.',
+  },
+  {
+    q: 'Is Clienter the same as clienter.ai?',
+    a: 'No. This is Clienter at clienter.co.in: client management software for freelancers and agencies who build websites and software, made by Talagana Rajesh. The website clienter.ai belongs to a different company with a different product.',
   },
 ]
 

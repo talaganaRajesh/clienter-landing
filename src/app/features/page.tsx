@@ -85,7 +85,7 @@ const FEATURES: Feature[] = [
     title: 'Quotations',
     tagline: 'Generate and send quotes before a project begins.',
     how: [
-      'Draft itemized quotations with rates, quantities, and tax in ₹.',
+      'Draft itemized quotations with rates, quantities, and tax in your client’s currency.',
       'Send a clean, branded quote for your client to review and approve.',
       'Turn an approved quote into a project or invoice without re-entering anything.',
     ],
@@ -146,7 +146,7 @@ const FEATURES: Feature[] = [
     tagline: 'Professional, GST-ready invoices in under a minute.',
     how: [
       'Build invoices with line items, quantities, rates, and tax.',
-      'Amounts are in ₹ by default, with your business and GST details on every invoice.',
+      'Set a currency per client, with your business and tax details on every invoice.',
       'Download a clean, branded PDF and send it to your client in one click.',
     ],
     benefit:
@@ -154,12 +154,12 @@ const FEATURES: Feature[] = [
   },
   {
     icon: LayoutDashboard,
-    title: 'White-Label Client Portal',
+    title: 'Client Portal',
     tagline: 'A branded login where clients see everything in one place.',
     how: [
       'Give each client their own branded portal login.',
       'They view project progress, download invoices, and sign documents themselves.',
-      'Everything stays under your brand — not ours.',
+      'Your agency name and logo are on it. Full white label is on the Ultra plan.',
     ],
     benefit:
       'Look like the agency you’re becoming. Clients get a premium, self-serve experience that builds trust and cuts down status emails.',
@@ -223,7 +223,7 @@ const DETAIL_PATHS: Record<string, string> = {
   'CRM Lead Pipeline': '/features/crm-lead-pipeline',
   'Project Tracking': '/features/project-management',
   'Smart Invoicing': '/features/invoicing',
-  'White-Label Client Portal': '/features/client-portal',
+  'Client Portal': '/features/client-portal',
   'Verified Client Reviews': '/features/verified-reviews',
 }
 
@@ -479,7 +479,7 @@ const GROUPS: Group[] = [
     ),
     sub: 'Boards, budgets, portals, and meetings that keep the actual work — and your clients — moving on time.',
     flagship: ['Project Tracking'],
-    lite: ['White-Label Client Portal', 'Google Calendar & Meet', 'Meetings & Reminders'],
+    lite: ['Client Portal', 'Google Calendar & Meet', 'Meetings & Reminders'],
     liteLayout: 'grid',
   },
   {
@@ -581,7 +581,7 @@ function LiteFeature({ feature }: { feature: Feature }) {
         <span className="flex h-10 w-10 flex-none items-center justify-center rounded-xl lp-tile ">
           <Icon className="h-5 w-5" />
         </span>
-        <h4 className="font-display text-lg font-semibold text-lp-heading">{feature.title}</h4>
+        <h3 className="font-display text-lg font-semibold text-lp-heading">{feature.title}</h3>
       </div>
       <p className="mt-3 text-sm font-medium text-lp-brand">{feature.tagline}</p>
       <ul className="mt-4 space-y-2.5">
@@ -619,9 +619,9 @@ function LiteRow({ feature }: { feature: Feature }) {
           <span className="flex h-12 w-12 items-center justify-center rounded-2xl lp-tile ">
             <Icon className="h-6 w-6" />
           </span>
-          <h4 className="mt-5 font-display text-2xl font-semibold tracking-tight text-lp-heading">
+          <h3 className="mt-5 font-display text-2xl font-semibold tracking-tight text-lp-heading">
             {feature.title}
-          </h4>
+          </h3>
           <p className="mt-2 text-[15px] font-medium text-lp-brand">{feature.tagline}</p>
           <p className="mt-4 text-[15px] leading-relaxed text-lp-copy">{feature.benefit}</p>
         </div>
@@ -676,8 +676,8 @@ export default function FeaturesPage() {
           </>
         }
         title="One app to run your whole"
-        highlight="freelance business"
-        subtitle="Stop stitching together six different tools. Clienter handles leads, clients, proposals, projects, invoices, your client portal, team, and analytics — and looks good doing it."
+        highlight="web or software business"
+        subtitle="Clienter is client management software for freelancers and agencies who build websites and software. It covers leads, quotes, e-signed contracts, project boards, a client portal, invoices and payment tracking. Start free, or take Pro from $19 a month (₹399 in India)."
       >
         <div className="flex flex-col items-center justify-center gap-3 sm:flex-row">
           <Link

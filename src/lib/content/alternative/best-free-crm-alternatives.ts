@@ -6,9 +6,9 @@ export const BEST_FREE_CRM_ALTERNATIVES: AlternativePageConfig = {
   path: '/alternatives/best-free-crm-alternatives',
   competitor: 'paid CRMs',
   tagline: 'A genuinely usable free CRM that also does projects and invoicing.',
-  metaTitle: 'The Best Free CRM Alternatives for Freelancers 2026',
+  metaTitle: 'Best Free CRM Alternatives for Freelancers',
   metaDescription:
-    'Many “free” CRMs are sales-only or cap the free tier. Compare the best free CRM alternatives — and why Clienter’s free plan fits freelancers best.',
+    'Many “free” CRMs are sales-only or cap the free tier. Compare the best free CRM alternatives for freelancers, including where each one stops.',
   keywords: [
     'best free crm alternatives',
     'best free crm',
@@ -52,7 +52,7 @@ export const BEST_FREE_CRM_ALTERNATIVES: AlternativePageConfig = {
       { icon: ReceiptText, title: 'Invoicing on free', desc: 'GST-compliant invoices and quotations are included, not held back behind a paywall.' },
       { icon: CalendarClock, title: 'Meetings built in', desc: 'Schedule calls with Google Calendar and Meet without another subscription.' },
       { icon: PieChart, title: 'Basic analytics', desc: 'A simple dashboard of your clients, projects, and money — no spreadsheet required.' },
-      { icon: Sparkles, title: 'Free forever, not a trial', desc: '3 clients and 5 projects with no credit card and no countdown timer.' },
+      { icon: Sparkles, title: 'Free forever, not a trial', desc: 'The core tools with no credit card and no countdown timer.' },
     ],
   },
   otherOptions: {
@@ -88,7 +88,7 @@ export const BEST_FREE_CRM_ALTERNATIVES: AlternativePageConfig = {
     heading: 'What “free” really costs',
     body: [
       'With most free CRMs, “free” covers a capped list of contacts and little else; the bill arrives the moment you need projects, invoicing, more contacts, or another seat. It’s worth reading the limits before you commit your data to one.',
-      'Clienter’s free plan is free forever — 3 clients, 5 projects, the full lead pipeline, GST invoicing, meetings, and basic analytics, with no card required. When you outgrow it, Pro is $19/month (₹399 in India) with the client portal for every client, 20 clients, 40 projects, and 5 team members, and Ultra is $39/month (₹799 in India) for unlimited use. Both prices are flat for the whole workspace, and you can export your data whenever you like.',
+      'Clienter’s free plan is free forever — the full lead pipeline, invoicing, meetings, and basic analytics, with no card required. When you outgrow it, Pro is $19/month (₹399 in India) with the client portal for every client and higher limits, and Ultra is $39/month (₹799 in India) with unlimited clients, projects and team members. Both prices are flat for the whole workspace, and you can export your data whenever you like.',
     ],
   },
   faqHeading: 'Free CRM alternative FAQs',

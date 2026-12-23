@@ -22,6 +22,7 @@ export function AlternativeLanding({ config }: { config: AlternativePageConfig }
     h1,
     h1Highlight,
     subheading,
+    summaryTable,
     intro,
     whySwitch,
     clienterFit,
@@ -81,6 +82,44 @@ export function AlternativeLanding({ config }: { config: AlternativePageConfig }
           </Link>
         </div>
       </PageHero>
+
+      {/* ── At a glance (optional, listicle intent) ── */}
+      {summaryTable && (
+        <Band tone="page" className="pt-16 sm:pt-24">
+          <Reveal className="mx-auto max-w-5xl">
+            <div
+              role="region"
+              aria-label={summaryTable.caption}
+              tabIndex={0}
+              className="overflow-x-auto rounded-lp-card border border-lp-line bg-white shadow-lp-card"
+            >
+              <table className="w-full min-w-[640px] border-collapse text-left text-[15px]">
+                <caption className="px-5 py-4 text-left text-sm text-lp-muted sm:px-8">
+                  {summaryTable.caption}
+                </caption>
+                <thead className="bg-lp-tint text-sm font-semibold text-lp-heading">
+                  <tr>
+                    <th scope="col" className="px-5 py-3.5 sm:px-8">Tool</th>
+                    <th scope="col" className="px-5 py-3.5">Best for</th>
+                    <th scope="col" className="px-5 py-3.5">Paid plans from</th>
+                    <th scope="col" className="px-5 py-3.5 sm:pr-8">Free plan</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {summaryTable.rows.map((r) => (
+                    <tr key={r.tool} className="border-t border-lp-line align-top text-lp-copy">
+                      <th scope="row" className="px-5 py-4 font-semibold text-lp-heading sm:px-8">{r.tool}</th>
+                      <td className="px-5 py-4">{r.bestFor}</td>
+                      <td className="px-5 py-4">{r.startingPrice}</td>
+                      <td className="px-5 py-4 sm:pr-8">{r.freePlan}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </Reveal>
+        </Band>
+      )}
 
       {/* ── Intro ── */}
       <Band tone="page" className="py-16 sm:py-24">
@@ -237,7 +276,7 @@ export function AlternativeLanding({ config }: { config: AlternativePageConfig }
         <Reveal className="mx-auto max-w-2xl text-center">
           <Title size="sm">Keep exploring</Title>
         </Reveal>
-        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className={`mt-10 grid gap-4 sm:grid-cols-2 ${related.length % 4 ? 'lg:grid-cols-3' : 'lg:grid-cols-4'}`}>
           {related.map(({ href, label, desc }, i) => (
             <Reveal key={href} delay={i * 70}>
               <Link href={href} className="group block h-full">

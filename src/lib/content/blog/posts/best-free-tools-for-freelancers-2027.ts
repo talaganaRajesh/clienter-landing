@@ -2,7 +2,7 @@ import type { BlogPost } from '../_type'
 
 export const POST: BlogPost = {
   slug: 'best-free-tools-for-freelancers-2027',
-  title: '20 Best Free Tools for Freelancers in 2027 (Honestly Free, Tested by Job)',
+  title: '20 Best Free Tools for Freelancers in 2027, Sorted by Job',
   metaTitle: 'Best Free Tools for Freelancers 2027',
   description:
     'An honest, category-by-category roundup of the best free tools for freelancers in 2027 — real free tiers for CRM, invoicing, design, writing and more.',
@@ -22,7 +22,7 @@ export const POST: BlogPost = {
     { type: 'h2', text: 'Run your client business: CRM, invoicing and projects', id: 'run-your-client-business' },
     { type: 'p', text: 'This is the job most freelancers under-tool. You can organise tasks in a to-do app, but a to-do app doesn’t know who the client is, hasn’t raised the invoice, and can’t tell you who still owes you money. A few genuinely free options cover this ground:' },
     { type: 'ul', items: [
-      'Clienter — a free all-in-one for freelancers and small agencies that keeps clients, a lead pipeline, project boards, invoicing, payment tracking and a client portal in one place. Every feature is available on the free plan; the plans scale on usage limits rather than locking features away, so you can run a solo business end to end before you ever need to upgrade. Rupee pricing and GST-ready invoicing make it a strong fit for Indian freelancers.',
+      'Clienter — a free all-in-one for freelancers and small agencies that keeps clients, a lead pipeline, project boards, invoicing, payment tracking and a client portal in one place. The core tools are on the free plan; paid plans raise the limits and add automation and team features, so you can run a small solo business before you need to upgrade. Rupee pricing and GST-ready invoicing make it a strong fit for Indian freelancers.',
       'Trello (free plan) — simple, visual project boards that are hard to beat for organising the work itself. The free tier handles unlimited cards and a capped number of boards per workspace. It won’t raise an invoice or hold a client record, so pair it with an invoicing tool.',
       'HubSpot CRM (free tier) — a genuinely capable free CRM if your bottleneck is tracking leads and deals at volume. It’s built for sales motions, so the delivery and invoicing side lives elsewhere.',
     ] },
@@ -117,7 +117,7 @@ export const POST: BlogPost = {
   faqs: [
     { q: 'Are these tools really free, or just free trials?', a: 'Every tool in this roundup has a real free plan as of 2027, not a time-limited trial. The difference matters: a free plan limits how much you can do — storage, projects, team seats — while a trial limits how long you can do it before a card is required. Where a tool is freemium, I’ve said what the free tier covers and what usually prompts an upgrade. Plans do change, so check the current plan page before committing a business to anything.' },
     { q: 'Do I have to pay eventually?', a: 'Not necessarily. Plenty of freelancers run for years on free tiers alone. You tend to pay when you outgrow a usage limit — more storage, more projects, a collaborator who needs a seat — rather than because a feature gets switched off. Tools built around usage limits let you keep working free for a long time; pick those over ones that gate the core function behind a trial clock.' },
-    { q: 'What’s the best free all-in-one tool to run a freelance business?', a: 'If you want one place for clients, a lead pipeline, projects, invoicing and a client portal, Clienter offers all of that on a free plan where every feature is available and the plans scale on usage rather than locking features away. The alternative is assembling a Trello board, a Wave invoice tool and a separate CRM — sharper in each category, but more apps to keep in sync.' },
+    { q: 'What’s the best free all-in-one tool to run a freelance business?', a: 'If you want one place for clients, a lead pipeline, projects, invoicing and a client portal, Clienter offers all of those on its free plan, with usage limits; paid plans raise the limits and add automation. The alternative is assembling a Trello board, a Wave invoice tool and a separate CRM — sharper in each category, but more apps to keep in sync.' },
     { q: 'How many tools should a freelancer actually use?', a: 'Fewer than you think. Start with one home for clients, projects and invoices, because that’s where the hidden copy-pasting lives, then add a design tool and a scheduling link. Only layer in time tracking if you bill hourly. Every extra login is a small daily tax on attention, so resist adding a tool for a problem you don’t yet have.' },
     { q: 'Will I lose my data if a free plan changes?', a: 'Only if you let it. Before building a workflow on any free tool, confirm you can export your clients, projects and invoices in a readable format. A tool that lets you leave is one that intends to keep you by being useful. That single habit protects you from any plan change down the line.' },
   ],

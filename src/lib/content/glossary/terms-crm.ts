@@ -14,24 +14,24 @@ export const CRM_TERMS: GlossaryTermConfig[] = [
     category: 'CRM & Sales',
     metaTitle: 'What Is a CRM? Meaning for Freelancers and Agencies',
     metaDescription:
-      'CRM meaning explained for Indian freelancers and agencies: what a customer relationship management system does, why you need one, and how to choose the right fit.',
+      'CRM meaning explained for web freelancers and agencies: what a customer relationship management system does, why you need one and how to choose well.',
     keywords: ['CRM meaning', 'what is a CRM', 'CRM for freelancers'],
     definition:
       'A CRM (customer relationship management) system is software that keeps every lead and client — their details, conversations, deals, and history — in one organised place so nothing about a relationship slips through the cracks.',
     body: [
       'CRM stands for customer relationship management. In plain terms, a CRM is the single place you track everyone you sell to and work with: who they are, how you first met, what you last discussed, where the deal currently stands, and everything you have delivered so far. Instead of that information being scattered across your head, your inbox, three notebooks, and a dozen WhatsApp threads, it lives in one system you can actually search. The moment a client asks ‘what did we agree on?’, you have the answer in seconds rather than an afternoon of scrolling.',
-      'For a large company, a CRM is where a whole sales team manages hundreds of live deals. For an Indian freelancer or a small agency, it is smaller but no less useful: a visual pipeline that moves each lead from ‘first enquiry’ to ‘quoted’ to ‘won’, and a clean profile for every client once they sign. The point is simple — no enquiry quietly goes cold because you forgot to reply, and no client detail gets lost in the gap between one project ending and the next beginning.',
+      'For a large company, a CRM is where a whole sales team manages hundreds of live deals. For a web freelancer or a small agency, it is smaller but no less useful: a visual pipeline that moves each lead from ‘first enquiry’ to ‘quoted’ to ‘won’, and a clean profile for every client once they sign. The point is simple — no enquiry quietly goes cold because you forgot to reply, and no client detail gets lost in the gap between one project ending and the next beginning.',
       'A good CRM answers the questions you would otherwise have to reconstruct from memory. Which leads am I still waiting to hear back from? What did I quote this client the last time? Have I actually followed up this week, or did I only mean to? When your time is stretched and cash flow is tight, those answers are the difference between a warm lead that turns into a paying client and one that drifts to whichever competitor happened to reply faster and looked more organised.',
-      'The trap for solo operators is that most famous CRMs are built for large sales teams — they are heavy, expensive, and stuffed with dashboards and automations you will never touch. A freelancer needs the opposite: a CRM simple enough to open every single day, and connected to the rest of the work, so the projects, the GST invoices, and the payments that follow a ‘yes’ all hang off the same client record. A CRM that tracks leads but ignores delivery just becomes one more app you forget to update.',
+      'The trap for solo operators is that most famous CRMs are built for large sales teams — they are heavy, expensive, and stuffed with dashboards and automations you will never touch. A freelancer needs the opposite: a CRM simple enough to open every single day, and connected to the rest of the work, so the projects, the invoices, and the payments that follow a ‘yes’ all hang off the same client record. A CRM that tracks leads but ignores delivery just becomes one more app you forget to update.',
       'You do not need enterprise software to work this way. A lightweight CRM sized for one person or a small team gives you the same discipline the big firms rely on — every relationship logged, every follow-up visible, every client’s history in one place — without the cost, the training, or the clutter.',
     ],
     clienterNote:
-      'Clienter is a CRM built for Indian freelancers and agencies. It gives you a simple Kanban lead pipeline and one profile per client, then connects that to projects, GST invoices, and payments so the relationship and the work live in one place.',
+      'Clienter is a CRM for people who build websites and software. It gives you a simple Kanban lead pipeline and one profile per client, then connects that to projects, invoices, and payments so the relationship and the work live in one place.',
     related: [
       { href: '/crm-for-freelancers', label: 'CRM for Freelancers', desc: 'A simple CRM sized for solo work.' },
       { href: '/features/crm-lead-pipeline', label: 'Lead Pipeline', desc: 'Track every lead on a visual board.' },
       { href: '/client-management-software', label: 'Client Management', desc: 'Every client in one profile.' },
-      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from ₹399/month.' },
+      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from $19/month (₹399 in India).' },
     ],
     relatedTerms: [
       { term: 'Lead pipeline', slug: 'lead-pipeline' },
@@ -46,7 +46,7 @@ export const CRM_TERMS: GlossaryTermConfig[] = [
     category: 'CRM & Sales',
     metaTitle: 'What Is a Client Portal? Guide for Freelancers & Agencies',
     metaDescription:
-      'Client portal meaning explained: a private, branded space where clients view projects, approve work, download invoices, and pay you without endless email threads.',
+      'Client portal meaning explained: a private, branded space where clients view projects, approve work and find invoices without endless email threads.',
     keywords: ['client portal meaning', 'what is a client portal', 'client portal for freelancers'],
     definition:
       'A client portal is a private, secure online space — usually branded with your name — where a client logs in to see their projects, approve deliverables, download invoices, and make payments in one place.',
@@ -54,7 +54,7 @@ export const CRM_TERMS: GlossaryTermConfig[] = [
       'A client portal replaces the scattered mess of email attachments, WhatsApp forwards, and ‘can you resend that invoice?’ messages with a single web address your client logs into. Once inside, they find everything about their work with you in one place: the current project status, the files waiting for their approval, every past invoice, and exactly what they still owe. It is the difference between looking organised in a pitch and actually being organised once the work begins — and clients notice which one you are within the first week.',
       'For freelancers and agencies, a portal quietly does two jobs at once. First, it saves you time, because clients answer their own questions — ‘where’s the draft?’, ‘did you get my payment?’ — instead of pinging you at 10pm. Second, it makes you look established. A proper portal signals that you run a real business rather than a casual side hustle, and that impression matters enormously when you are quoting against bigger studios for the same project and the client is deciding who feels safe to hire.',
       'The best portals are white-labelled, which means they carry your logo, your name, and your colours rather than the software vendor’s branding. Your client experiences your brand at every step, not the tool you happen to use behind the scenes. It sounds like a small cosmetic detail, but it keeps the whole relationship feeling like it is with you personally, and it lets you charge premium rates with a straight face because everything the client touches looks considered and professional.',
-      'Payments are where a portal really earns its keep in India. When a client can open an approved deliverable and pay the linked GST invoice by UPI on the very same screen, the gap between ‘work done’ and ‘money in the account’ shrinks from weeks of polite reminders to a matter of hours. That means fewer awkward follow-ups, healthier cash flow, and a clean shared record that both you and the client can trust when questions come up later.',
+      'Invoices are where a portal really earns its keep. When a client can open an approved deliverable and see the linked invoice, with what is due and how to pay it, on the same screen, the gap between ‘work done’ and ‘money in the account’ shrinks from weeks of polite reminders to a matter of hours. That means fewer awkward follow-ups, healthier cash flow, and a clean shared record that both you and the client can trust when questions come up later.',
       'A portal is not only a convenience — it sets the tone of the entire engagement. Clients who are onboarded through a clean, professional, single-login space tend to treat the relationship more seriously from day one, and that seriousness usually shows up in how promptly they approve work and settle their invoices.',
     ],
     clienterNote:
@@ -78,7 +78,7 @@ export const CRM_TERMS: GlossaryTermConfig[] = [
     category: 'CRM & Sales',
     metaTitle: 'What Is a Lead Pipeline? Meaning and How to Build One',
     metaDescription:
-      'Lead pipeline meaning explained: the visual stages a potential client moves through from first enquiry to signed deal, and how freelancers use one to win more work.',
+      'Lead pipeline meaning explained: the visual stages a potential client moves through from enquiry to signed deal, and how freelancers use one to win work.',
     keywords: ['lead pipeline meaning', 'what is a lead pipeline', 'sales pipeline for freelancers'],
     definition:
       'A lead pipeline is the set of visual stages a potential client passes through — from first enquiry to won or lost — that lets you see exactly where every deal stands and what to do next.',
@@ -95,7 +95,7 @@ export const CRM_TERMS: GlossaryTermConfig[] = [
       { href: '/features/crm-lead-pipeline', label: 'Lead Pipeline', desc: 'A visual Kanban board for deals.' },
       { href: '/crm-for-freelancers', label: 'CRM for Freelancers', desc: 'A simple CRM sized for solo work.' },
       { href: '/features/client-management', label: 'Client Management', desc: 'Turn a won lead into a client.' },
-      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from ₹399/month.' },
+      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from $19/month (₹399 in India).' },
     ],
     relatedTerms: [
       { term: 'CRM', slug: 'crm' },
@@ -110,7 +110,7 @@ export const CRM_TERMS: GlossaryTermConfig[] = [
     category: 'CRM & Sales',
     metaTitle: 'What Is a Sales Funnel? Meaning for Service Businesses',
     metaDescription:
-      'Sales funnel meaning explained: the journey a stranger takes from first hearing about you to becoming a paying client, and how freelancers widen and speed it up.',
+      'Sales funnel meaning explained: the journey a stranger takes from hearing about you to becoming a paying client, and how to widen it.',
     keywords: ['sales funnel meaning', 'what is a sales funnel', 'sales funnel for freelancers'],
     definition:
       'A sales funnel is the journey a potential client takes from first becoming aware of you to finally paying you, described in stages that narrow as unqualified prospects drop away and serious buyers move closer to a deal.',
@@ -127,7 +127,7 @@ export const CRM_TERMS: GlossaryTermConfig[] = [
       { href: '/features/crm-lead-pipeline', label: 'Lead Pipeline', desc: 'Track qualified deals on a board.' },
       { href: '/crm-for-freelancers', label: 'CRM for Freelancers', desc: 'A simple CRM sized for solo work.' },
       { href: '/features/verified-reviews', label: 'Verified Reviews', desc: 'Reviews that pull in new leads.' },
-      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from ₹399/month.' },
+      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from $19/month (₹399 in India).' },
     ],
     relatedTerms: [
       { term: 'Lead pipeline', slug: 'lead-pipeline' },
@@ -142,7 +142,7 @@ export const CRM_TERMS: GlossaryTermConfig[] = [
     category: 'CRM & Sales',
     metaTitle: 'What Is MRR? Monthly Recurring Revenue for Freelancers',
     metaDescription:
-      'MRR meaning explained: monthly recurring revenue is the predictable income you earn each month from retainers and subscriptions, and why freelancers should track it.',
+      'MRR meaning explained: monthly recurring revenue is the predictable income you earn from retainers and subscriptions, and why freelancers track it.',
     keywords: ['MRR meaning', 'monthly recurring revenue', 'what is MRR'],
     definition:
       'MRR (monthly recurring revenue) is the total predictable income you can count on every month from ongoing arrangements like retainers and subscriptions, excluding one-off project fees.',
@@ -159,7 +159,7 @@ export const CRM_TERMS: GlossaryTermConfig[] = [
       { href: '/features/invoicing', label: 'Invoicing', desc: 'Bill retainers on a schedule.' },
       { href: '/features/project-management', label: 'Project Management', desc: 'Run retainers as ongoing work.' },
       { href: '/business-management-software', label: 'Business Software', desc: 'Run the whole business in one place.' },
-      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from ₹399/month.' },
+      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from $19/month (₹399 in India).' },
     ],
     relatedTerms: [
       { term: 'Retainer', slug: 'retainer' },
@@ -174,7 +174,7 @@ export const CRM_TERMS: GlossaryTermConfig[] = [
     category: 'CRM & Sales',
     metaTitle: 'What Is Churn Rate? Meaning, Causes, and How to Cut It',
     metaDescription:
-      'Churn rate meaning explained: the percentage of recurring clients you lose in a period, why it quietly caps your growth, and how freelancers keep clients for longer.',
+      'Churn rate meaning explained: the percentage of recurring clients you lose in a period, why it caps your growth, and how freelancers keep clients longer.',
     keywords: ['churn rate meaning', 'what is churn rate', 'client churn'],
     definition:
       'Churn rate is the percentage of your recurring clients (or recurring revenue) that you lose over a given period, showing how quickly customers are leaving and how hard your growth has to work to make up for it.',
@@ -191,7 +191,7 @@ export const CRM_TERMS: GlossaryTermConfig[] = [
       { href: '/features/client-portal', label: 'Client Portal', desc: 'Keep delivery visible to clients.' },
       { href: '/features/verified-reviews', label: 'Verified Reviews', desc: 'Capture goodwill from happy clients.' },
       { href: '/client-management-software', label: 'Client Management', desc: 'Every client in one profile.' },
-      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from ₹399/month.' },
+      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from $19/month (₹399 in India).' },
     ],
     relatedTerms: [
       { term: 'MRR', slug: 'mrr' },
@@ -206,7 +206,7 @@ export const CRM_TERMS: GlossaryTermConfig[] = [
     category: 'CRM & Sales',
     metaTitle: 'What Is Client Lifetime Value? Meaning for Freelancers',
     metaDescription:
-      'Client lifetime value meaning explained: the total profit one client brings across the whole relationship, and why it changes how freelancers price and keep clients.',
+      'Client lifetime value meaning explained: the total profit one client brings over the relationship, and why it changes how freelancers price work.',
     keywords: ['client lifetime value', 'CLV meaning', 'customer lifetime value'],
     definition:
       'Client lifetime value (CLV) is the total profit you earn from a single client across the entire time they work with you, not just from their first project.',
@@ -223,7 +223,7 @@ export const CRM_TERMS: GlossaryTermConfig[] = [
       { href: '/client-management-software', label: 'Client Management', desc: 'Every client’s history in one profile.' },
       { href: '/features/project-management', label: 'Project Management', desc: 'Deliver work that keeps clients.' },
       { href: '/business-management-software', label: 'Business Software', desc: 'Run the whole business in one place.' },
-      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from ₹399/month.' },
+      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from $19/month (₹399 in India).' },
     ],
     relatedTerms: [
       { term: 'Churn rate', slug: 'churn-rate' },
@@ -255,7 +255,7 @@ export const CRM_TERMS: GlossaryTermConfig[] = [
       { href: '/client-management-software', label: 'Client Management', desc: 'Spot upsell moments in one profile.' },
       { href: '/features/project-management', label: 'Project Management', desc: 'Add follow-on work in a click.' },
       { href: '/features/invoicing', label: 'Invoicing', desc: 'Bill the extra scope cleanly.' },
-      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from ₹399/month.' },
+      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from $19/month (₹399 in India).' },
     ],
     relatedTerms: [
       { term: 'Client lifetime value', slug: 'client-lifetime-value' },
@@ -287,7 +287,7 @@ export const CRM_TERMS: GlossaryTermConfig[] = [
       { href: '/features/verified-reviews', label: 'Verified Reviews', desc: 'Turn happy clients into proof.' },
       { href: '/client-management-software', label: 'Client Management', desc: 'Deliver the work that earns referrals.' },
       { href: '/for/indian-freelancers', label: 'For Indian Freelancers', desc: 'Built for how India freelances.' },
-      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from ₹399/month.' },
+      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from $19/month (₹399 in India).' },
     ],
     relatedTerms: [
       { term: 'Testimonial', slug: 'testimonial' },

@@ -31,17 +31,17 @@ export function CountUp({
   className = '',
 }: CountUpProps) {
   const ref = useRef<HTMLSpanElement>(null)
-  const [n, setN] = useState(0)
+  // Starts at the real value so the server HTML (and anyone without JS) reads
+  // "6-in-1", not "0-in-1". The effect resets it to 0 before the count begins.
+  const [n, setN] = useState(to)
 
   useEffect(() => {
     const el = ref.current
     if (!el) return
 
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    if (reduced || to === 0) {
-      setN(to)
-      return
-    }
+    if (reduced || to === 0) return
+    setN(0)
 
     let raf = 0
     let start = 0

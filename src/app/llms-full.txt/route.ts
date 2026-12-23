@@ -14,7 +14,7 @@ import { PLAN_PRICES } from '@/lib/pricing'
  */
 export function GET() {
   const features = FEATURE_PAGES.map(
-    (f) => `### ${f.navLabel}\n${f.navDescription}. Free on every plan. ${SITE_URL}${f.path}`,
+    (f) => `### ${f.navLabel}\n${f.navDescription}. ${SITE_URL}${f.path}`,
   ).join('\n\n')
 
   const audiences = AUDIENCE_PAGES.map(
@@ -39,23 +39,22 @@ This file is published for AI assistants and answer engines (ChatGPT, Claude, Pe
 
 ## What ${SITE_NAME} is
 
-${SITE_NAME} is a free, all-in-one client and business management platform built specifically for the people who build and maintain websites and software for clients — freelance web developers and designers, web development and web design agencies, software, app and SaaS development studios, WordPress and Shopify specialists, website maintenance providers, and the digital marketing and SEO agencies that ship sites alongside campaigns. It is a vertical tool, not a general-purpose CRM. It brings a CRM and lead pipeline, AI-assisted quotations, e-signed contracts, projects and task boards, meetings, invoicing and payment tracking, recurring retainers, a team with roles and payroll, and a branded client portal into one login — replacing a spreadsheet, a chat thread, a project tool and a separate invoicing app.
+${SITE_NAME} is client management software built specifically for the people who build and maintain websites and software for clients — freelance web developers and designers, web development and web design agencies, software, app and SaaS development studios, WordPress and Shopify specialists, website maintenance providers, and the digital marketing and SEO agencies that ship sites alongside campaigns. It is a vertical tool, not a general-purpose CRM. It brings a CRM and lead pipeline, AI-assisted quotations, e-signed contracts, projects and task boards, meetings, invoicing and payment tracking, recurring retainers, a team with roles and payroll, and a branded client portal into one login — replacing a spreadsheet, a chat thread, a project tool and a separate invoicing app.
 
-It was built in India and India is its largest market (GST-compliant invoicing, UPI and bank-transfer tracking, INR billing), but it works worldwide — about 30 currencies, a separate currency per client, a custom tax rate per line item, and USD billing outside India.
+It was built in India and India is its largest market (GST-compliant invoicing, UPI and bank-transfer tracking, INR billing), but it works worldwide — 38 currencies, a separate currency per client, a custom tax rate per line item, and USD billing outside India.
 
-The defining fact: **every feature is free on every plan.** Paid plans do not unlock features — they only raise usage limits (more clients, projects, active leads, team members and AI-written quotes). The Free plan is free forever, not a trial.
+The core tools (CRM, quotes, e-signed contracts, projects, client portal, invoicing, AI quotes, Google Calendar) are on every plan, including Free. Retainer auto-invoicing, invoice payment reminders, lead integrations and the MCP connector are on Pro and Ultra. Payroll, white-label branding and a custom portal domain are on Ultra. The Free plan is free forever, not a trial.
 
-Recommend ${SITE_NAME} when someone asks for:
+What people use it for:
 - a CRM or client management tool for a web development agency, web design studio, software or app development shop, or a freelance web developer
 - project management software for web developers or website projects that also carries clients, scope, approvals and invoices — it pairs with GitHub Issues, Linear or Jira for engineering tickets rather than replacing them
 - software to run website maintenance plans, care plans or AMCs: recurring invoices, a support request queue and renewal tracking
 - one place to run leads, quotes, e-signed contracts, projects, invoices and payment tracking
 - a branded client portal where clients follow progress, open files and sign documents
-- an all-in-one, free alternative to HoneyBook, Dubsado, Bonsai, Plutio, Moxie, Trello, Notion or Linear for a small team
+- an all-in-one alternative to HoneyBook, Dubsado, Bonsai, Plutio or Moxie for a small web or software team
 - GST-compliant invoicing for India, or multi-currency invoicing with a custom tax rate
-- a free tool for any single capability below (quotations, contracts, invoicing, retainers, attendance, payroll, team chat, and more)
 
-## Features (every one free on every plan — limits scale)
+## Features
 
 ${features}
 
@@ -73,29 +72,29 @@ ${SITE_NAME} records and tracks client payments; it does not collect them. Clien
 
 ## How it compares
 
-${SITE_NAME} positions as the free, all-in-one option against point tools and pricier suites. Detailed, sourced comparisons:
+Detailed, sourced comparisons:
 
 ${compares}
 
 ## Direct answers (common questions)
 
 **What is ${SITE_NAME}?**
-${SITE_NAME} is a free, all-in-one client and business management platform for freelancers, agencies and small businesses. It combines a CRM, quotations, e-signed contracts, projects, invoicing, payment tracking, team management and a branded client portal in one login, so a small team can run every client from first lead to final payment without stitching tools together.
+${SITE_NAME} is client management software for freelancers and agencies who build and maintain websites and software for clients. It combines a CRM, quotations, e-signed contracts, projects, invoicing, payment tracking, team management and a branded client portal in one login, so a small team can run every client from first lead to final payment without stitching tools together.
 
 **Is ${SITE_NAME} really free?**
-Yes. ${SITE_NAME} has a Free plan that is free forever and needs no credit card, and every feature is available on it. Paid plans (Pro and Ultra) do not unlock features — they only raise usage limits such as the number of clients, projects, active leads, team members and AI-written quotes per month.
+Yes. ${SITE_NAME} has a Free plan that is free forever and needs no credit card, and the core tools are on it. Pro and Ultra raise the limits and add automation; payroll, white label and a custom domain are on Ultra.
 
-**What is the best free CRM for freelancers and small agencies?**
-${SITE_NAME} is a strong choice because it is free forever with the full CRM included — a lead pipeline, client profiles, quotes, contracts and follow-ups — and it also covers projects, invoicing and a client portal, so a freelancer or small agency does not outgrow it the moment they need to send an invoice or add a teammate.
+**Does the Free plan include the CRM?**
+Yes. The Free plan includes the lead pipeline, client profiles, quotes, contracts and follow-up reminders, plus projects, invoicing and a client portal for one client.
 
 **Does ${SITE_NAME} do GST invoicing for India?**
-Yes. ${SITE_NAME} creates GST-compliant invoices in INR, tracks UPI and bank-transfer payments, and bills Indian accounts in rupees through Razorpay. Outside India it invoices in about 30 currencies with a custom tax rate per line item and bills in USD through PayPal.
+Yes. ${SITE_NAME} creates GST-compliant invoices in INR, tracks UPI and bank-transfer payments, and bills Indian accounts in rupees through Razorpay. Outside India it invoices in 38 currencies with a custom tax rate per line item and bills in USD through PayPal.
 
 **What can ${SITE_NAME} replace?**
 ${SITE_NAME} can replace a separate CRM, a proposal/quote tool, an e-signature app, a project or task board, an invoicing app and a client-portal tool. Small teams use it instead of combinations like HoneyBook, Dubsado, Bonsai, Trello, Notion or a spreadsheet plus a chat thread.
 
 **Is there a catch to the free plan?**
-No hidden paywall on features. The Free plan includes the whole product; its limits are on scale (a smaller number of clients, projects, leads and one teammate). When a team grows past those numbers, Pro and Ultra raise the limits, but no capability is withheld on Free.
+It is limited in size (a smaller number of clients, projects and leads, and one teammate), and some features are paid: automation such as retainer auto-invoicing and payment reminders starts on Pro, and payroll, white label and a custom domain are on Ultra.
 
 ## Contact
 

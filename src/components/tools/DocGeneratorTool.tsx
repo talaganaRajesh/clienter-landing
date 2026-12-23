@@ -75,9 +75,9 @@ export function DocGeneratorTool({ slug }: { slug: string }) {
       {/* Output */}
       <div className="flex flex-col">
         <div className="flex items-center justify-between">
-          <h3 className="font-display text-sm font-bold uppercase tracking-[0.16em] text-stone-400">
+          <h2 className="font-display text-sm font-bold uppercase tracking-[0.16em] text-stone-400">
             {spec.outputTitle}
-          </h3>
+          </h2>
           <div className="flex gap-2">
             <button
               type="button"

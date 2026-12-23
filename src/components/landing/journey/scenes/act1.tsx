@@ -89,7 +89,7 @@ function LeadCard({
     >
       <div className="mb-2 flex items-start justify-between gap-2">
         <div className="min-w-0 flex-1">
-          <h4 className="truncate text-sm font-semibold text-ink">{name}</h4>
+          <div className="truncate text-sm font-semibold text-ink">{name}</div>
           <p className="mt-0.5 flex items-center gap-1 truncate text-xs text-ink-muted">
             <Building2 className="h-3 w-3 shrink-0 text-stone-400" aria-hidden />
             {company}
@@ -285,7 +285,7 @@ export function LeadDrawer({ beat }: SceneProps) {
       <div className="absolute inset-y-0 right-0 z-40 flex w-[950px] flex-col bg-canvas shadow-lift-4">
         <div className="flex items-start justify-between gap-4 px-7 pb-4 pt-6">
           <div className="min-w-0">
-            <h2 className="truncate text-2xl font-bold tracking-tight text-ink">{CLIENT.name}</h2>
+            <div className="truncate text-2xl font-bold tracking-tight text-ink">{CLIENT.name}</div>
             <span className="mt-1.5 inline-flex">
               <Badge tone="green">Won</Badge>
             </span>
@@ -310,7 +310,7 @@ export function LeadDrawer({ beat }: SceneProps) {
 
         <div className="grid min-h-0 flex-1 grid-cols-5 gap-5 px-7 pb-6">
           <Card className="col-span-3 !p-5">
-            <h3 className="mb-4 text-base font-semibold text-ink">Lead Details</h3>
+            <div className="mb-4 text-base font-semibold text-ink">Lead Details</div>
             <div className="space-y-3">
               <Field label="Contact Name" value={CLIENT.contact} />
               <div className="grid grid-cols-2 gap-3">
@@ -335,7 +335,7 @@ export function LeadDrawer({ beat }: SceneProps) {
 
           <div className="col-span-2 flex min-h-0 flex-col gap-4">
             <Card className="!p-5">
-              <h3 className="mb-4 text-base font-semibold text-ink">Pipeline</h3>
+              <div className="mb-4 text-base font-semibold text-ink">Pipeline</div>
               <div className="space-y-3">
                 <Select label="Stage" value="Won" />
                 <Select label="Assigned To" value={`${'Rajesh'} (you)`} />
@@ -357,7 +357,7 @@ export function LeadDrawer({ beat }: SceneProps) {
             </Card>
 
             <Card className="min-h-0 flex-1 !p-5">
-              <h3 className="mb-3 text-base font-semibold text-ink">Activity</h3>
+              <div className="mb-3 text-base font-semibold text-ink">Activity</div>
               <ol className="space-y-3">
                 {[
                   ['Stage changed to Won', CLIENT.won],

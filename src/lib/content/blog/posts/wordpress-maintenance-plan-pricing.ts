@@ -5,8 +5,9 @@ export const POST: BlogPost = {
   title: 'Website Maintenance Plan Pricing: What to Charge and What to Include',
   metaTitle: 'Website Maintenance Plan Pricing Guide',
   description:
-    'How to build and price website care plans — three tier templates, what belongs in each, what to exclude, how to sell them at launch, and how to tell when a plan has become unprofitable.',
+    'How to price website care plans: three tier templates, a costing worksheet, what to exclude, inherited sites, and when a plan has stopped paying.',
   date: '2026-11-22',
+  updated: '2026-12-22',
   author: 'Talagana Rajesh',
   category: 'Web & software projects',
   categorySlug: 'web-development',
@@ -49,6 +50,38 @@ export const POST: BlogPost = {
     { type: 'p', text: 'Two things make these numbers work. First, unused hours do not roll over — state it plainly, because rollover turns a predictable plan into a liability that accumulates against you. Second, price the technical layer so it is profitable even if the client uses every included hour; the allowance is the part that sells, not the part that funds it.' },
     { type: 'callout', text: 'A useful floor: whatever your plan costs, it should exceed your hourly rate multiplied by the included hours, plus the real cost of the tooling and the time the technical layer takes. If a ₹6,000 plan includes an hour of work at a ₹1,800 rate, you have ₹4,200 to cover updates, backups, monitoring, reporting and margin. That is tight but workable. At ₹3,000 it is not a plan, it is a donation.' },
 
+    { type: 'h2', text: 'Cost the technical layer before you price it', id: 'cost-the-technical-layer' },
+    { type: 'p', text: 'The price ranges above are only useful as a check. Your own floor comes from a short worksheet, filled in once per type of site and then reused.' },
+    { type: 'ol', items: [
+      'List every recurring task for one site and how often it runs: updates, backup checks, security review, form test, report.',
+      'Time each task on a real site for one month. Include the login, the staging check and the message to the client, not only the click on “update”.',
+      'Add an allowance for the bad month. If one update in ten causes a problem that takes two hours, that is twelve minutes on every update.',
+      'Multiply the monthly minutes by your hourly cost, not your selling rate.',
+      'Add tooling per site: your backup, monitoring and licence subscriptions divided by the number of sites that use them.',
+      'Add the included work hours at your full rate, because you could have sold those hours elsewhere.',
+      'Add your margin, then compare the result with the ranges above. If it lands well over, reduce what is included before you reduce the price.',
+    ] },
+    { type: 'p', text: 'The order of the last step matters. Cutting the price of the same work produces a plan you will resent. Moving updates from weekly to monthly produces a cheaper plan you can still deliver properly.' },
+    { type: 'table', headers: ['Site characteristic', 'What it adds to the plan'], rows: [
+      ['Online store or bookings', 'Updates need a test order on staging, and downtime needs a faster response'],
+      ['Many plugins, or an old page builder', 'More updates, more conflicts, a larger bad-month allowance'],
+      ['Several people editing', 'More accidental breakage, so more restores and more training questions'],
+      ['Custom code or integrations', 'Checks that cannot be automated, and third-party API changes'],
+      ['Client-owned premium licences', 'Less tooling cost for you, but renewals to track and chase'],
+    ] },
+
+    { type: 'h2', text: 'Taking over a site you did not build', id: 'taking-over-a-site' },
+    { type: 'p', text: 'Never quote a standard plan for an inherited site without looking inside it. You would be promising a response time on work you have not seen. Sell a one-off health check first, at a fixed fee, and make the plan conditional on the result.' },
+    { type: 'ul', items: [
+      'Confirm who owns the domain, the hosting and each licence, and that you can log in to all of them.',
+      'Take a full backup and restore it to staging. If it will not restore, that is the first job.',
+      'Record the core, theme and plugin versions, and flag anything abandoned by its developer.',
+      'Check for unknown administrator accounts and signs of an old compromise.',
+      'Submit every form and confirm that the message arrives.',
+      'Give the client a short list: fix before the plan starts, fix this quarter, and accept as it is.',
+    ] },
+    { type: 'p', text: 'The first group is quoted as a project. Rolling a cleanup into month one of a care plan means doing the largest piece of work for the smallest invoice.' },
+
     { type: 'h2', text: 'When to sell it', id: 'when-to-sell-it' },
     { type: 'p', text: 'At launch, and in the original proposal. These are the only two moments that work well.' },
     { type: 'p', text: 'Putting the maintenance plan in the build proposal frames it as part of owning a website rather than an upsell invented afterwards. Mentioning it again at handover — when the client is pleased, the site is new, and they are freshly aware how much goes into keeping it running — converts far better than an email six months later, by which time the site has started to drift and the conversation has an implied criticism in it.' },
@@ -65,7 +98,7 @@ export const POST: BlogPost = {
 
     { type: 'h2', text: 'Run it on something that remembers', id: 'run-it-on-something-that-remembers' },
     { type: 'p', text: 'The operational requirements for a maintenance book are narrow and unforgiving: invoices that raise themselves on each plan’s renewal date, requests logged against the client rather than scattered across chat, and a record of what each plan absorbed so renewals are priced from evidence. Miss the first and you lose whole months of revenue. Miss the second and you cannot do the third.' },
-    { type: 'p', text: 'That is what Clienter’s retainer handling is for — recurring invoices per client, a request queue fed by the client’s own portal, and the request history sitting on the client record when renewal comes around. Any system that does those three will beat a spreadsheet and a good memory, because the thing that fails first is always the memory.' },
+    { type: 'p', text: 'That is what Clienter’s retainer handling is for — recurring invoices per client (raised automatically on Pro and Ultra), a request queue fed by the client’s own portal, and the request history sitting on the client record when renewal comes around. Any system that does those three will beat a spreadsheet and a good memory, because the thing that fails first is always the memory.' },
 
     { type: 'h2', text: 'The summary', id: 'the-summary' },
     { type: 'p', text: 'Bundle insurance with visible work. Offer three tiers and let the client choose. Write the inclusions and the exclusions. Sell it in the build proposal and again at handover. Don’t roll hours over. Log every request. Review the price annually against what the plan actually consumed. Do that and maintenance becomes the most reliable revenue in your business rather than the most quietly expensive.' },
@@ -82,5 +115,7 @@ export const POST: BlogPost = {
     { href: '/features/retainer-management', label: 'Retainer Management', desc: 'Recurring invoices and renewal tracking.' },
     { href: '/blog/monthly-retainers-vs-project-pricing', label: 'Retainers vs project pricing', desc: 'Choosing the model that fits the work.' },
     { href: '/for/wordpress-developers', label: 'For WordPress Developers', desc: 'Builds and care plans in one workspace.' },
+    { href: '/blog/website-warranty-period', label: 'Website warranty period', desc: 'Where the free fixes end and the plan begins.' },
+    { href: '/tools/retainer-calculator', label: 'Retainer calculator', desc: 'Price the included hours.' },
   ],
 }

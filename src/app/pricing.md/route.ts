@@ -22,7 +22,7 @@ export function GET() {
 
   const text = `# Pricing — ${SITE_NAME}
 
-> ${SITE_NAME} is a free, all-in-one client and business management platform for freelancers, agencies and small businesses. Every feature is available on every plan, including Free — paid plans only raise the usage limits. There is no feature paywall and no free trial that expires; the Free plan is free forever.
+> ${SITE_NAME} is client management software for freelancers and agencies who build and maintain websites and software for clients. The core tools are on every plan, including Free. Paid plans raise the limits and add automation; payroll, white label and a custom domain are on Ultra. The Free plan is free forever, not a trial.
 
 Billing region is chosen at first checkout: India is billed in INR through Razorpay (UPI, cards, net banking, wallets); the rest of the world is billed in USD through PayPal. These are two separate price lists, not a currency conversion. All prices are per month; there is no annual lock-in and you can cancel anytime.
 
@@ -32,7 +32,7 @@ ${tiers}
 
 - Pricing model: flat per-plan, NOT per-seat. Adding team members does not raise the price within a plan's limit.
 - Free plan is permanent (not a trial). Full CRM, projects, quotes, e-signed contracts, invoicing, client portal and meetings are included on Free.
-- Paid tiers scale limits: number of clients, projects, active leads, team members and AI-written quotes per month. Payroll, white-label branding, custom portal domain and lead integrations are on the Ultra plan.
+- Paid tiers scale limits: number of clients, projects, active leads, team members and AI-written quotes per month. Retainer auto-invoicing, invoice payment reminders, lead integrations and the MCP connector are on Pro and Ultra. Payroll, white-label branding and a custom portal domain are on Ultra.
 - Payments: Clienter records and tracks client payments; it does not collect them. Clients pay the agency directly.
 - Full pricing page: ${SITE_URL}/pricing
 - Contact: ${CONTACT.support}

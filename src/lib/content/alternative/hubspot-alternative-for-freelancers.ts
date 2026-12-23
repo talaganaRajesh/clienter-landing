@@ -6,9 +6,9 @@ export const HUBSPOT_ALTERNATIVE: AlternativePageConfig = {
   path: '/alternatives/hubspot-alternative-for-freelancers',
   competitor: 'HubSpot',
   tagline: 'An all-in-one HubSpot alternative sized for a freelancer, not a sales team.',
-  metaTitle: 'Best HubSpot Alternative for Freelancers, India 2026',
+  metaTitle: 'Best HubSpot Alternative for Freelancers',
   metaDescription:
-    'Looking for a HubSpot alternative for freelancers? Clienter bundles clients, projects, GST invoicing, and a client portal in rupees — starting free.',
+    'Looking for a HubSpot alternative for freelancers? Clienter puts clients, projects, invoices and a client portal in one flat-priced tool, with a free plan.',
   keywords: [
     'hubspot alternative for freelancers',
     'hubspot alternative',
@@ -17,19 +17,19 @@ export const HUBSPOT_ALTERNATIVE: AlternativePageConfig = {
   ],
   ogTitle: 'The HubSpot alternative built for freelancers',
   ogDescription:
-    'Clienter is an all-in-one alternative to HubSpot for solo freelancers and small agencies — CRM, projects, GST invoices, and a client portal in one tool.',
+    'Clienter is an all-in-one alternative to HubSpot for solo freelancers and small agencies — CRM, projects, invoices, and a client portal in one tool.',
   breadcrumbLabel: 'HubSpot Alternative',
   eyebrow: 'HubSpot alternative',
   h1: 'The HubSpot alternative built for',
   h1Highlight: 'freelancers',
   subheading:
-    'HubSpot is a powerful CRM and marketing platform built for sales teams. Clienter keeps the parts a freelancer actually needs — clients, a simple pipeline, projects, GST invoices, and a client portal — in one rupee-priced tool you can start on free.',
+    'HubSpot is a powerful CRM and marketing platform built for sales teams. Clienter keeps the parts a freelancer actually needs — clients, a simple pipeline, projects, invoices, and a client portal — in one flat-priced tool you can start on free.',
   intro: {
     heading: 'Why freelancers look for a HubSpot alternative',
     body: [
       'HubSpot is, by any measure, an excellent product. Its free CRM is genuinely generous, its marketing and sales tools are deep, and for a growing sales team that lives inside a pipeline of deals, few things compete. If your day is about nurturing leads, sequencing emails, and reporting on a funnel, HubSpot earns its place.',
       'The trouble for a freelancer is that HubSpot is built around selling, not delivering. It has no built-in project management for the work you were actually hired to do, no GST-compliant invoicing, and no branded client portal out of the box. The free CRM is great, but the features that would round out a freelance business sit in paid tiers priced for teams — so you end up either paying a team-sized bill or bolting a separate project tool, an invoicing tool, and a portal on top.',
-      'Clienter is the alternative for people who don’t run a sales floor. It keeps a simple lead pipeline and clean client records, then adds the delivery side HubSpot leaves out — projects, GST invoicing, payments, and a client portal — all rupee-priced, and all usable from a free plan.',
+      'Clienter is the alternative for people who don’t run a sales floor. It keeps a simple lead pipeline and clean client records, then adds the delivery side HubSpot leaves out — projects, invoicing, payments, and a client portal — all at one flat price, and all usable from a free plan.',
     ],
   },
   whySwitch: {
@@ -48,7 +48,7 @@ export const HUBSPOT_ALTERNATIVE: AlternativePageConfig = {
     items: [
       { icon: Users, title: 'Clients & pipeline', desc: 'Clean client records and a simple Kanban lead pipeline — the CRM basics, without the sales-team overhead.' },
       { icon: KanbanSquare, title: 'Projects', desc: 'Boards, tasks, deadlines, and budgets for the work you were actually hired to do.' },
-      { icon: ReceiptText, title: 'GST invoicing', desc: 'GST-compliant invoices and quotations with your GSTIN, in rupees — no separate billing app.' },
+      { icon: ReceiptText, title: 'Invoicing', desc: 'Invoices and quotations in 38 currencies, GST-compliant for India. No separate billing app.' },
       { icon: FileSignature, title: 'Proposals & e-sign', desc: 'Send proposals and quotations clients can accept and sign digitally.' },
       { icon: LayoutDashboard, title: 'Client portal', desc: 'A branded portal where clients track work and download invoices (one client on Free, every client on Pro and Ultra).' },
       { icon: PieChart, title: 'Profit dashboard', desc: 'Payments and expenses roll up into a live view of what you’re actually earning.' },
@@ -78,21 +78,21 @@ export const HUBSPOT_ALTERNATIVE: AlternativePageConfig = {
       'Kanban projects, tasks, and budgets included',
       'GST invoices and quotations with your GSTIN',
       'Branded client portal (one client on Free, every client on Pro and Ultra)',
-      'Rupee pricing from a genuine free plan',
+      'One flat price, starting from a genuine free plan',
     ],
   },
   pricing: {
-    heading: 'One rupee-priced tool, not a team-sized bill',
+    heading: 'One flat-priced tool, not a team-sized bill',
     body: [
       'HubSpot’s free CRM is a real gift, and if all you ever needed was contact management it would be hard to beat. The catch for a freelancer is everything around it: the project, billing, and portal pieces either sit in paid tiers built for teams or come from separate products you stitch together and pay for on the side.',
-      'Clienter keeps it to one tool and one bill. It’s free forever for up to 3 clients and 5 projects — full pipeline, invoicing, and meetings included. Pro is $19/month (₹399 in India) and adds the branded client portal for every client, five team members, and higher limits, while Ultra at $39/month (₹799 in India) removes limits entirely. You can export your data anytime, so trying it costs you nothing but a signup.',
+      'Clienter keeps it to one tool and one bill. It’s free forever — full pipeline, invoicing, and meetings included. Pro is $19/month (₹399 in India) and adds the branded client portal for every client, five team members, and higher limits, and Ultra at $39/month (₹799 in India) makes clients, projects and team members unlimited. You can export your data anytime, so trying it costs you nothing but a signup.',
     ],
   },
   faqHeading: 'HubSpot alternative FAQs',
   faqs: [
     {
       q: 'What is the best HubSpot alternative for freelancers?',
-      a: 'The best HubSpot alternative for a freelancer is one that keeps a simple CRM but adds the delivery work HubSpot leaves out — projects, GST invoicing, payments, and a client portal. Clienter does exactly that in one rupee-priced tool, starting free and with Pro at $19/month (₹399 in India), so you’re not paying a team-sized bill to run a solo business.',
+      a: 'The best HubSpot alternative for a freelancer is one that keeps a simple CRM but adds the delivery work HubSpot leaves out — projects, GST invoicing, payments, and a client portal. Clienter does exactly that in one flat-priced tool, starting free and with Pro at $19/month (₹399 in India), so you’re not paying a team-sized bill to run a solo business.',
     },
     {
       q: 'Is Clienter cheaper than HubSpot?',
@@ -114,6 +114,6 @@ export const HUBSPOT_ALTERNATIVE: AlternativePageConfig = {
     { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from $19/month.' },
   ],
   ctaTitle: 'Get a CRM that also delivers the work',
-  ctaSubtitle: 'Start Clienter free and run clients, projects, and invoices in one rupee-priced tool.',
+  ctaSubtitle: 'Start Clienter free and run clients, projects, and invoices in one flat-priced tool.',
   asOf: 'July 2026',
 }

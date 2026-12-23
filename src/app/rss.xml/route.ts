@@ -33,7 +33,7 @@ export function GET() {
     <link>${SITE_URL}/blog</link>
     <atom:link href="${SITE_URL}/rss.xml" rel="self" type="application/rss+xml" />
     <description>${esc(SITE_DESCRIPTION)}</description>
-    <language>en-in</language>
+    <language>en</language>
 ${items}
   </channel>
 </rss>`

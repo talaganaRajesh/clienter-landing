@@ -9,7 +9,7 @@ export const FILE_MANAGEMENT: FeaturePageConfig = {
   icon: FolderKanban,
   metaTitle: 'Project & Client File Management for Agencies',
   metaDescription:
-    'Store files by project, client, and organisation in Clienter. Each level gets its own quota, files open through secure signed links, and everything sits next to the work.',
+    'Store files by project, client, and organisation in Clienter. Each level has its own quota, and files open through secure signed links next to the work.',
   keywords: [
     'project file management',
     'client file storage',
@@ -63,7 +63,7 @@ export const FILE_MANAGEMENT: FeaturePageConfig = {
   faqs: [
     { q: 'Can I store files at different levels?', a: 'Yes. A file can live on a specific project, on a client, or across the whole organisation — each level with its own storage quota — so documents sit exactly where they belong.' },
     { q: 'Are shared files secure?', a: 'Yes. Files open through signed links that expire, so what you share stays private and a stale URL can’t be used to reopen a document later.' },
-    { q: 'Is file management free?', a: 'Yes. File management is free on every plan, including Free. Plans differ only on how much storage you get, never on access to the feature itself.' },
+    { q: 'Is file management free?', a: 'Yes. File management is free on every plan, including Free. How much storage you get depends on your plan.' },
   ],
   ctaTitle: 'Give every file a proper home',
   ctaSubtitle: 'Start free and keep your files beside the work they belong to. No credit card required.',

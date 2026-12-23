@@ -7,9 +7,9 @@ export const ATTENDANCE_TRACKING: FeaturePageConfig = {
   navLabel: 'Attendance & Leave',
   navDescription: 'Daily attendance, leave requests and approvals for your team',
   icon: CalendarCheck,
-  metaTitle: 'Free Attendance & Leave Management System — Clienter',
+  metaTitle: 'Free Attendance & Leave Management System',
   metaDescription:
-    'How attendance and leave management works in Clienter: mark your team present each day, let members request leave, approve it as owner, and review clear reports.',
+    'Attendance and leave management in Clienter: mark your team present each day, let members request leave, approve it as owner, and review clear reports.',
   keywords: [
     'free attendance management system',
     'leave management software',
@@ -63,7 +63,7 @@ export const ATTENDANCE_TRACKING: FeaturePageConfig = {
   faqs: [
     { q: 'Who can approve leave requests?', a: 'The owner and admins. A team member raises a leave request from their own login with the dates and a reason, and an admin or the owner approves or declines it — so every day off has a clear sign-off rather than a verbal yes.' },
     { q: 'Does attendance connect to payroll?', a: 'Yes. Attendance sits with your Team and Payroll, so the days each person worked and the leave they took are already recorded when you run payroll for the month — no re-counting from a chat thread.' },
-    { q: 'Is attendance tracking really free?', a: 'Yes — attendance marking, leave requests, approvals, and reports are free on every plan. Limits only apply to volume as your team grows, never to the features themselves.' },
+    { q: 'Is attendance tracking really free?', a: 'Yes — attendance marking, leave requests, approvals, and reports are free on every plan. How many teammates you can add depends on your plan.' },
   ],
   ctaTitle: 'Put your team’s attendance on record',
   ctaSubtitle: 'Start free and track attendance and leave for your whole team today. No credit card required.',

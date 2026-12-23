@@ -5,13 +5,14 @@ import { PageShell } from '@/components/marketing/PageShell'
 import { Band, Title, Card } from '@/components/landing/lp'
 import { JsonLd } from '@/components/marketing/JsonLd'
 import { breadcrumbSchema } from '@/lib/structured-data'
+import { buildMetadata } from '@/lib/seo/metadata'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: 'Contact Support',
   description:
     'Get help from the Clienter support team. Email us at support@clienter.co.in or use the Help button inside the app.',
-  alternates: { canonical: '/help/contact' },
-}
+  path: '/help/contact',
+})
 
 export default function HelpContactPage() {
   return (

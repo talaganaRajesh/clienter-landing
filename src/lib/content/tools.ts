@@ -16,9 +16,9 @@ export const TOOLS: ToolConfig[] = [
     tagline: 'Create a professional, GST-ready invoice PDF in seconds.',
     kind: 'external',
     externalHref: '/invoice',
-    metaTitle: 'Free Invoice Generator India — Clienter',
+    metaTitle: 'Free Invoice Generator',
     metaDescription:
-      'Create free, professional GST invoices online and download a PDF in seconds. No signup. Built for Indian freelancers and small businesses.',
+      'Create a professional invoice online and download the PDF in seconds. No signup. For web and software freelancers and studios.',
     keywords: ['free invoice generator', 'invoice generator india'],
     eyebrow: 'Invoice generator',
     h1: 'Free invoice',
@@ -89,7 +89,7 @@ export const TOOLS: ToolConfig[] = [
     kind: 'calculator',
     metaTitle: 'Project Cost Calculator — Estimate & Quote a Project',
     metaDescription:
-      'Free project cost estimator for freelancers and agencies. Enter hours, rate, materials and margin to get your total cost and a profitable quote, in 9 currencies.',
+      'Free project cost estimator for freelancers and agencies. Enter hours, rate, materials and margin for total cost and a profitable quote in 9 currencies.',
     keywords: ['project cost calculator', 'project cost estimator', 'how to quote a project'],
     eyebrow: 'Project cost',
     h1: 'Project cost',
@@ -324,7 +324,7 @@ export const TOOLS: ToolConfig[] = [
     kind: 'docgen',
     metaTitle: 'GST Invoice Generator — Free GST Invoice Format (India)',
     metaDescription:
-      'Free GST invoice generator for India. Fill your GSTIN, amount, and rate to build a correct GST invoice draft with the CGST/SGST or IGST split. Copy or download.',
+      'Free GST invoice generator for India. Fill your GSTIN, amount, and rate to build a GST invoice draft with the CGST/SGST or IGST split. Copy or download.',
     keywords: ['gst invoice generator', 'gst invoice format', 'gst invoice online'],
     eyebrow: 'GST invoice',
     h1: 'GST invoice',
@@ -465,8 +465,8 @@ export const TOOLS: ToolConfig[] = [
     kind: 'docgen',
     metaTitle: 'Free Freelance Contract Template Generator',
     metaDescription:
-      'Free freelance contract generator. Fill in the parties, fee, and terms to draft a plain-language service agreement you can copy or download. Not legal advice.',
-    keywords: ['freelance contract template india', 'contract generator', 'freelance agreement'],
+      'Free contract generator for web and software freelancers. Fill in the parties, fee, warranty and terms, then copy or download the draft. Not legal advice.',
+    keywords: ['freelance contract generator', 'web design contract generator', 'freelance agreement'],
     eyebrow: 'Contract',
     h1: 'Contract',
     h1Highlight: 'generator',
@@ -497,8 +497,8 @@ export const TOOLS: ToolConfig[] = [
     related: [
       { href: '/tools/proposal-template-generator', label: 'Proposal Generator', desc: 'Win the work first.' },
       { href: '/glossary/scope-of-work', label: 'Scope of work', desc: 'Define what’s in and out.' },
-      { href: '/glossary/nda', label: 'NDA', desc: 'When you need a confidentiality agreement.' },
-      { href: '/for/freelancers', label: 'For Freelancers', desc: 'Run your freelance business in one place.' },
+      { href: '/templates/freelance-contract-template', label: 'Full contract template', desc: 'The longer version, for web projects.' },
+      { href: '/blog/web-development-contract-essentials', label: 'What each clause does', desc: 'The reasoning behind a web contract.' },
     ],
     ctaTitle: 'Get it in writing, then get to work',
     ctaSubtitle: 'Clienter handles proposals, e-signatures, and invoices. Start free.',
@@ -523,7 +523,7 @@ export const TOOLS: ToolConfig[] = [
       {
         heading: 'How to chase a late payment (without the awkwardness)',
         body: [
-          'The best reminders are calm, specific, and easy to act on. Reference the exact invoice number and amount, state the due date, and make it simple to pay — offer to resend the invoice or share bank or UPI details. A friendly nudge is usually enough the first time; most late payments are oversight, not refusal.',
+          'The best reminders are calm, specific, and easy to act on. Reference the exact invoice number and amount, state the due date, and make it simple to pay — offer to resend the invoice or share your payment details. A friendly nudge is usually enough the first time; most late payments are oversight, not refusal.',
           'If a friendly reminder goes unanswered, escalate the tone rather than the volume. This generator gives you a warm version and a firmer follow-up — type “firm” in the tone field for the stronger one — so you always have the right words ready without staring at a blank email.',
         ],
       },
@@ -625,24 +625,24 @@ export const TOOLS: ToolConfig[] = [
         heading: 'Turn hours into accurate invoices',
         body: [
           'A timesheet is only useful if it feeds your billing. At the end of a week or month, total the billable hours, multiply by your rate, and that’s your invoice line — no guesswork, no under-billing the hours you actually worked. Keeping the record also protects you if a client questions the bill.',
-          'Retyping hours from a timesheet into an invoice is exactly the kind of admin that eats freelance evenings. In Clienter, billable work ties to projects and flows into invoices, so the hours you track become the invoice you send without copying anything twice.',
+          'Retyping hours from a timesheet into an invoice is exactly the kind of admin that eats freelance evenings. Clienter has no time tracker, so keep this timesheet or a dedicated tracker for the hours. It does keep each project and its invoices together, so the total goes onto an invoice that already has the client and project details.',
         ],
       },
     ],
     faqHeading: 'Timesheet FAQs',
     faqs: [
       { q: 'Why should freelancers use a timesheet?', a: 'It shows which projects and clients are actually profitable, justifies hourly and retainer invoices, and stops you under-billing the hours you really worked — even if you mostly charge fixed prices.' },
-      { q: 'How do I turn a timesheet into an invoice?', a: 'Total the billable hours, multiply by your rate, and that’s your invoice line. Keep the timesheet as the record behind the bill. Clienter ties billable work to invoices so you don’t retype it.' },
+      { q: 'How do I turn a timesheet into an invoice?', a: 'Total the billable hours, multiply by your rate, and that’s your invoice line. Keep the timesheet as the record behind the bill, and attach it when you send the invoice.' },
       { q: 'Is this timesheet free?', a: 'Yes — generate a weekly timesheet template, then copy or download it as a text file, free and with no signup.' },
     ],
     related: [
       { href: '/tools/freelance-rate-calculator', label: 'Rate Calculator', desc: 'Set the rate your hours bill at.' },
       { href: '/glossary/billable-hours', label: 'Billable hours', desc: 'What counts as billable.' },
       { href: '/glossary/utilization-rate', label: 'Utilization rate', desc: 'How much of your time is billable.' },
-      { href: '/features/project-management', label: 'Project Management', desc: 'Tie hours to projects in Clienter.' },
+      { href: '/features/project-management', label: 'Project Management', desc: 'Boards, stages and deadlines per client.' },
     ],
-    ctaTitle: 'Track once, invoice automatically',
-    ctaSubtitle: 'Clienter turns tracked work into invoices. Start free.',
+    ctaTitle: 'Turn finished work into an invoice',
+    ctaSubtitle: 'Clienter keeps clients, projects and invoices in one place. Start free.',
   },
 ]
 

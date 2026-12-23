@@ -47,7 +47,7 @@ const MILESTONES: { icon: LucideIcon; phase: string; title: string; desc: string
     icon: Lightbulb,
     phase: 'The idea',
     title: 'One place for the whole business',
-    desc: 'What if clients, projects, invoices, payments, meetings, and team lived together — designed around how Indian freelancers actually work?',
+    desc: 'What if clients, projects, invoices, payments, meetings, and team lived together — designed around how web and software freelancers actually work?',
   },
   {
     icon: Hammer,
@@ -67,8 +67,8 @@ const MILESTONES: { icon: LucideIcon; phase: string; title: string; desc: string
 const VALUES: { icon: LucideIcon; title: string; desc: string }[] = [
   {
     icon: Target,
-    title: 'Focused on freelancers',
-    desc: 'We don’t try to be everything for everyone. Every feature is shaped by the real, daily workflow of independent freelancers and small agencies — especially in India.',
+    title: 'Focused on people who build',
+    desc: 'We don’t try to be everything for everyone. Every feature is shaped by the real, daily workflow of freelancers and small agencies who build websites and software for clients.',
   },
   {
     icon: Heart,
@@ -127,26 +127,24 @@ function AudienceChip({ label }: { label: string }) {
 }
 
 export default function AboutPage() {
-  // Person schema connecting the founder to the brand — helps Google build the
-  // knowledge graph around your name and content.
-  const personSchema = {
+  // The founder's Person node is already on every page, inside the Organization
+  // (`founder` in organizationSchema). Restating it here with a different job
+  // title gave Google two versions of one @id, so this page only says what it is
+  // about.
+  const aboutPageSchema = {
     '@context': 'https://schema.org',
-    '@type': 'Person',
-    // Same @id as the `founder` node in organizationSchema, and worksFor points
-    // at the Organization by @id rather than restating it inline — so the two
-    // nodes join into one graph instead of sitting beside each other.
-    '@id': `${SITE_URL}/#founder`,
-    name: FOUNDER.name,
-    jobTitle: 'Founder',
-    worksFor: { '@id': `${SITE_URL}/#organization` },
-    sameAs: Object.values(SOCIALS),
+    '@type': 'AboutPage',
+    '@id': `${SITE_URL}/about`,
+    url: `${SITE_URL}/about`,
+    isPartOf: { '@id': `${SITE_URL}/#website` },
+    about: { '@id': `${SITE_URL}/#organization` },
   }
 
   return (
     <PageShell>
       <JsonLd
         data={[
-          personSchema,
+          aboutPageSchema,
           breadcrumbSchema([
             { name: 'Home', path: '/' },
             { name: 'About', path: '/about' },
@@ -185,8 +183,8 @@ export default function AboutPage() {
                 <strong className="font-semibold text-lp-heading">
                   clients, projects, invoices, payments, meetings, and team
                 </strong>{' '}
-                into one beautiful, fast workspace, designed for how Indian freelancers and small
-                agencies actually work, right down to ₹ invoicing and GST.
+                into one beautiful, fast workspace, designed for how freelancers and small agencies who
+                build websites and software actually work, wherever their clients are.
               </p>
             </Reveal>
             <Reveal delay={120} className="space-y-5 text-[17px] leading-[1.7] text-lp-copy sm:text-[18px]">
@@ -197,6 +195,10 @@ export default function AboutPage() {
               <p className="border-l-2 border-lp-lineStrong pl-5 text-[17px] font-medium text-lp-ink">
                 One workspace. Every part of your business. Built so the tool gets out of your way
                 and lets you do the work.
+              </p>
+              <p className="text-[15px] leading-[1.7] text-lp-muted">
+                This is Clienter at clienter.co.in, built by {FOUNDER.name}. The website clienter.ai
+                belongs to a different company with a different product.
               </p>
             </Reveal>
           </div>
@@ -368,7 +370,14 @@ export default function AboutPage() {
           </Marquee>
         </Reveal>
 
-        <div className="mt-14 text-center">
+        <div className="mt-14 flex flex-wrap items-center justify-center gap-x-8 gap-y-4 text-center">
+          <Link
+            href="/for"
+            className="inline-flex items-center gap-1.5 font-semibold text-lp-brand transition-colors hover:text-lp-brandDeep"
+          >
+            Find the guide for your kind of work
+            <ArrowRight className="h-4 w-4" />
+          </Link>
           <Link
             href="/contact"
             className="inline-flex items-center gap-1.5 font-semibold text-lp-brand transition-colors hover:text-lp-brandDeep"

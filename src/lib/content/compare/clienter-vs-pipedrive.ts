@@ -5,9 +5,9 @@ export const CLIENTER_VS_PIPEDRIVE: ComparePageConfig = {
   path: '/compare/clienter-vs-pipedrive',
   competitor: 'Pipedrive',
   competitorCategory: 'sales-first CRM with a visual pipeline',
-  metaTitle: 'Clienter vs Pipedrive: The Honest Comparison (2026)',
+  metaTitle: 'Clienter vs Pipedrive: The Honest Comparison',
   metaDescription:
-    'Clienter vs Pipedrive compared for freelancers and small agencies — features, ₹ pricing, and who each is really built for. See the honest breakdown.',
+    'Pipedrive is a sales-first CRM; Clienter carries on into projects, invoices and a client portal. Compare features, pricing and who each one fits.',
   keywords: [
     'clienter vs pipedrive',
     'pipedrive alternative for freelancers',
@@ -72,7 +72,7 @@ export const CLIENTER_VS_PIPEDRIVE: ComparePageConfig = {
     heading: 'Pricing: sales seats vs an all-in-one',
     body: [
       'Pipedrive is a paid product priced per seat, with tiers that unlock more automation, reporting, and add-ons as you move up. It is reasonable value for a dedicated sales team, but the cost is per user and sales-focused — and it does not include the project delivery, invoicing, or client portal a services business needs, so those become extra tools and extra spend.',
-      'Clienter is all-in-one. There is a Free plan forever (up to 3 clients and 5 projects, with the full pipeline, invoicing, and meetings), Pro at $19/month (₹399 in India) — up to 20 clients, 40 projects, 5 team members, and the branded portal for every client), and Ultra at $39/month (₹799 in India) for unlimited everything. No per-seat sales-team pricing, because Clienter is not built for a sales floor.',
+      'Clienter is all-in-one. There is a Free plan forever (the full pipeline, invoicing, and meetings included), Pro at $19/month (₹399 in India) with higher limits and the branded portal for every client, and Ultra at $39/month (₹799 in India) with unlimited clients, projects and team members. No per-seat sales-team pricing, because Clienter is not built for a sales floor.',
       'The honest summary: Pipedrive is a strong, well-priced tool if all you need is a sales pipeline. But once you add the tools to actually deliver and bill the work, an all-in-one like Clienter usually costs less and involves far fewer logins.',
     ],
   },
@@ -114,7 +114,7 @@ export const CLIENTER_VS_PIPEDRIVE: ComparePageConfig = {
     },
     {
       q: 'Can Clienter invoice clients, or is that a separate tool?',
-      a: 'Clienter includes GST-compliant invoicing and quotations natively, alongside payment and expense tracking and a live profit dashboard. Pipedrive is a sales CRM, so billing usually relies on integrations or separate accounting tools. For Indian freelancers who want invoicing next to their clients and projects, Clienter’s built-in approach is simpler and priced in both USD and INR.',
+      a: 'Clienter includes GST-compliant invoicing and quotations natively, alongside payment and expense tracking and a live profit dashboard. Pipedrive is a sales CRM, so billing usually relies on integrations or separate accounting tools. For freelancers who want invoicing next to their clients and projects, Clienter’s built-in approach is simpler and priced in both USD and INR.',
     },
     {
       q: 'Which is cheaper, Clienter or Pipedrive?',

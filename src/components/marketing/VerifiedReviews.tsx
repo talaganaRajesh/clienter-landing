@@ -238,7 +238,9 @@ function ReviewPageMock() {
               />
             </div>
 
-            <p className="mt-3 text-center text-[10px] text-stone-400">Powered by Clienter</p>
+            <p className="mt-3 text-center text-[11px] text-stone-500">
+              Sample review page, with example reviews
+            </p>
           </div>
         </div>
       </Parallax>

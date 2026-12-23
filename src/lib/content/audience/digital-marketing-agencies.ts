@@ -14,7 +14,7 @@ export const DIGITAL_MARKETING_AGENCIES: AudiencePageConfig = {
   audience: 'Digital marketing agencies',
   metaTitle: 'Agency Management Software for Digital Marketing Teams',
   metaDescription:
-    'Agency management software for digital marketing teams — run every client account, retainer, campaign, and GST invoice in one place. Start free, no card.',
+    'Agency management software for digital marketing teams: run every client account, retainer, campaign and invoice in one place. Start free, no card.',
   keywords: [
     'agency management software for digital marketing',
     'digital marketing agency CRM',
@@ -22,7 +22,7 @@ export const DIGITAL_MARKETING_AGENCIES: AudiencePageConfig = {
     'retainer management for agencies',
     'agency client management software',
   ],
-  ogTitle: 'Agency Management Software for Digital Marketing — Clienter',
+  ogTitle: 'Agency management software for digital marketing',
   ogDescription:
     'Run every client account, retainer, report, and invoice in one workspace built for digital marketing agencies. Start free.',
   breadcrumbLabel: 'For Digital Marketing Agencies',
@@ -36,7 +36,7 @@ export const DIGITAL_MARKETING_AGENCIES: AudiencePageConfig = {
     body: [
       'Agency management software for digital marketing isn’t about scheduling posts or bidding on keywords — you already have specialist tools for the campaigns themselves. It’s about everything wrapped around them: the ten client accounts you’re accountable for, the retainers that have to keep renewing, the reports that prove you earned this month’s fee, and the invoices that need to go out on the first. Clienter is the layer that holds all of that together.',
       'Most growing agencies run this on a patchwork — a spreadsheet of clients, a folder of invoice templates, a project tool the clients can’t see, and a founder who’s the only one who knows the full picture. It works right up until you hit eight or ten accounts, and then the cracks show: a retainer lapses un-renewed, a report goes out late, a junior doesn’t realise a client is on thin ice.',
-      'Clienter replaces that patchwork with one workspace where every account, campaign, retainer, invoice and payment lives together — and your whole team can see the parts they’re meant to. It’s built for the Indian agency reality too: GST-compliant invoices, UPI and bank-transfer payment tracking, and flat pricing that doesn’t charge per seat.',
+      'Clienter replaces that patchwork with one workspace where every account, campaign, retainer, invoice and payment lives together — and your whole team can see the parts they’re meant to. It handles the money side too: invoices in 38 currencies (GST-compliant for India), payment tracking, and flat pricing that doesn’t charge per seat.',
     ],
   },
   pains: {
@@ -87,7 +87,7 @@ export const DIGITAL_MARKETING_AGENCIES: AudiencePageConfig = {
       },
       {
         title: '5. Bill, collect, and prove the value',
-        desc: 'Send a GST invoice on schedule, log the payment when it lands, and watch the live dashboard show profit per account — the exact number you need at renewal time.',
+        desc: 'Send the invoice on schedule, log the payment when it lands, and watch the live dashboard show profit per account — the exact number you need at renewal time.',
       },
     ],
   },
@@ -98,7 +98,7 @@ export const DIGITAL_MARKETING_AGENCIES: AudiencePageConfig = {
       { icon: Briefcase, title: 'Client accounts, organised', desc: 'One profile per brand you manage, with scope, contacts, files, logins and full history in a single place.' },
       { icon: FolderKanban, title: 'Campaigns on Kanban boards', desc: 'Every deliverable as a card with a deadline, owner and status — so nothing on any account quietly slips.' },
       { icon: Repeat, title: 'Retainer projects', desc: 'Set recurring retainers so monthly scope, billing and renewals are tracked instead of forgotten.' },
-      { icon: ReceiptText, title: 'GST invoices & quotations', desc: 'Branded, GST-compliant invoices and quotes that reuse each account’s details — export to PDF in a click.' },
+      { icon: ReceiptText, title: 'Invoices & quotations', desc: 'Branded invoices and quotes that reuse each account’s details — export to PDF in a click.' },
       { icon: ShieldCheck, title: 'Team roles & access', desc: 'Owner, admin and team roles so each account manager sees the clients they own — and only those.' },
       { icon: Eye, title: 'Branded client portal', desc: 'A branded portal that shows clients their progress, approvals and invoices — your client reporting, half done for you.' },
     ],
@@ -117,22 +117,22 @@ export const DIGITAL_MARKETING_AGENCIES: AudiencePageConfig = {
       'Every account in one profile the whole team can see',
       'Retainer projects that track scope, billing and renewals',
       'A live dashboard of progress and profit per account',
-      'GST invoices on schedule with payments tracked',
+      'Invoices on schedule with payments tracked',
       'A branded portal that shows clients exactly where things stand',
     ],
   },
   pricing: {
     heading: 'Priced for a growing agency, not per seat',
     body: [
-      'Start on the Free plan to run your first few accounts properly — up to 3 clients and 5 projects with the full CRM pipeline, invoicing and meetings, free forever. It’s enough to move one or two clients off spreadsheets and feel the difference before you pay anything.',
-      'As the roster grows, Pro is $19/month (₹399 in India) — up to 20 clients, 40 projects and 5 team members) and opens the branded client portal to every client your clients will actually see. Ultra at $39/month (₹799 in India) removes the limits for a full agency with unlimited accounts and team. No per-seat enterprise pricing, no annual lock-in — you add accounts and people as you win them.',
+      'Start on the Free plan to run your first few accounts properly, with the CRM pipeline, projects, invoicing and meetings, free forever. It’s enough to move one or two clients off spreadsheets and feel the difference before you pay anything.',
+      'As the roster grows, Pro is $19/month (₹399 in India) with higher limits and the branded client portal for every client. Ultra at $39/month (₹799 in India) gives a full agency unlimited clients, projects and team members. No per-seat enterprise pricing, no annual lock-in.',
     ],
   },
   faqHeading: 'Digital marketing agency FAQs',
   faqs: [
     {
       q: 'What is the best agency management software for digital marketing?',
-      a: 'The best agency management software for digital marketing handles the business around the campaigns — client accounts, retainers, deliverables, reporting and GST invoicing — rather than the ad platforms you already use. Clienter brings all of that into one workspace, with a branded client portal and pricing from $19/month (₹399 in India).',
+      a: 'The best agency management software for digital marketing handles the business around the campaigns — client accounts, retainers, deliverables, reporting and invoicing — rather than the ad platforms you already use. Clienter brings all of that into one workspace, with a branded client portal and pricing from $19/month (₹399 in India).',
     },
     {
       q: 'Does Clienter run our ad campaigns or schedule posts?',
@@ -151,7 +151,8 @@ export const DIGITAL_MARKETING_AGENCIES: AudiencePageConfig = {
     { href: '/features/client-portal', label: 'Client Portal', desc: 'The branded portal clients log into — under your brand.' },
     { href: '/features/project-management', label: 'Project Management', desc: 'Kanban boards, deadlines and budgets for every campaign.' },
     { href: '/for/seo-agencies', label: 'For SEO Agencies', desc: 'The same workspace, tuned for long-game SEO retainers.' },
-    { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from ₹399/month with the client portal.' },
+    { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from $19/month (₹399 in India) with the client portal.' },
+    { href: '/for/marketing-agencies', label: 'For broader marketing agencies', desc: 'Retainers and campaigns across channels.' },
   ],
   ctaTitle: 'Run the agency, not just the campaigns',
   ctaSubtitle: 'Create your free account and bring every client account, retainer and invoice into one workspace today.',

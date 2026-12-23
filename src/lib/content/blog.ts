@@ -4,7 +4,6 @@ import { POST as BEST_SOFTWARE } from './blog/posts/best-client-management-softw
 import { POST as GET_CLIENTS } from './blog/posts/how-to-get-freelance-clients-in-india'
 import { POST as INVOICE_FORMAT } from './blog/posts/freelance-invoice-format-india'
 import { POST as RETAINERS } from './blog/posts/monthly-retainers-vs-project-pricing'
-// Drafts — written, unlinked, noindex, out of the sitemap. See `draft` in _type.ts.
 import { POST as CLIENT_ONBOARDING } from './blog/posts/client-onboarding-process'
 import { POST as SCOPE_CREEP } from './blog/posts/how-to-prevent-scope-creep'
 import { POST as PROPOSAL_THAT_WINS } from './blog/posts/how-to-write-a-proposal-that-wins'
@@ -27,6 +26,8 @@ import { POST as WEB_DEV_CONTRACT } from './blog/posts/web-development-contract-
 import { POST as GET_WEB_DEV_CLIENTS } from './blog/posts/how-to-get-web-development-clients'
 import { POST as SOW_SOFTWARE } from './blog/posts/software-development-statement-of-work'
 import { POST as REVISION_ROUNDS } from './blog/posts/web-design-revision-rounds'
+import { POST as WARRANTY_PERIOD } from './blog/posts/website-warranty-period'
+import { POST as CLIENT_GONE_QUIET } from './blog/posts/client-stopped-responding-mid-project'
 
 export type { BlogPost }
 
@@ -67,6 +68,8 @@ export const ALL_BLOG_POSTS: BlogPost[] = [
   GET_WEB_DEV_CLIENTS,
   SOW_SOFTWARE,
   REVISION_ROUNDS,
+  WARRANTY_PERIOD,
+  CLIENT_GONE_QUIET,
 ].sort((a, b) => (a.date < b.date ? 1 : -1))
 
 /** Published posts — the list every index, archive, feed and related block uses. */
@@ -95,7 +98,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
     name: 'Web & software projects',
     slug: 'web-development',
     description:
-      'Running client website and software work — scoping and pricing builds, project workflow, launches, handovers, contracts, and the maintenance retainers that follow.',
+      'Running client website and software work: scoping and pricing builds, project workflow, launches, handovers, contracts and maintenance retainers.',
   },
   {
     name: 'Agency operations',

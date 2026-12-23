@@ -13,17 +13,17 @@ export const HELP_PROJECTS_LEADS_DOCUMENTS: Record<string, HelpArticle> = {
     category: 'Projects',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Projects', href: '/help/projects' },
+      { label: 'Projects', href: '/help#projects' },
       { label: 'How do I create a project?', href: '/help/projects/create' },
     ],
-    answer: 'You can create a project from the **Projects** page in your Clienter dashboard. Each project is linked to a client, has a deadline, and can contain tasks, milestones, files, and notes.',
+    answer: 'You can create a project from the **Projects** page. Each project belongs to a client and can have a deadline, tasks, files, meetings, and team members.',
     steps: [
       'Open **app.clienter.co.in** and go to **Projects** in the sidebar.',
       'Click the **+ New Project** button in the top-right corner.',
       'Enter a **project name** and select the **client** it belongs to. If the client doesn\'t exist yet, you can create one inline.',
       'Set the **start date** and **deadline**.',
-      'Choose a **billing type** — Fixed Price, Hourly, or Retainer (Pro/Ultra plans).',
-      'Add an optional **description** and any relevant **tags**.',
+      'Choose the **project type**: One-off Project or Monthly Retainer. This cannot be changed later.',
+      'Enter the budget, or the monthly fee and billing day for a retainer. Add a **description** if you want one.',
       'Click **Create Project**.',
     ],
     sections: [
@@ -31,13 +31,13 @@ export const HELP_PROJECTS_LEADS_DOCUMENTS: Record<string, HelpArticle> = {
         id: 'after-creation',
         heading: 'What to do after creating a project',
         level: 2,
-        content: 'Once your project is created, you can add tasks, upload files to the project vault, invite team members, and track time against the project. The project dashboard gives you an at-a-glance view of progress, upcoming deadlines, and recent activity.',
+        content: 'Once your project is created, you can add tasks, upload files, assign team members, and schedule meetings from the project page.',
       },
       {
         id: 'project-statuses',
         heading: 'Project statuses',
         level: 3,
-        content: 'Projects move through statuses: **Not Started**, **In Progress**, **On Hold**, **Completed**, and **Cancelled**. You can change the status from the project detail page at any time.',
+        content: 'A project is **New**, **Ongoing**, or **Completed**. You can change the status at any time.',
       },
     ],
     relatedLinks: [
@@ -46,7 +46,7 @@ export const HELP_PROJECTS_LEADS_DOCUMENTS: Record<string, HelpArticle> = {
     ],
     relatedDocs: [
       { title: 'Projects overview', href: '/docs/projects' },
-      { title: 'Task management', href: '/docs/projects/tasks' },
+      { title: 'Task management', href: '/docs/tasks' },
     ],
   },
 
@@ -54,43 +54,35 @@ export const HELP_PROJECTS_LEADS_DOCUMENTS: Record<string, HelpArticle> = {
     slug: 'projects/retainer-setup',
     title: 'How do I set up a retainer project?',
     metaTitle: 'Retainer Projects — Clienter Help',
-    metaDescription: 'Set up recurring retainer projects in Clienter with automatic invoicing cycles, hour pools, and rollover settings. Available on Pro and Ultra plans.',
+    metaDescription: 'Set up a retainer project in Clienter for clients who pay you every month. Automatic retainer invoices are available on the Pro and Ultra plans.',
     category: 'Projects',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Projects', href: '/help/projects' },
+      { label: 'Projects', href: '/help#projects' },
       { label: 'How do I set up a retainer project?', href: '/help/projects/retainer-setup' },
     ],
-    answer: 'Retainer projects let you bill clients on a recurring cycle — monthly, quarterly, or custom. You define a fixed fee or an hour pool, and Clienter automatically generates invoices at each cycle. This feature is available on **Pro** and **Ultra** plans.',
+    answer: 'Retainer projects let you bill clients every month for ongoing work. On **Pro** and **Ultra**, Clienter can generate and email the invoice on the billing day.',
     steps: [
       'Go to **Projects → + New Project**.',
-      'Select the billing type **Retainer**.',
-      'Choose the **billing cycle** — Monthly, Quarterly, or Custom.',
-      'Set the **retainer amount** (fixed fee) or define an **hour pool** with your hourly rate.',
-      'Optionally enable **rollover hours** to carry unused hours to the next cycle.',
-      'Set the **auto-invoice date** — Clienter will generate and optionally send invoices on this day each cycle.',
+      'Select **Retainer** as the project type.',
+      'Set the monthly **retainer amount**.',
+      'Choose the **billing day**.',
       'Click **Create Project**.',
+      'On Pro and Ultra, open the project and set up **Auto-invoice** if you want invoices sent for you.',
     ],
     sections: [
-      {
-        id: 'hour-pool',
-        heading: 'Hour pools and overages',
-        level: 2,
-        content: 'When you set up an hour pool, Clienter tracks logged time against the allocated hours. If your team exceeds the pool, overage hours are billed at the rate you specify. You can view hour usage from the project dashboard.',
-        callout: { type: 'tip', text: 'Enable rollover hours if your clients expect unused hours to carry forward. You can cap rollover at a maximum number of hours.' },
-      },
       {
         id: 'auto-invoicing',
         heading: 'Automatic invoicing',
         level: 2,
-        content: 'On the auto-invoice date, Clienter creates a draft invoice for the retainer amount plus any overages. You can review it before sending, or enable auto-send to deliver it to the client automatically.',
+        content: 'On Pro and Ultra, Clienter generates the retainer invoice on the billing day each month and emails it to the client. It is not marked as paid, so record the payment when it arrives.',
       },
       {
         id: 'plan-requirement',
         heading: 'Plan requirement',
         level: 3,
-        content: 'Retainer projects require a **Pro** (₹399/month) or **Ultra** (₹799/month) plan. Free plan users will see the option but will be prompted to upgrade.',
-        callout: { type: 'info', text: 'Retainer billing is available on Pro and Ultra plans.' },
+        content: 'Retainer projects are available on every plan. Automatic invoicing for them needs the **Pro** or **Ultra** plan. On Free, you create each invoice yourself.',
+        callout: { type: 'info', text: 'Retainer auto-invoicing is available on Pro and Ultra plans.' },
       },
     ],
     relatedLinks: [
@@ -98,7 +90,7 @@ export const HELP_PROJECTS_LEADS_DOCUMENTS: Record<string, HelpArticle> = {
       { title: 'Create an invoice', href: '/help/documents/create' },
     ],
     relatedDocs: [
-      { title: 'Retainer billing', href: '/docs/projects/retainers' },
+      { title: 'Retainer billing', href: '/docs/projects/retainer' },
       { title: 'Invoicing', href: '/docs/documents/invoices' },
     ],
   },
@@ -107,36 +99,35 @@ export const HELP_PROJECTS_LEADS_DOCUMENTS: Record<string, HelpArticle> = {
     slug: 'projects/team',
     title: 'How do I add team members to a project?',
     metaTitle: 'Add Team Members to a Project — Clienter Help',
-    metaDescription: 'Invite team members to a Clienter project, assign roles, and control what each member can view and edit.',
+    metaDescription: 'Learn how to add team members to a Clienter project, set their role and budget, and remove them later.',
     category: 'Projects',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Projects', href: '/help/projects' },
+      { label: 'Projects', href: '/help#projects' },
       { label: 'How do I add team members to a project?', href: '/help/projects/team' },
     ],
-    answer: 'You can invite any workspace member to a project and assign them a role. Team members can be given access to tasks, files, time tracking, and client communication within that project.',
+    answer: 'Open the project, go to the **Team** tab, and click **Add Member**. The person must already be on your team in Clienter.',
     steps: [
-      'Open the project you want to add members to.',
-      'Click the **Team** tab or the **people icon** in the project header.',
-      'Click **+ Add Member**.',
-      'Search for an existing workspace member or invite someone new by email.',
-      'Select a **project role** — Owner, Editor, or Viewer.',
-      'Click **Add**. The member will receive a notification and see the project in their sidebar.',
+      'Open the project.',
+      'Go to the **Team** tab.',
+      'Click **Add Member**.',
+      'Choose the team member.',
+      'Enter their role on the project and their budget if you need them.',
+      'Save.'
     ],
     sections: [
       {
         id: 'roles',
-        heading: 'Project roles explained',
+        heading: 'Project role and budget',
         level: 2,
-        content: '**Owner** — full control including deleting the project and managing members. **Editor** — can create and edit tasks, upload files, and log time. **Viewer** — read-only access to project details, tasks, and files.',
+        content: 'The role is a short description of what the person does, such as Developer or Designer. It does not change what they can access. The budget is the amount you plan to pay them for the project. Access is set in the permissions of the team member.'
       },
       {
         id: 'removing-members',
         heading: 'Removing a team member',
         level: 3,
-        content: 'Open the Team tab, click the three-dot menu next to the member, and select **Remove from project**. Their assigned tasks will remain but become unassigned.',
-        callout: { type: 'warning', text: 'Removing a member does not delete their logged time entries or uploaded files.' },
-      },
+        content: 'Open the **Team** tab and use the remove button next to the person.'
+      }
     ],
     relatedLinks: [
       { title: 'Create a project', href: '/help/projects/create' },
@@ -155,7 +146,7 @@ export const HELP_PROJECTS_LEADS_DOCUMENTS: Record<string, HelpArticle> = {
     category: 'Projects',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Projects', href: '/help/projects' },
+      { label: 'Projects', href: '/help#projects' },
       { label: 'How does the secrets vault work?', href: '/help/projects/vault' },
     ],
     answer: 'The secrets vault lets you store sensitive credentials — API keys, hosting passwords, database URLs, and more — inside a project. Every secret is encrypted end-to-end using **ECDH P-256** key exchange and **AES-256-GCM** encryption. Clienter operates on a **zero-knowledge** model: your secrets are encrypted in the browser before they leave your device, and our servers never see the plaintext.',
@@ -172,8 +163,8 @@ export const HELP_PROJECTS_LEADS_DOCUMENTS: Record<string, HelpArticle> = {
         id: 'how-encryption-works',
         heading: 'How the encryption works',
         level: 2,
-        content: 'When you save a secret, Clienter generates an **ECDH P-256** key pair in your browser. The shared secret derived from the key exchange is used to encrypt the value with **AES-256-GCM**, a standard authenticated encryption algorithm. The encrypted ciphertext and a public key component are sent to our servers — the private key material and plaintext never leave your device.',
-        callout: { type: 'info', text: 'Zero-knowledge means Clienter staff cannot decrypt your secrets, even with database access. If you lose access to your account, secrets cannot be recovered.' },
+        content: 'When you set up the vault, your browser creates an **ECDH P-256** key pair and encrypts the private key with your passphrase. Secrets are encrypted with **AES-256-GCM** before they are sent to our servers. Your passphrase and the plaintext never leave your device.',
+        callout: { type: 'info', text: 'Zero-knowledge means Clienter staff cannot decrypt your secrets, even with database access. If you lose both your vault passphrase and your recovery code, secrets cannot be recovered.' },
       },
       {
         id: 'sharing-secrets',
@@ -193,7 +184,7 @@ export const HELP_PROJECTS_LEADS_DOCUMENTS: Record<string, HelpArticle> = {
     ],
     relatedDocs: [
       { title: 'Security overview', href: '/docs/security' },
-      { title: 'Vault encryption details', href: '/docs/security/vault' },
+      { title: 'Vault encryption details', href: '/docs/security/encryption' },
     ],
   },
 
@@ -201,42 +192,34 @@ export const HELP_PROJECTS_LEADS_DOCUMENTS: Record<string, HelpArticle> = {
     slug: 'projects/domain-expiry',
     title: 'How do I track domain/hosting expiry?',
     metaTitle: 'Track Domain & Hosting Expiry — Clienter Help',
-    metaDescription: 'Set up domain and hosting expiry tracking in Clienter to get automatic reminders before your clients\' services lapse.',
+    metaDescription: 'Record domain and hosting expiry dates on a project in Clienter and see upcoming renewals on your dashboard before your clients\' services lapse.',
     category: 'Projects',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Projects', href: '/help/projects' },
+      { label: 'Projects', href: '/help#projects' },
       { label: 'How do I track domain/hosting expiry?', href: '/help/projects/domain-expiry' },
     ],
-    answer: 'Clienter lets you log domain names, hosting plans, SSL certificates, and other recurring services with their expiry dates. You\'ll receive automatic reminders before they expire so you never miss a renewal.',
+    answer: 'Clienter lets you record the domain and hosting details of each project with their expiry dates. Renewals due within 30 days show up on your dashboard so you never miss one.',
     steps: [
-      'Open a project and go to the **Services** or **Domain & Hosting** tab.',
-      'Click **+ Add Service**.',
-      'Select the service type — **Domain**, **Hosting**, **SSL Certificate**, or **Other**.',
-      'Enter the **provider name**, **login URL**, and **expiry date**.',
-      'Set your **reminder schedule** — for example, 30 days, 7 days, and 1 day before expiry.',
-      'Click **Save**.',
+      'Open the project and edit its details.',
+      'Enter the **domain name**, **provider**, and **expiry date**.',
+      'Enter the **hosting provider** and **expiry date**.',
+      'Save the project.',
     ],
     sections: [
       {
         id: 'reminders',
-        heading: 'How reminders work',
+        heading: 'How warnings work',
         level: 2,
-        content: 'Clienter sends email and in-app notifications at the intervals you choose. Reminders go to the project owner by default, but you can add additional recipients — including the client.',
-        callout: { type: 'tip', text: 'Set at least two reminder intervals (e.g., 30 days and 7 days) so you have time to coordinate renewal with your client.' },
-      },
-      {
-        id: 'dashboard-view',
-        heading: 'Expiry dashboard',
-        level: 2,
-        content: 'The **Services** section in your main dashboard shows all upcoming expiries across all projects, sorted by date. Services expiring within 30 days are highlighted in amber; those past their expiry date show in red.',
+        content: 'Clienter shows a renewal on your dashboard when a live project has a domain or hosting plan expiring within 30 days. It does not send an email for renewals.',
+        callout: { type: 'tip', text: 'After you renew, update the expiry date on the project so the warning clears.' },
       },
     ],
     relatedLinks: [
       { title: 'Create a project', href: '/help/projects/create' },
     ],
     relatedDocs: [
-      { title: 'Service tracking', href: '/docs/projects/services' },
+      { title: 'Domain and hosting tracking', href: '/docs/projects/domain-hosting' },
     ],
   },
 
@@ -250,7 +233,7 @@ export const HELP_PROJECTS_LEADS_DOCUMENTS: Record<string, HelpArticle> = {
     category: 'Leads',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Leads', href: '/help/leads' },
+      { label: 'Leads', href: '/help#leads' },
       { label: 'How do I add a lead?', href: '/help/leads/add' },
     ],
     answer: 'You can add a lead manually from the Leads page. Enter their contact details, assign a pipeline stage, and optionally set a value and expected close date to keep your pipeline organized.',
@@ -292,44 +275,49 @@ export const HELP_PROJECTS_LEADS_DOCUMENTS: Record<string, HelpArticle> = {
     slug: 'leads/import',
     title: 'How do I import leads from CSV/Excel?',
     metaTitle: 'Import Leads from CSV or Excel — Clienter Help',
-    metaDescription: 'Bulk import leads into Clienter from a CSV or Excel file. Map columns, review duplicates, and get your pipeline set up in minutes.',
+    metaDescription: 'Import leads into Clienter from a CSV or Excel file. Match your columns, pick a stage, and fill your pipeline in minutes.',
     category: 'Leads',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Leads', href: '/help/leads' },
+      { label: 'Leads', href: '/help#leads' },
       { label: 'How do I import leads from CSV/Excel?', href: '/help/leads/import' },
     ],
-    answer: 'Clienter supports bulk lead import from **.csv** and **.xlsx** files. Upload your file, map columns to Clienter fields, review duplicates, and import — all in a guided flow.',
+    answer: 'Upload a CSV or Excel file from the Leads page, check that your columns are matched to the right fields, choose a stage, and import. One file can have up to 1,000 rows.',
     steps: [
-      'Go to **Leads** and click the **Import** button (upload icon) in the top bar.',
+      'Go to Leads and choose Import.',
       'Drag and drop your CSV or Excel file, or click to browse.',
-      'Clienter will preview the first few rows. **Map each column** to a Clienter field — Name, Email, Phone, Stage, Value, Source, Notes, etc.',
-      'Review the **duplicate detection** summary. Clienter matches on email and phone to flag existing leads.',
-      'Choose how to handle duplicates — **Skip**, **Update existing**, or **Create new**.',
-      'Click **Import Leads**. A progress bar shows the import status.',
-      'Once complete, you\'ll see a summary of imported, skipped, and errored rows.',
+      'Choose the stage the leads should go to.',
+      'Check how each column is matched: name, company, email, phone, location, estimated value, source, or notes. Other columns can be kept as extra fields or ignored.',
+      'Look at the preview.',
+      'Import. You see how many leads were added and how many rows were skipped.'
     ],
     sections: [
       {
         id: 'file-format',
         heading: 'File format requirements',
         level: 2,
-        content: 'Your file must have a header row. Supported formats are **.csv** (UTF-8) and **.xlsx**. Maximum file size is **5 MB** or **5,000 rows** per import. At minimum, each row needs a **name** or an **email** to be imported.',
-        callout: { type: 'info', text: 'If your CSV has special characters (like ₹ or accented names), make sure it\'s saved as UTF-8.' },
+        content: 'Your file needs a header row. CSV and Excel files work, with up to 1,000 rows and 5 MB per file. Each row needs a name, and rows without one are skipped.',
+        callout: { type: 'info', text: 'If your CSV has special characters (like ₹ or accented names), save it as UTF-8.' }
       },
       {
-        id: 'download-template',
-        heading: 'Download a template',
-        level: 3,
-        content: 'Click **Download Template** on the import page to get a pre-formatted CSV with all supported columns. Fill it in and upload it back.',
+        id: 'duplicates',
+        heading: 'Does the import check for duplicates?',
+        level: 2,
+        content: 'No. Every row with a name becomes a new lead. Remove people who are already on your board from the file before you import it.'
       },
+      {
+        id: 'lead-limit',
+        heading: 'What if the file is bigger than my lead limit?',
+        level: 2,
+        content: 'Nothing is imported, and you see how many leads would fit. Shorten the file, close old leads, or upgrade your plan.'
+      }
     ],
     relatedLinks: [
       { title: 'Add a lead manually', href: '/help/leads/add' },
       { title: 'Connect Meta Ads / IndiaMART', href: '/help/leads/integrations' },
     ],
     relatedDocs: [
-      { title: 'Lead import reference', href: '/docs/leads/import' },
+      { title: 'Lead import reference', href: '/docs/leads/import-export' },
     ],
   },
 
@@ -337,35 +325,33 @@ export const HELP_PROJECTS_LEADS_DOCUMENTS: Record<string, HelpArticle> = {
     slug: 'leads/convert',
     title: 'How do I convert a lead to a client?',
     metaTitle: 'Convert a Lead to a Client — Clienter Help',
-    metaDescription: 'Convert a qualified lead into a full client in Clienter, carrying over their contact details, notes, and communication history.',
+    metaDescription: 'Convert a lead to a client in Clienter. See what moves to the client (contact details, quotations, contracts, files) and what stays on the lead.',
     category: 'Leads',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Leads', href: '/help/leads' },
+      { label: 'Leads', href: '/help#leads' },
       { label: 'How do I convert a lead to a client?', href: '/help/leads/convert' },
     ],
-    answer: 'When a lead is ready to become a paying client, you can convert them with one click. Their contact details, notes, and activity history carry over to the new client profile.',
+    answer: 'Open the lead and click "Convert to Client". Their contact details, quotations, contracts, and files move to the new client, and the lead is marked as Won.',
     steps: [
       'Open the lead you want to convert.',
-      'Click the **Convert to Client** button in the top-right corner (or from the three-dot menu).',
-      'Review the pre-filled client details — name, email, phone, company, and address.',
-      'Optionally create a **project** for the new client right away.',
-      'Click **Convert**.',
-      'The lead moves to the **Won** stage and a new client record is created.',
+      'Click "Convert to Client".',
+      'Check the details that were filled in from the lead, and add anything missing.',
+      'Save. The client is created, and the lead moves to Won.'
     ],
     sections: [
       {
         id: 'what-carries-over',
         heading: 'What carries over',
         level: 2,
-        content: 'All contact information, notes, attached files, and the full activity timeline transfer to the client profile. The original lead entry is marked as **Won** and archived — you can still view it from the lead history.',
+        content: 'The contact details, quotations, contracts, uploaded files, and discovery form answers move to the client. Notes, follow-ups, and the activity history stay on the lead, which you can still open from the Won stage.'
       },
       {
         id: 'without-converting',
         heading: 'Can I create a client without a lead?',
-        level: 3,
-        content: 'Yes. Go to **Clients → + Add Client** to create a client directly. Converting from a lead is optional and only needed if you\'ve been tracking them in the pipeline.',
-      },
+        level: 2,
+        content: 'Yes. Add the client directly from the Clients page. Converting is only needed if you were tracking them as a lead.'
+      }
     ],
     relatedLinks: [
       { title: 'Customize pipeline stages', href: '/help/leads/stages' },
@@ -385,7 +371,7 @@ export const HELP_PROJECTS_LEADS_DOCUMENTS: Record<string, HelpArticle> = {
     category: 'Leads',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Leads', href: '/help/leads' },
+      { label: 'Leads', href: '/help#leads' },
       { label: 'How do I customize pipeline stages?', href: '/help/leads/stages' },
     ],
     answer: 'Clienter comes with default pipeline stages (New, Contacted, Qualified, Proposal Sent, Won, Lost), but you can fully customize them to match your sales workflow. Add new stages, rename existing ones, reorder them, and assign colors.',
@@ -426,44 +412,42 @@ export const HELP_PROJECTS_LEADS_DOCUMENTS: Record<string, HelpArticle> = {
     slug: 'leads/integrations',
     title: 'How do I connect Meta Ads / IndiaMART?',
     metaTitle: 'Meta Ads & IndiaMART Lead Integration — Clienter Help',
-    metaDescription: 'Connect Meta (Facebook/Instagram) Ads lead forms and IndiaMART leads to Clienter for automatic lead capture. Available on Ultra plan.',
+    metaDescription: 'Connect Meta (Facebook/Instagram) Ads lead forms and IndiaMART leads to Clienter for automatic lead capture. Available on the Pro and Ultra plans.',
     category: 'Leads',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Leads', href: '/help/leads' },
+      { label: 'Leads', href: '/help#leads' },
       { label: 'How do I connect Meta Ads / IndiaMART?', href: '/help/leads/integrations' },
     ],
-    answer: 'Clienter integrates with **Meta Ads** (Facebook & Instagram lead forms) and **IndiaMART** to automatically capture leads into your pipeline. When someone fills out a lead form on your ad or your IndiaMART listing, a new lead is created in Clienter instantly. This feature requires the **Ultra** plan.',
+    answer: 'Go to Leads → Integrations and connect Meta Lead Ads (Facebook and Instagram) or IndiaMART. New enquiries then appear on your board as leads. This is available on the Pro and Ultra plans.',
     steps: [
-      'Go to **Settings → Integrations**.',
-      'Find **Meta Ads** or **IndiaMART** in the list and click **Connect**.',
-      'For **Meta Ads**: sign in with your Facebook account, select the ad account and page, and authorize Clienter to access your lead forms.',
-      'For **IndiaMART**: enter your IndiaMART **mobile number** and **CRM key** (found in your IndiaMART seller dashboard under Lead Manager → CRM Integration).',
-      'Choose the **default pipeline stage** for imported leads (e.g., New).',
-      'Optionally set a **default source tag** to identify where these leads came from.',
-      'Click **Save**. New leads will start flowing in automatically.',
+      'Go to Leads → Integrations. You need to be an owner or admin.',
+      'Pick Meta Lead Ads or IndiaMART.',
+      'For Meta Lead Ads: continue with Facebook, allow access to your Pages, and switch on the ones you want.',
+      'For IndiaMART: paste your CRM key from seller.indiamart.com, under Lead Manager → CRM API.',
+      'Under Routing, choose the stage and the person new leads go to.',
+      'Send a test lead to check that it works.'
     ],
     sections: [
       {
         id: 'meta-ads-details',
         heading: 'Meta Ads setup details',
         level: 2,
-        content: 'Clienter uses the Meta Marketing API to subscribe to your lead form webhooks. Leads arrive within seconds of form submission. Each lead captures the name, email, phone, and any custom fields from your form. Make sure your Facebook page has active lead-generation campaigns running.',
-        callout: { type: 'info', text: 'You need admin access to the Facebook page and ad account to connect the integration.' },
+        content: 'Leads arrive within seconds of the form being submitted. Name, email, phone, and company are matched for you, and answers to your own questions are kept as extra fields. When you switch a Page on, you can also import its leads from up to about the last 90 days.',
+        callout: { type: 'info', text: 'Your Facebook account needs enough access to the Page to manage its ads.' }
       },
       {
         id: 'indiamart-details',
         heading: 'IndiaMART setup details',
         level: 2,
-        content: 'The IndiaMART integration uses their CRM Push API. Leads from your IndiaMART product listings, Buy Leads, and direct enquiries are synced to Clienter. The integration polls for new leads every few minutes.',
+        content: 'With the CRM key, Clienter checks for new enquiries about every 15 minutes. For instant delivery, copy the Push URL from the Setup tab and add it in IndiaMART under Lead Manager → Import/Export Leads → Push API.'
       },
       {
         id: 'plan-requirement',
         heading: 'Plan requirement',
-        level: 3,
-        content: 'Lead integrations with Meta Ads and IndiaMART are available exclusively on the **Ultra** plan (₹799/month). Pro and Free plan users can import leads manually or via CSV.',
-        callout: { type: 'info', text: 'Lead integrations require the Ultra plan at ₹799/month.' },
-      },
+        level: 2,
+        content: 'Lead integrations are available on the Pro and Ultra plans. On the Free plan you can add leads by hand, import a CSV or Excel file, or share a hosted form link.'
+      }
     ],
     relatedLinks: [
       { title: 'Add a lead manually', href: '/help/leads/add' },
@@ -486,7 +470,7 @@ export const HELP_PROJECTS_LEADS_DOCUMENTS: Record<string, HelpArticle> = {
     category: 'Documents',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Documents', href: '/help/documents' },
+      { label: 'Documents', href: '/help#documents' },
       { label: 'How do I create a quotation/contract/invoice?', href: '/help/documents/create' },
     ],
     answer: 'Clienter has a built-in document editor for creating **quotations**, **contracts**, and **invoices**. Choose a template or start from scratch, fill in the details, and send it to your client — all from one place.',
@@ -541,7 +525,7 @@ export const HELP_PROJECTS_LEADS_DOCUMENTS: Record<string, HelpArticle> = {
     category: 'Documents',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Documents', href: '/help/documents' },
+      { label: 'Documents', href: '/help#documents' },
       { label: 'How does e-signature work?', href: '/help/documents/sign' },
     ],
     answer: 'Clienter supports legally valid e-signatures on quotations and contracts. Your client can sign by **typing their name** or **drawing their signature** on any device. Each signature is secured with a **SHA-256 hash** of the document contents, and the process is compliant with the **IT Act 2000, Section 3A** for electronic signatures in India.',
@@ -593,7 +577,7 @@ export const HELP_PROJECTS_LEADS_DOCUMENTS: Record<string, HelpArticle> = {
     category: 'Documents',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Documents', href: '/help/documents' },
+      { label: 'Documents', href: '/help#documents' },
       { label: 'How do I share a document with a client?', href: '/help/documents/share' },
     ],
     answer: 'You can share any document with your client via **email**, a **shareable link**, or **WhatsApp**. The client sees a professional, branded view of the document and can accept, sign, or pay — depending on the document type.',
@@ -640,14 +624,14 @@ export const HELP_PROJECTS_LEADS_DOCUMENTS: Record<string, HelpArticle> = {
     slug: 'documents/ai',
     title: 'How does the AI Quote Builder work?',
     metaTitle: 'AI Quote Builder — Clienter Help',
-    metaDescription: 'Use Clienter\'s AI Quote Builder to generate professional quotations from a brief description. Free plan gets 3/month, Pro gets 25/month.',
+    metaDescription: 'Use Clienter\'s AI Quote Builder to generate professional quotations from a brief description. Available on every plan with a monthly allowance.',
     category: 'Documents',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Documents', href: '/help/documents' },
+      { label: 'Documents', href: '/help#documents' },
       { label: 'How does the AI Quote Builder work?', href: '/help/documents/ai' },
     ],
-    answer: 'The AI Quote Builder generates a complete, professional quotation from a brief description of the work. Describe what you\'re quoting — e.g., "5-page WordPress website with contact form and SEO" — and Clienter\'s AI creates a detailed quotation with line items, pricing suggestions, timelines, and terms. You get **3 AI quotes per month** on the Free plan and **25 per month** on Pro.',
+    answer: 'The AI Quote Builder generates a complete, professional quotation from a brief description of the work. Describe what you\'re quoting — e.g., "5-page WordPress website with contact form and SEO" — and Clienter\'s AI creates a detailed quotation with line items, pricing suggestions, timelines, and terms. It is on every plan, with a monthly allowance that grows with the plan.',
     steps: [
       'Go to **Documents → + New Document → Quotation**.',
       'Click the **AI Quote Builder** button (sparkle icon) at the top of the editor.',
@@ -668,7 +652,7 @@ export const HELP_PROJECTS_LEADS_DOCUMENTS: Record<string, HelpArticle> = {
         id: 'usage-limits',
         heading: 'Monthly usage limits',
         level: 2,
-        content: '**Free plan**: 3 AI quotes per month. **Pro plan**: 25 AI quotes per month. **Ultra plan**: 25 AI quotes per month. The counter resets on the 1st of each month. You can see your remaining quota in the AI Quote Builder dialog.',
+        content: 'Every plan includes a monthly allowance of AI generations. Pro includes more than Free, and Ultra includes the most. See the pricing page for the current limits on each plan.',
       },
       {
         id: 'tips',
@@ -683,7 +667,7 @@ export const HELP_PROJECTS_LEADS_DOCUMENTS: Record<string, HelpArticle> = {
       { title: 'Paste from Word/Google Docs', href: '/help/documents/paste' },
     ],
     relatedDocs: [
-      { title: 'AI features', href: '/docs/ai' },
+      { title: 'AI features', href: '/docs/documents/ai-builder' },
       { title: 'Quotation guide', href: '/docs/documents/quotations' },
     ],
   },
@@ -696,7 +680,7 @@ export const HELP_PROJECTS_LEADS_DOCUMENTS: Record<string, HelpArticle> = {
     category: 'Documents',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Documents', href: '/help/documents' },
+      { label: 'Documents', href: '/help#documents' },
       { label: 'Can I paste from Word/Google Docs?', href: '/help/documents/paste' },
     ],
     answer: 'Yes. Clienter\'s document editor supports rich-text paste from **Microsoft Word**, **Google Docs**, and other word processors. Headings, bold, italic, bullet lists, numbered lists, tables, and links are preserved when you paste.',
@@ -733,7 +717,7 @@ export const HELP_PROJECTS_LEADS_DOCUMENTS: Record<string, HelpArticle> = {
       { title: 'AI Quote Builder', href: '/help/documents/ai' },
     ],
     relatedDocs: [
-      { title: 'Document editor', href: '/docs/documents/editor' },
+      { title: 'Document editor', href: '/docs/documents/canvas-editor' },
     ],
   },
 }

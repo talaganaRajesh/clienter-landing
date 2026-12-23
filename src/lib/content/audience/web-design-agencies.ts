@@ -6,6 +6,7 @@ import {
   FileSignature,
   ReceiptText,
 } from 'lucide-react'
+import { priceSentence } from '@/lib/pricing'
 import type { AudiencePageConfig } from './_type'
 
 export const WEB_DESIGN_AGENCIES: AudiencePageConfig = {
@@ -20,9 +21,9 @@ export const WEB_DESIGN_AGENCIES: AudiencePageConfig = {
     'web design agency management software',
     'client portal for web design agency',
     'agency project management',
-    'web design agency CRM India',
+    'web design agency CRM',
   ],
-  ogTitle: 'CRM for Web Design Agencies — Clienter',
+  ogTitle: 'CRM for web design agencies',
   ogDescription:
     'Run your team, projects, client approvals, and a branded portal in one workspace built for web design agencies. Start free.',
   breadcrumbLabel: 'For Web Design Agencies',
@@ -34,9 +35,10 @@ export const WEB_DESIGN_AGENCIES: AudiencePageConfig = {
   intro: {
     heading: 'One workspace for the studio, the team, and the client',
     body: [
+      `Clienter is client management software for web design agencies. It puts your leads, quotes, contracts, design projects, team tasks, client portal and invoices in one workspace, so approvals and payments sit beside the project. Start free. Pro is ${priceSentence('Pro')}.`,
       'A CRM for web design agencies has a harder job than a solo tool: it has to keep a team of designers, a pipeline of new business, and a roster of clients all moving without anyone stepping on each other. As soon as you go from freelancer to studio, the bottleneck stops being the design and becomes the coordination — who’s working on what, which mockups are waiting on client sign-off, and what you promised in the pitch three weeks ago.',
       'Most growing agencies try to run this on a mix of tools never meant to work together — a project board here, a shared drive there, a spreadsheet of clients, and a group chat where approvals get lost. The result is status-update meetings, duplicated work, and clients who feel out of the loop. Web design agency management software replaces that with one connected system: every client account, project board, proposal, invoice, and team member in the same place.',
-      'It’s built for Indian studios too — GST invoices in rupees, UPI and bank-transfer tracking, role-based access so juniors see only their projects, and a branded client portal that shows your agency’s brand instead of ours. Your clients experience a polished studio; you get one calm back office.',
+      'It also fits how studios work with people: role-based access so juniors see only their projects, invoices in each client’s own currency, and a client portal under your agency name and logo. Your clients experience a polished studio; you get one calm back office.',
     ],
   },
   pains: {
@@ -87,7 +89,7 @@ export const WEB_DESIGN_AGENCIES: AudiencePageConfig = {
       },
       {
         title: '5. Invoice, get paid, collect the review',
-        desc: 'Raise GST invoices against milestones, track what’s outstanding, and gather a verified review when the site ships — proof for the next pitch.',
+        desc: 'Raise invoices against milestones, track what’s outstanding, and gather a verified review when the site ships — proof for the next pitch.',
       },
     ],
   },
@@ -98,9 +100,9 @@ export const WEB_DESIGN_AGENCIES: AudiencePageConfig = {
       { icon: Users, title: 'Client accounts', desc: 'One profile per client with every project, contact, file, and invoice in one place.' },
       { icon: ShieldCheck, title: 'Team & roles', desc: 'Owner, admin, and team access so designers see their work and you see all of it.' },
       { icon: KanbanSquare, title: 'Project boards', desc: 'Kanban boards with deadlines and budgets to keep every studio project on track.' },
-      { icon: LayoutDashboard, title: 'White-label portal', desc: 'A branded client portal where clients track progress and approve work — under your name.' },
+      { icon: LayoutDashboard, title: 'Branded client portal', desc: 'A portal where clients track progress and approve work — under your name.' },
       { icon: FileSignature, title: 'Proposals & sign-off', desc: 'On-brand proposals with e-signature so scope and approvals are settled up front.' },
-      { icon: ReceiptText, title: 'Invoices & payments', desc: 'GST invoices against milestones with outstanding balances tracked automatically.' },
+      { icon: ReceiptText, title: 'Invoices & payments', desc: 'Invoices against milestones with outstanding balances tracked automatically.' },
     ],
   },
   compare: {
@@ -124,15 +126,15 @@ export const WEB_DESIGN_AGENCIES: AudiencePageConfig = {
   pricing: {
     heading: 'Pricing that scales with the studio, not per seat',
     body: [
-      'Start on the Free plan while you’re small — up to 3 clients and 5 projects with the full pipeline, proposals, invoicing, and meetings, free forever. It’s enough to prove the system before you commit.',
-      'As the studio grows, Pro at $19/month (₹399 in India) covers up to 20 clients, 40 projects, and 5 team members, and opens the branded client portal to every client your agency’s clients will actually see. Ultra at $39/month (₹799 in India) lifts every limit — unlimited clients, projects, and team members — for a busy agency running many accounts at once. There’s no per-seat enterprise pricing and no annual lock-in, so adding a designer never triggers a painful upgrade.',
+      'Start on the Free plan while you’re small: the pipeline, proposals, project boards, invoicing, and meetings, free forever. It’s enough to prove the system before you commit.',
+      'As the studio grows, Pro at $19/month (₹399 in India) raises the limits and opens the branded client portal to every client. Ultra at $39/month (₹799 in India) gives a busy agency unlimited clients, projects, and team members. There’s no per-seat enterprise pricing and no annual lock-in.',
     ],
   },
   faqHeading: 'Web design agency FAQs',
   faqs: [
     {
       q: 'What is the best CRM for web design agencies?',
-      a: 'The best CRM for web design agencies keeps three things moving at once — new business, delivery across a team, and the client relationship — without a stack of disconnected apps. Clienter brings your lead pipeline, project boards, role-based team access, proposals, invoicing, and a branded client portal into one workspace, free to start and ₹399/month on Pro.',
+      a: 'The best CRM for web design agencies keeps three things moving at once — new business, delivery across a team, and the client relationship — without a stack of disconnected apps. Clienter brings your lead pipeline, project boards, role-based team access, proposals, invoicing, and a branded client portal into one workspace, free to start and $19/month (₹399 in India) on Pro.',
     },
     {
       q: 'Does Clienter give clients a portal for our web design agency?',
@@ -143,8 +145,8 @@ export const WEB_DESIGN_AGENCIES: AudiencePageConfig = {
       a: 'Clienter’s team management gives each designer role-based access, so they see the projects assigned to them while the owner and admins see everything across every account. Kanban boards with deadlines and budgets make capacity visible, so no task is doubled up and no deadline quietly slips.',
     },
     {
-      q: 'Can we handle proposals and GST invoicing in one place?',
-      a: 'Yes. Send on-brand proposals with e-signature to close the deal, then raise GST-compliant invoices against project milestones — all tied to the same client account. You can track outstanding balances and payments without exporting anything to a separate accounting tool.',
+      q: 'Can we handle proposals and invoicing in one place?',
+      a: 'Yes. Send on-brand proposals with e-signature to close the deal, then raise invoices against project milestones (GST-compliant if you bill in India) — all tied to the same client account. You can track outstanding balances and payments without exporting anything to a separate accounting tool.',
     },
   ],
   related: [
@@ -152,6 +154,8 @@ export const WEB_DESIGN_AGENCIES: AudiencePageConfig = {
     { href: '/features/project-management', label: 'Project Management', desc: 'Kanban boards, deadlines, and budgets for the team.' },
     { href: '/features/crm-lead-pipeline', label: 'CRM & Lead Pipeline', desc: 'Keep new business moving while you deliver.' },
     { href: '/for/software-agencies', label: 'For Software Agencies', desc: 'The same, tuned for longer software builds.' },
+    { href: '/client-portal-for-web-design-clients', label: 'Client portal for web design clients', desc: 'What your clients see while you build.' },
+    { href: '/for/design-agencies', label: 'For design studios with mixed disciplines', desc: 'Web, product and brand work in one place.' },
   ],
   ctaTitle: 'Give your studio one calm back office',
   ctaSubtitle: 'Create your free account and bring your team, projects, and clients into one branded workspace today.',

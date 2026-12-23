@@ -180,10 +180,10 @@ export function ClientPage({ beat }: SceneProps) {
         <ClientHead portal={false} />
 
         <Card className="!p-6">
-          <h2 className="flex items-center gap-2 text-lg font-semibold tracking-tight text-ink">
+          <div className="flex items-center gap-2 text-lg font-semibold tracking-tight text-ink">
             <Globe className="h-5 w-5 text-primary-600" aria-hidden />
             Client Portal
-          </h2>
+          </div>
           <p className="mt-2 max-w-3xl text-sm leading-relaxed text-ink-muted">
             Let this client sign in to a branded portal to follow their projects, view invoices, and
             sign documents. We email them a temporary password; they choose their own on first
@@ -225,10 +225,10 @@ export function PortalInvited({ beat }: SceneProps) {
 
         <Card className="!p-6" ring={on ? 'emerald' : undefined}>
           <div className="flex items-center justify-between gap-3">
-            <h2 className="flex items-center gap-2 text-lg font-semibold tracking-tight text-ink">
+            <div className="flex items-center gap-2 text-lg font-semibold tracking-tight text-ink">
               <Globe className="h-5 w-5 text-primary-600" aria-hidden />
               Client Portal
-            </h2>
+            </div>
             <span
               className={`transition-all duration-500 ${on ? 'scale-100 opacity-100' : 'scale-95 opacity-0'}`}
             >

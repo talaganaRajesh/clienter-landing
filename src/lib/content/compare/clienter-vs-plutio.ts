@@ -23,12 +23,12 @@ export const CLIENTER_VS_PLUTIO: ComparePageConfig = {
   h1: 'Clienter vs Plutio: the honest',
   h1Highlight: 'comparison',
   subheading:
-    'Plutio is a broad, highly customisable all-in-one for freelancers and agencies, with an active-client cap on its entry plan. Clienter is a flat-priced workspace with a free-forever tier and no cap on its paid plans. Here is how they really compare.',
+    'Plutio is a broad, highly customisable all-in-one for freelancers and agencies, with an active-client cap on its entry plan. Clienter is a flat-priced workspace with a free-forever tier and unlimited clients on Ultra. Here is how they really compare.',
   intro: {
     heading: 'A customisable toolkit vs an opinionated workspace',
     body: [
       'Plutio is a broad, highly customizable all-in-one built for freelancers and agencies. In one workspace it covers projects and tasks, proposals, invoicing, a CRM and contacts, forms, time tracking, team collaboration and messaging, and a white-label client portal. It supports multiple currencies and languages, and its branding and customization options are a genuine strength — you can make it feel like your own product.',
-      'Clienter is also an all-in-one for freelancers and agencies, built around a small team: a simple lead pipeline, projects with boards and budgets, invoicing and quotations in about 30 currencies, proposals with e-signature, payment and expense tracking with a live profit dashboard, meetings, team management with role-based access, and a branded client portal — with invoices in about 30 currencies and GST-compliant invoicing for India.',
+      'Clienter is also an all-in-one for freelancers and agencies, built around a small team: a simple lead pipeline, projects with boards and budgets, invoicing and quotations in 38 currencies, proposals with e-signature, payment and expense tracking with a live profit dashboard, meetings, team management with role-based access, and a branded client portal — with invoices in 38 currencies and GST-compliant invoicing for India.',
       'Both are capable all-in-ones, so this is not about one of them lacking features. The real difference is shape: Clienter is opinionated and flat-priced with a free-forever plan and team payouts built in. Plutio is more of a global, customizable toolkit priced in dollars. If you want a flat price, a free plan and team payouts in the same tool, Clienter fits; if you want maximum customisation across many modules, Plutio is strong.',
     ],
   },
@@ -40,7 +40,7 @@ export const CLIENTER_VS_PLUTIO: ComparePageConfig = {
     { feature: 'Projects & tasks', clienter: 'Yes — boards, tasks, budgets', other: 'Yes — projects & tasks' },
     { feature: 'Proposals & e-signature', clienter: 'Built in', other: 'Yes — proposals' },
     { feature: 'GST-compliant invoicing', clienter: 'Built in', other: 'Invoicing; GST not listed on their pricing page' },
-    { feature: 'Payments', clienter: 'Invoices in ~30 currencies; UPI details on Indian invoices', other: 'Multi-currency, USD-oriented' },
+    { feature: 'Payments', clienter: 'Invoices in 38 currencies; UPI details on Indian invoices', other: 'Multi-currency, USD-oriented' },
     { feature: 'Customization / white-label', clienter: 'Branded portal; full white label on Ultra', other: 'Extensive white-label & custom' },
     { feature: 'Team & collaboration', clienter: 'Role-based team access', other: 'Yes — messaging & collaboration' },
     { feature: 'Free plan', clienter: 'Yes — free forever', other: 'No free-forever plan (check)' },
@@ -52,9 +52,9 @@ export const CLIENTER_VS_PLUTIO: ComparePageConfig = {
     },
   ],
   clienterPros: [
-    'Invoices and quotations in about 30 currencies, with GST-compliant invoicing for India',
+    'Invoices and quotations in 38 currencies, with GST-compliant invoicing for India',
     'A different currency per client, and UPI details on Indian invoices',
-    'Free-forever plan to start (3 clients, 5 projects), no credit card needed',
+    'Free-forever plan to start, no credit card needed',
     'An all-in-one that is simple to set up — usable the same day',
     'Branded client portal for every client plus role-based team access on paid plans',
   ],
@@ -79,8 +79,8 @@ export const CLIENTER_VS_PLUTIO: ComparePageConfig = {
     heading: 'Pricing: global toolkit vs plans in USD and INR',
     body: [
       'Plutio is a paid subscription priced in US dollars, with tiers that add team members and features as you scale, and no free-forever plan (a trial to try it) — so check current pricing on its own site. It supports multiple currencies for invoicing, which helps global freelancers, but it is not built specifically around Indian GST.',
-      'Clienter has no active-client cap on its paid plans and no contributor count: Pro covers 20 clients and 5 team members, Ultra is unlimited. Billed in USD through PayPal, or INR through Razorpay in India. Free is $0 forever and covers up to 3 clients and 5 projects with the full pipeline, invoicing, quotations and meetings. Pro is $19/month (₹399 in India) for up to 20 clients, 40 projects, 5 team members, and the branded client portal for every client. Ultra is $39/month (₹799 in India) for unlimited everything.',
-      'The honest summary: if you want maximum customization across many modules and you bill globally, Plutio’s toolkit is worth a look. If you bill Indian clients and want GST invoicing, rupee pricing, and a free plan, Clienter is the more direct fit.',
+      'Clienter’s price is flat for the workspace: Pro has a higher client cap than Plutio Core, and Ultra is unlimited. Billed in USD through PayPal, or INR through Razorpay in India. Free is $0 forever and includes the full pipeline, invoicing, quotations and meetings. Pro is $19/month (₹399 in India) with higher limits and the branded client portal for every client. Ultra is $39/month (₹799 in India) with unlimited clients, projects and team members.',
+      'The honest summary: if you want maximum customization across many modules and you bill globally, Plutio’s toolkit is worth a look. If you want a simpler setup, a flat price for a small team, and a free plan, Clienter is the more direct fit.',
     ],
   },
   chooseClienter: {
@@ -106,14 +106,14 @@ export const CLIENTER_VS_PLUTIO: ComparePageConfig = {
     heading: 'Moving from Plutio to Clienter',
     body: [
       'Moving from Plutio to Clienter is straightforward. Export your contacts, projects, and invoices, then recreate your active clients and open projects in Clienter and save your go-to proposal and invoice as templates once. Because you will not be rebuilding a heavily customized setup, most freelancers and small agencies are up and running in an afternoon.',
-      'The reason people switch is shape: a flat price for the whole workspace, invoicing in about 30 currencies, team payouts in the same tool, and a free plan to start on. And you can export your Clienter data whenever you want, so there is no lock-in.',
+      'The reason people switch is shape: a flat price for the whole workspace, invoicing in 38 currencies, team payouts in the same tool, and a free plan to start on. And you can export your Clienter data whenever you want, so there is no lock-in.',
     ],
   },
   faqHeading: 'Clienter vs Plutio FAQs',
   faqs: [
     {
       q: 'Is Clienter a good Plutio alternative?',
-      a: 'Both are capable all-in-ones, but Plutio is a global, USD-priced toolkit, while Clienter is built for India — GST-compliant invoicing, rupee pricing, and UPI-friendly payments — with a free-forever plan. If a flat price and a free plan matter more to you than deep customisation, Clienter is the better fit.',
+      a: 'Both are capable all-in-ones, but Plutio is a global, USD-priced toolkit, while Clienter is a simpler workspace for small teams, billed in USD or in INR for India, with a free-forever plan. If a flat price and a free plan matter more to you than deep customisation, Clienter is the better fit.',
     },
     {
       q: 'Does Plutio support GST invoicing for India?',

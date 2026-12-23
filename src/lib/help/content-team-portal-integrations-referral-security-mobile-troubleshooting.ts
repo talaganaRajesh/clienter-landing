@@ -8,14 +8,14 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     slug: 'team/invite',
     title: 'How do I invite a team member?',
     metaTitle: 'Invite Team Members to Clienter — Step-by-Step Guide',
-    metaDescription: 'Learn how to invite team members to your Clienter workspace. Free plan includes 1 member, Pro allows up to 5, and Ultra supports expanded teams.',
+    metaDescription: 'Learn how to invite team members to your Clienter workspace, choose a role for each person, and manage pending invites on any plan.',
     category: 'Team',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Team', href: '/help/team' },
+      { label: 'Team', href: '/help#team' },
       { label: 'Invite a team member', href: '/help/team/invite' }
     ],
-    answer: 'You can invite team members from your workspace settings. The number of members you can add depends on your plan: Free allows 1 member (just you), Pro supports up to 5 team members, and Ultra expands beyond that for growing agencies.',
+    answer: 'You can invite team members from your workspace settings. The number of teammates you can add, not counting you as the owner, depends on your plan. See the pricing page for the current limits on each plan.',
     steps: [
       'Open app.clienter.co.in and go to Settings → Team.',
       'Click "Invite Member" in the top-right corner.',
@@ -29,7 +29,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
         id: 'plan-limits',
         heading: 'Team size by plan',
         level: 2,
-        content: 'Your plan determines how many people can be in your workspace. Free: 1 (owner only). Pro: up to 5 members including the owner. Ultra: expanded team size for larger agencies. You can upgrade at any time from Settings → Billing to unlock more seats.',
+        content: 'Your plan determines how many teammates you can invite. You, the owner, do not count toward the limit. The pricing page lists the number for each plan. You can upgrade at any time from Settings → Billing to unlock more seats.',
         callout: { type: 'info', text: 'Upgrading your plan instantly unlocks additional seats — no need to re-invite existing members.' }
       },
       {
@@ -45,8 +45,8 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
       { title: 'How do I remove a team member?', href: '/help/team/remove' }
     ],
     relatedDocs: [
-      { title: 'Team Management', href: '/docs/team-management' },
-      { title: 'Plans & Pricing', href: '/docs/plans-and-pricing' }
+      { title: 'Team Management', href: '/docs/team' },
+      { title: 'Plans & Pricing', href: '/pricing' }
     ]
   },
 
@@ -58,7 +58,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     category: 'Team',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Team', href: '/help/team' },
+      { label: 'Team', href: '/help#team' },
       { label: 'Team roles', href: '/help/team/roles' }
     ],
     answer: 'Clienter offers three roles — Admin, Manager, and Member — each with different levels of access to your workspace. Roles help you control who can manage billing, invite others, or only work on assigned clients.',
@@ -94,41 +94,47 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
       { title: 'How do I remove a team member?', href: '/help/team/remove' }
     ],
     relatedDocs: [
-      { title: 'Team Management', href: '/docs/team-management' }
+      { title: 'Team Management', href: '/docs/team' }
     ]
   },
 
   'team/payroll': {
     slug: 'team/payroll',
     title: 'How does team payroll work?',
-    metaTitle: 'Team Payroll in Clienter — Track & Pay Your Team [Ultra]',
-    metaDescription: 'Learn how to use Clienter\'s team payroll feature on the Ultra plan to track hours, set pay rates, and generate payout summaries for your agency team.',
+    metaTitle: 'Run Monthly Payroll and Payslips in Clienter',
+    metaDescription: 'How payroll works in Clienter on the Ultra plan: set monthly salaries and pay days, get payslips each month, and mark them as paid.',
     category: 'Team',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Team', href: '/help/team' },
+      { label: 'Team', href: '/help#team' },
       { label: 'Team payroll', href: '/help/team/payroll' }
     ],
-    answer: 'Team payroll on the Ultra plan lets you set pay rates for each team member, track their logged hours against client projects, and generate payout summaries. It gives you a clear picture of team costs versus client revenue.',
+    answer: 'Payroll on the Ultra plan tracks monthly salaries for your full-time team. You set a salary and a pay day for each person, Clienter prepares the payslips each month, and you mark them as paid.',
     sections: [
       {
         id: 'setup',
         heading: 'Setting up payroll',
         level: 2,
-        content: 'Navigate to Settings → Team → Payroll. For each team member, set their hourly or monthly pay rate and payment cycle (weekly, bi-weekly, or monthly). Clienter automatically calculates payable amounts based on logged time.',
+        content: 'Open Payroll, go to the People tab, and choose a team member. Set them as full-time, enter their monthly base salary, add any allowances or deductions, and pick a pay day. A salary that starts mid-month is reduced to match.',
         callout: { type: 'info', text: 'Team payroll is available exclusively on the Ultra plan.' }
       },
       {
-        id: 'tracking',
-        heading: 'Tracking hours & costs',
+        id: 'monthly-run',
+        heading: 'What happens each month',
         level: 2,
-        content: 'When team members log time on client projects, those hours feed into the payroll dashboard. You can see a breakdown by member, by project, or by date range. The dashboard also shows your profit margin — client revenue minus team costs.'
+        content: 'Clienter creates the payslips when the pay day arrives. You can also generate them earlier on the Runs tab, for example to add a bonus. The owner gets a reminder when a salary is due.'
       },
       {
         id: 'payouts',
-        heading: 'Generating payout summaries',
+        heading: 'Paying your team',
         level: 2,
-        content: 'At the end of each cycle, Clienter generates a payout summary you can review and export. The actual payment is made outside Clienter (via bank transfer, UPI, etc.) — the summary helps you track what\'s owed and mark payments as completed.'
+        content: 'Pay the person through your bank or UPI, then click "Mark paid". Clienter records the salary as an expense. It never moves money itself.'
+      },
+      {
+        id: 'freelancers',
+        heading: 'What about freelancers?',
+        level: 2,
+        content: 'Payroll is for full-time team members on a monthly salary. Freelancers are paid per project from the Payments page. There are no hourly or weekly rates.'
       }
     ],
     relatedLinks: [
@@ -136,8 +142,8 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
       { title: 'How do I invite a team member?', href: '/help/team/invite' }
     ],
     relatedDocs: [
-      { title: 'Team Management', href: '/docs/team-management' },
-      { title: 'Plans & Pricing', href: '/docs/plans-and-pricing' }
+      { title: 'Team Management', href: '/docs/team' },
+      { title: 'Plans & Pricing', href: '/pricing' }
     ]
   },
 
@@ -149,7 +155,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     category: 'Team',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Team', href: '/help/team' },
+      { label: 'Team', href: '/help#team' },
       { label: 'Remove a member', href: '/help/team/remove' }
     ],
     answer: 'Admins can remove team members from the workspace at any time. The removed member immediately loses access, and their assigned clients can be reassigned.',
@@ -165,7 +171,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
         id: 'what-happens',
         heading: 'What happens after removal',
         level: 2,
-        content: 'The removed member is immediately logged out and can no longer access the workspace. Their activity history (notes, logged hours, etc.) is preserved. Any clients or projects assigned exclusively to them become unassigned — you\'ll see a prompt to reassign them.',
+        content: 'The removed member is immediately logged out and can no longer access the workspace. Their activity history (notes, uploaded files, etc.) is preserved. Any clients or projects assigned exclusively to them become unassigned — you\'ll see a prompt to reassign them.',
         callout: { type: 'warning', text: 'Removal is immediate and cannot be undone. To re-add the person, you\'ll need to send a new invite.' }
       }
     ],
@@ -174,7 +180,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
       { title: 'What roles can I assign?', href: '/help/team/roles' }
     ],
     relatedDocs: [
-      { title: 'Team Management', href: '/docs/team-management' }
+      { title: 'Team Management', href: '/docs/team' }
     ]
   },
 
@@ -186,14 +192,14 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     category: 'Team',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Team', href: '/help/team' },
+      { label: 'Team', href: '/help#team' },
       { label: 'Team limit reached', href: '/help/team/limits' }
     ],
-    answer: 'Each plan has a team member cap. Free: 1 (owner only). Pro: up to 5 members. Ultra: expanded for larger teams. If you see "Team member limit reached," you need to upgrade your plan or remove an existing member to free up a seat.',
+    answer: 'Each plan has a teammate limit, not counting the owner. If you see "Team member limit reached," upgrade your plan or remove an existing member to free up a seat. The pricing page lists the limit for each plan.',
     steps: [
       'Go to Settings → Billing.',
       'Review your current plan and the team size it includes.',
-      'Click "Upgrade" to move to Pro (up to 5 members) or Ultra (expanded teams).',
+      'Click "Upgrade" to move to Pro or Ultra.',
       'Once upgraded, go to Settings → Team → Invite Member to add new people.'
     ],
     sections: [
@@ -202,7 +208,6 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
         heading: 'Don\'t want to upgrade?',
         level: 2,
         content: 'You can also free up a seat by removing an inactive team member. Go to Settings → Team, click the three-dot menu next to the member, and select "Remove Member." The seat becomes available immediately.',
-        callout: { type: 'tip', text: 'Pro at ₹399/month gives you 5 seats — great value for small teams just getting started.' }
       }
     ],
     relatedLinks: [
@@ -210,7 +215,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
       { title: 'How do I remove a team member?', href: '/help/team/remove' }
     ],
     relatedDocs: [
-      { title: 'Plans & Pricing', href: '/docs/plans-and-pricing' }
+      { title: 'Plans & Pricing', href: '/pricing' }
     ]
   },
 
@@ -223,7 +228,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     category: 'Client Portal',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Client Portal', href: '/help/portal' },
+      { label: 'Client Portal', href: '/help#portal' },
       { label: 'What is the client portal?', href: '/help/portal/what-is' }
     ],
     answer: 'The client portal is a dedicated, branded space where your clients can log in to view project progress, check invoices, download shared documents, and communicate with your team — without you needing to send manual updates via WhatsApp or email.',
@@ -247,7 +252,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
       { title: 'What can clients see on the portal?', href: '/help/portal/features' }
     ],
     relatedDocs: [
-      { title: 'Client Portal Guide', href: '/docs/client-portal' }
+      { title: 'Client Portal Guide', href: '/docs/portal' }
     ]
   },
 
@@ -259,7 +264,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     category: 'Client Portal',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Client Portal', href: '/help/portal' },
+      { label: 'Client Portal', href: '/help#portal' },
       { label: 'Set up the portal', href: '/help/portal/setup' }
     ],
     answer: 'Setting up the client portal takes just a few minutes. Configure your branding, choose what clients can see, and then enable portal access for individual clients.',
@@ -285,7 +290,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
       { title: 'How does my client log in?', href: '/help/portal/client-login' }
     ],
     relatedDocs: [
-      { title: 'Client Portal Guide', href: '/docs/client-portal' }
+      { title: 'Client Portal Guide', href: '/docs/portal' }
     ]
   },
 
@@ -297,7 +302,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     category: 'Client Portal',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Client Portal', href: '/help/portal' },
+      { label: 'Client Portal', href: '/help#portal' },
       { label: 'Client login', href: '/help/portal/client-login' }
     ],
     answer: 'Clients log into the portal using a magic link sent to their email. On their first visit, they can optionally set a password for future logins. No separate sign-up is needed — access is controlled entirely by you.',
@@ -327,7 +332,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
       { title: 'How do I set up the portal?', href: '/help/portal/setup' }
     ],
     relatedDocs: [
-      { title: 'Client Portal Guide', href: '/docs/client-portal' }
+      { title: 'Client Portal Guide', href: '/docs/portal' }
     ]
   },
 
@@ -339,7 +344,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     category: 'Client Portal',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Client Portal', href: '/help/portal' },
+      { label: 'Client Portal', href: '/help#portal' },
       { label: 'Portal features', href: '/help/portal/features' }
     ],
     answer: 'The client portal gives your clients a self-service view into their projects, invoices, documents, and a direct line of communication with your team. You control what each client can see.',
@@ -381,7 +386,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
       { title: 'How do I embed the review badge?', href: '/help/integrations/review-badge' }
     ],
     relatedDocs: [
-      { title: 'Client Portal Guide', href: '/docs/client-portal' }
+      { title: 'Client Portal Guide', href: '/docs/portal' }
     ]
   },
 
@@ -389,42 +394,41 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
   'integrations/google-cal': {
     slug: 'integrations/google-cal',
     title: 'Google Calendar setup step-by-step',
-    metaTitle: 'Connect Google Calendar to Clienter — Setup Guide [Pro/Ultra]',
-    metaDescription: 'Step-by-step instructions to connect Google Calendar with Clienter on Pro or Ultra plans. Sync meetings, deadlines, and follow-ups automatically.',
+    metaTitle: 'Connect Google Calendar to Clienter',
+    metaDescription: 'Step-by-step instructions to connect Google Calendar with Clienter and keep your meetings in sync. Available on every plan, including Free.',
     category: 'Integrations',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Integrations', href: '/help/integrations' },
+      { label: 'Integrations', href: '/help#integrations' },
       { label: 'Google Calendar', href: '/help/integrations/google-cal' }
     ],
-    answer: 'Connect Google Calendar to Clienter to automatically sync your meetings, deadlines, and follow-up reminders. Available on Pro and Ultra plans.',
+    answer: 'Connect Google Calendar to Clienter to keep your meetings in sync. Available on every plan, including Free.',
     steps: [
-      'Go to Settings → Integrations → Google Calendar.',
-      'Click "Connect Google Calendar."',
-      'Sign in with your Google account and grant Clienter permission to read and create events.',
-      'Choose which calendar to sync (you can select your primary or any secondary calendar).',
-      'Enable the sync options you want: pull meetings into Clienter, push Clienter deadlines to Google Calendar, or both.',
-      'Click "Save" — syncing begins immediately and updates every few minutes.'
+      'Go to Settings → Integrations. You need to be the workspace owner.',
+      'Find Google Calendar and tick the consent box.',
+      'Connect, then sign in with your Google account.',
+      'Allow Clienter to access your calendar events.',
+      'You are sent back to Clienter, and the card shows the connected account.'
     ],
     sections: [
       {
         id: 'what-syncs',
         heading: 'What gets synced',
         level: 2,
-        content: 'Clienter pulls your upcoming meetings into the dashboard so you can see client calls alongside your tasks. It can also push follow-up dates, project deadlines, and payment due dates to your Google Calendar as events.'
+        content: 'Meetings you create, edit, or cancel in Clienter are updated in your Google Calendar, with a Google Meet link if you want one. Events from Google Calendar appear in Clienter as read-only entries that only you can see. They are refreshed about every 15 minutes. Project deadlines, follow-ups, and payment due dates are not sent to Google.'
       },
       {
         id: 'multiple-accounts',
-        heading: 'Using multiple Google accounts',
+        heading: 'Which account and calendar are used',
         level: 2,
-        content: 'You can connect one Google account per Clienter user. If you use multiple Google accounts, connect the one that has your client-facing calendar.',
-        callout: { type: 'info', text: 'Google Calendar integration requires Pro or Ultra. Free plan users can upgrade from Settings → Billing.' }
+        content: 'The workspace owner connects one Google account, and Clienter uses its main calendar. Teammates do not need to connect. Add their email to a meeting and Google sends them the invite.',
+        callout: { type: 'info', text: 'Google Calendar integration is available on every plan, including Free.' }
       },
       {
         id: 'disconnect',
         heading: 'Disconnecting',
         level: 2,
-        content: 'To disconnect, go to Settings → Integrations → Google Calendar and click "Disconnect." Events already synced to Google Calendar remain; future changes in Clienter will no longer push to Google.'
+        content: 'Go to Settings → Integrations and disconnect Google Calendar. Events already in your Google Calendar stay there, and new meetings no longer sync.'
       }
     ],
     relatedLinks: [
@@ -438,43 +442,48 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
   'integrations/meta-ads': {
     slug: 'integrations/meta-ads',
     title: 'Meta Lead Ads setup step-by-step',
-    metaTitle: 'Connect Meta Lead Ads to Clienter — Setup Guide [Ultra]',
-    metaDescription: 'Step-by-step guide to connecting Meta (Facebook/Instagram) Lead Ads with Clienter on the Ultra plan. Auto-import leads as clients instantly.',
+    metaTitle: 'Connect Meta Lead Ads to Clienter: Setup Guide [Pro/Ultra]',
+    metaDescription: 'Step-by-step guide to connecting Meta (Facebook and Instagram) Lead Ads with Clienter on the Pro and Ultra plans. New leads land in your pipeline.',
     category: 'Integrations',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Integrations', href: '/help/integrations' },
+      { label: 'Integrations', href: '/help#integrations' },
       { label: 'Meta Lead Ads', href: '/help/integrations/meta-ads' }
     ],
-    answer: 'Connect Meta Lead Ads to automatically import leads from your Facebook and Instagram ad campaigns as new clients in Clienter. Available on the Ultra plan.',
+    answer: 'Connect Meta Lead Ads to import leads from your Facebook and Instagram ad campaigns into your Clienter pipeline automatically. Available on the Pro and Ultra plans.',
     steps: [
-      'Go to Settings → Integrations → Meta Lead Ads.',
-      'Click "Connect Meta Account."',
-      'Log in with your Facebook account that manages the ad campaigns.',
-      'Grant Clienter permission to access your leads.',
-      'Select the Facebook Page(s) and ad account(s) you want to sync.',
-      'Choose a default pipeline stage for new leads (e.g., "New Lead" or "Contacted").',
-      'Click "Save" — new leads start flowing in automatically.'
+      'Go to Leads → Integrations. You need to be an owner or admin.',
+      'Pick Meta Lead Ads and continue with Facebook.',
+      'Log in with the Facebook account that manages your Pages, and allow access to the ones you want.',
+      'Switch on each Page whose leads you want.',
+      'Under Routing, choose the stage and the person new leads go to.',
+      'Send a test lead to check that it works.'
     ],
     sections: [
       {
         id: 'how-it-works',
         heading: 'How leads are imported',
         level: 2,
-        content: 'When someone fills out a lead form on your Facebook or Instagram ad, Clienter receives the lead data within seconds via Meta\'s real-time webhook. The lead is created as a new client with their name, email, phone number, and any custom fields from your lead form.',
-        callout: { type: 'info', text: 'Meta Lead Ads integration is available exclusively on the Ultra plan.' }
+        content: 'When someone fills in a lead form on your Facebook or Instagram ad, the lead appears on your board within seconds, with the name, email, phone number, and answers from the form.',
+        callout: { type: 'info', text: 'Meta Lead Ads integration is available on the Pro and Ultra plans.' }
+      },
+      {
+        id: 'past-leads',
+        heading: 'Importing past leads',
+        level: 2,
+        content: 'When you switch a Page on, choose how far back to import its leads: 7 days, 30 days, about 90 days, or none.'
       },
       {
         id: 'mapping',
         heading: 'Field mapping',
         level: 2,
-        content: 'Clienter automatically maps standard lead form fields (name, email, phone) to client fields. Custom questions from your lead form appear in the client\'s notes section. You can customize the mapping from the integration settings.'
+        content: 'Standard fields are matched for you. Answers to your own questions are kept on the lead as extra fields. You can change the matching on the Fields tab.'
       },
       {
         id: 'permissions',
-        heading: 'Required Facebook permissions',
+        heading: 'Required Facebook access',
         level: 2,
-        content: 'You need to be an Admin or Advertiser on the Facebook Page running the ads. If you manage ads for clients via their Business Manager, make sure your personal account has been granted leads_retrieval permission on their page.'
+        content: 'Your Facebook account needs enough access to the Page to manage its ads. If a Page cannot be switched on, Clienter shows what is missing. If you manage ads for a client, ask them to give your account that access first.'
       }
     ],
     relatedLinks: [
@@ -483,49 +492,55 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     ],
     relatedDocs: [
       { title: 'Integrations Overview', href: '/docs/integrations' },
-      { title: 'Lead Management', href: '/docs/lead-management' }
+      { title: 'Lead Management', href: '/docs/leads' }
     ]
   },
 
   'integrations/indiamart': {
     slug: 'integrations/indiamart',
     title: 'IndiaMART setup step-by-step',
-    metaTitle: 'Connect IndiaMART to Clienter — Lead Import Guide [Ultra]',
-    metaDescription: 'Step-by-step instructions to connect your IndiaMART seller account with Clienter on the Ultra plan. Auto-import IndiaMART leads as new clients.',
+    metaTitle: 'Connect IndiaMART to Clienter: Lead Import Guide [Pro/Ultra]',
+    metaDescription: 'Step-by-step instructions to connect your IndiaMART seller account with Clienter on the Pro and Ultra plans. Enquiries land in your pipeline as leads.',
     category: 'Integrations',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Integrations', href: '/help/integrations' },
+      { label: 'Integrations', href: '/help#integrations' },
       { label: 'IndiaMART', href: '/help/integrations/indiamart' }
     ],
-    answer: 'Connect your IndiaMART seller account to Clienter to automatically import buyer inquiries as new clients. Available on the Ultra plan.',
+    answer: 'Connect your IndiaMART seller account to Clienter to import buyer inquiries into your pipeline automatically. Available on the Pro and Ultra plans.',
     steps: [
-      'Go to Settings → Integrations → IndiaMART.',
-      'Click "Connect IndiaMART."',
-      'Enter your IndiaMART CRM API key (found in your IndiaMART seller dashboard under Lead Manager → CRM Settings → API Key).',
-      'Click "Verify & Connect" — Clienter will test the connection.',
-      'Choose a default pipeline stage for imported leads.',
-      'Click "Save" — IndiaMART inquiries start importing automatically.'
+      'Go to Leads → Integrations. You need to be an owner or admin.',
+      'Pick IndiaMART.',
+      'Paste your CRM key from seller.indiamart.com, under Lead Manager → CRM API.',
+      'Choose whether to bring in enquiries from the last 24 hours, 3 days, or 7 days.',
+      'Create the connection.',
+      'Under Routing, choose the stage and the person new leads go to.'
     ],
     sections: [
       {
         id: 'finding-api-key',
-        heading: 'Finding your API key',
+        heading: 'Finding your CRM key',
         level: 2,
-        content: 'Log into your IndiaMART seller account at seller.indiamart.com. Navigate to Lead Manager → CRM Settings. Your API key (also called the CRM key or GLUSR_MOBILE_KEY) is displayed on that page. Copy it and paste it into Clienter.',
-        callout: { type: 'warning', text: 'Keep your API key private. Anyone with this key can access your IndiaMART leads. Never share it publicly.' }
+        content: 'Log in at seller.indiamart.com and open Lead Manager → CRM API. Copy the key and paste it into Clienter.',
+        callout: { type: 'warning', text: 'Keep your CRM key private. Anyone who has it can read your IndiaMART enquiries.' }
+      },
+      {
+        id: 'instant-delivery',
+        heading: 'Getting enquiries instantly',
+        level: 2,
+        content: 'Copy the Push URL from the Setup tab of the connection. In IndiaMART, open Lead Manager → Import/Export Leads → Push API and paste it there. You can use the Push URL together with the CRM key, or on its own.'
       },
       {
         id: 'what-imports',
         heading: 'What gets imported',
         level: 2,
-        content: 'Each IndiaMART inquiry creates a new client in Clienter with the buyer\'s name, phone number, email (if provided), city, product they inquired about, and their message. These details appear in the client profile and notes.'
+        content: 'Each enquiry becomes a lead with the details IndiaMART shares: the buyer\'s name, phone number, email, city, the product they asked about, and their message.'
       },
       {
         id: 'sync-frequency',
-        heading: 'Sync frequency',
+        heading: 'How often it checks',
         level: 2,
-        content: 'Clienter checks for new IndiaMART leads every few minutes. Leads are de-duplicated by phone number — if the same buyer sends multiple inquiries, subsequent ones are added as notes to the existing client rather than creating duplicates.'
+        content: 'With the CRM key, Clienter checks about every 15 minutes, and you can press "Sync now". If the same phone number or email is already on your board, the new enquiry can be added to that lead as a note. You control this under Routing.'
       }
     ],
     relatedLinks: [
@@ -534,56 +549,56 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     ],
     relatedDocs: [
       { title: 'Integrations Overview', href: '/docs/integrations' },
-      { title: 'Lead Management', href: '/docs/lead-management' }
+      { title: 'Lead Management', href: '/docs/leads' }
     ]
   },
 
   'integrations/webhook': {
     slug: 'integrations/webhook',
     title: 'Webhook integration guide',
-    metaTitle: 'Webhook Integration — Connect Any Service to Clienter',
-    metaDescription: 'Use Clienter\'s webhook integration to connect any external service or custom app. Receive and send data programmatically via HTTP webhooks.',
+    metaTitle: 'Webhook Guide: Send Leads to Clienter from Any Tool',
+    metaDescription: 'Create a webhook URL in Clienter and send leads to it from Zapier, Make, a form builder or your own code. Setup, what to send, and how to keep it safe.',
     category: 'Integrations',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Integrations', href: '/help/integrations' },
+      { label: 'Integrations', href: '/help#integrations' },
       { label: 'Webhooks', href: '/help/integrations/webhook' }
     ],
-    answer: 'Webhooks let you connect Clienter with any external service that supports HTTP callbacks. Use incoming webhooks to push leads from custom forms, landing pages, or third-party tools. Use outgoing webhooks to notify your own systems when events happen in Clienter.',
+    answer: 'A webhook is a private URL that turns data from other tools into leads in Clienter. Use it with form builders, landing pages, Zapier, Make, Pabbly, or your own code. It is available on the Pro and Ultra plans.',
     sections: [
       {
         id: 'incoming',
-        heading: 'Incoming webhooks',
+        heading: 'Setting it up',
         level: 2,
-        content: 'Incoming webhooks let external services send data to Clienter. Go to Settings → Integrations → Webhooks and click "Create Incoming Webhook." You\'ll get a unique URL. When a POST request is sent to this URL with lead data (name, email, phone), Clienter creates a new client automatically.',
+        content: 'An owner or admin creates the webhook. It is available on the Pro and Ultra plans.',
         steps: [
-          'Go to Settings → Integrations → Webhooks.',
-          'Click "Create Incoming Webhook."',
-          'Copy the generated webhook URL.',
-          'Configure your external service (form builder, landing page tool, etc.) to POST data to this URL.',
-          'Send a test payload to verify it works.',
-          'New entries appear as clients in your pipeline.'
-        ]
-      },
-      {
-        id: 'outgoing',
-        heading: 'Outgoing webhooks',
-        level: 2,
-        content: 'Outgoing webhooks notify your systems when things happen in Clienter. Go to Settings → Integrations → Webhooks and click "Create Outgoing Webhook." Select which events to listen to (new client created, invoice paid, project status changed, etc.) and enter your endpoint URL.',
-        callout: { type: 'tip', text: 'Use outgoing webhooks with Zapier, Make (formerly Integromat), or your own backend to build custom automations.' }
+          'Go to Leads → Integrations.',
+          'Pick Webhook and give it a name.',
+          'Copy the URL from the Setup tab.',
+          'Paste it into your form builder, Zapier, Make, Pabbly, or your own code.',
+          'Under Routing, choose the stage and the person new leads go to.',
+          'Send a test lead. It appears on your board and in the Activity tab.'
+        ],
+        callout: { type: 'tip', text: 'Create one webhook for each source, so you can see where your leads come from.' }
       },
       {
         id: 'payload',
-        heading: 'Payload format',
+        heading: 'What to send',
         level: 2,
-        content: 'All webhook payloads are JSON. Incoming webhooks expect at minimum: { "name": "...", "email": "...", "phone": "..." }. Additional fields are stored in client notes. Outgoing webhooks include the event type, timestamp, and the full object (client, invoice, or project) that triggered the event.'
+        content: 'Send a POST request with JSON or form data that has at least one of name, email, phone, or message. For example: { "name": "Asha Rao", "email": "asha@example.com", "phone": "+919800000000" }. Other fields are kept on the lead as extra fields.'
+      },
+      {
+        id: 'outgoing',
+        heading: 'Can Clienter send webhooks to my systems?',
+        level: 2,
+        content: 'No. The webhook only receives leads. It does not send out events such as a paid invoice or a changed project.'
       },
       {
         id: 'security',
-        heading: 'Webhook security',
+        heading: 'Keeping it safe',
         level: 2,
-        content: 'Each webhook includes a signing secret. Outgoing webhooks include an X-Clienter-Signature header with an HMAC-SHA256 hash of the payload. Verify this signature on your server to ensure the request genuinely came from Clienter. For incoming webhooks, the URL itself acts as a secret — treat it like a password.',
-        callout: { type: 'warning', text: 'Never expose your webhook URLs or signing secrets publicly. Regenerate them immediately if compromised.' }
+        content: 'The URL works like a password, so do not share it publicly. If it leaks, create a new one from the Setup tab, and the old one stops working right away. You can also require each request to be signed with a secret.',
+        callout: { type: 'warning', text: 'After you create a new URL, update every tool that used the old one, or its leads will not arrive.' }
       }
     ],
     relatedLinks: [
@@ -599,42 +614,46 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     slug: 'integrations/review-badge',
     title: 'How do I embed the review badge?',
     metaTitle: 'Embed the Clienter Review Badge on Your Website',
-    metaDescription: 'Learn how to embed the Clienter review badge on your website to showcase client reviews and build trust with potential customers.',
+    metaDescription: 'Add the Clienter review badge to your website. Copy the code, paste it in, and show your star rating and review count to visitors.',
     category: 'Integrations',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Integrations', href: '/help/integrations' },
+      { label: 'Integrations', href: '/help#integrations' },
       { label: 'Review badge', href: '/help/integrations/review-badge' }
     ],
-    answer: 'The review badge is an embeddable widget that displays your client reviews on your website. It builds social proof and trust with potential clients visiting your site.',
+    answer: 'Copy the badge code from Settings → Organization and paste it into your website. It shows your average star rating and review count from Clienter, and it is available on every plan.',
     steps: [
-      'Go to Settings → Integrations → Review Badge.',
-      'Customize the badge appearance: choose between a compact badge (shows average rating) or a full widget (shows recent reviews).',
-      'Select the color theme to match your website.',
-      'Copy the embed code — a small HTML snippet.',
-      'Paste the snippet into your website\'s HTML where you want the badge to appear.',
-      'The badge loads dynamically and updates as new reviews come in.'
+      'Go to Settings → Organization, or to the Visibility & share tab of your business page.',
+      'Find the reviews badge card.',
+      'Copy the code.',
+      'Paste it into your website\'s HTML where you want the badge to appear.'
     ],
     sections: [
       {
         id: 'customization',
-        heading: 'Customization options',
+        heading: 'What does it look like?',
         level: 2,
-        content: 'You can choose between two styles: a compact badge that shows your average star rating and total review count, or a full carousel widget that rotates through recent reviews. Both styles support light and dark themes and can be configured to match your website\'s design.'
+        content: 'There is one design: a small white badge with your star rating, your average score, and the number of reviews. It has no style or colour settings. Clicking it opens your public Clienter page.'
+      },
+      {
+        id: 'updates',
+        heading: 'When does it update?',
+        level: 2,
+        content: 'On its own. A new review can take an hour or so to show, because the numbers are cached for speed.'
       },
       {
         id: 'collecting-reviews',
         heading: 'Collecting reviews',
         level: 2,
-        content: 'Reviews come from clients who have portal access. After you mark a project as completed, the client sees a review prompt in their portal. You can also send a direct review request from the client\'s profile. Only reviews you approve appear on the public badge.',
-        callout: { type: 'tip', text: 'Send review requests while the project is fresh in the client\'s mind — completion day or the day after gets the best response rates.' }
+        content: 'Reviews come from clients with portal access. Mark the project as Completed, open its Reviews card, and send the client the link. Every review counts towards the badge, and you cannot hide one.',
+        callout: { type: 'tip', text: 'Ask while the project is fresh in the client\'s mind, on the day of handover or soon after.' }
       }
     ],
     relatedLinks: [
       { title: 'What can clients see on the portal?', href: '/help/portal/features' }
     ],
     relatedDocs: [
-      { title: 'Client Portal Guide', href: '/docs/client-portal' },
+      { title: 'Client Portal Guide', href: '/docs/portal' },
       { title: 'Integrations Overview', href: '/docs/integrations' }
     ]
   },
@@ -648,7 +667,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     category: 'Refer & Earn',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Refer & Earn', href: '/help/referral' },
+      { label: 'Refer & Earn', href: '/help#referral' },
       { label: 'How it works', href: '/help/referral/how' }
     ],
     answer: 'The Clienter partner program lets you earn recurring commissions by referring other freelancers and agencies. You earn ₹40 for every Pro referral and ₹160 for every Ultra referral — every month for up to 12 billing cycles per referral.',
@@ -693,27 +712,26 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     slug: 'referral/earnings',
     title: 'How do I track my earnings?',
     metaTitle: 'Track Referral Earnings — Clienter Partner Program',
-    metaDescription: 'See how to track your Clienter referral earnings, including pending and confirmed commissions, referral history, and payout details.',
+    metaDescription: 'See how to track your Clienter referral earnings, when a commission is added, and when you can withdraw it.',
     category: 'Refer & Earn',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Refer & Earn', href: '/help/referral' },
+      { label: 'Refer & Earn', href: '/help#referral' },
       { label: 'Track earnings', href: '/help/referral/earnings' }
     ],
-    answer: 'Track all your referral earnings from Settings → Refer & Earn. The dashboard shows your total earnings, pending commissions, confirmed payouts, and a detailed breakdown of each referral.',
+    answer: 'Track your referral earnings on the Refer & Earn page. It shows what is available to withdraw, what you have earned so far, and your referrals.',
     sections: [
       {
         id: 'dashboard',
         heading: 'Earnings dashboard',
         level: 2,
-        content: 'The Refer & Earn dashboard shows: total earnings (lifetime), current balance (available to withdraw), pending commissions (awaiting the referral\'s next renewal), and a list of all your referrals with their plan, signup date, and total earned from each.'
+        content: 'The page shows what is available to withdraw, what you have earned so far, your referrals, and your past withdrawals.'
       },
       {
         id: 'statuses',
-        heading: 'Commission statuses',
+        heading: 'When a commission is added',
         level: 2,
-        content: 'Pending: the referred user has subscribed, but their payment hasn\'t been confirmed yet. Confirmed: payment processed and commission credited to your balance. Expired: the 12-cycle earning window ended. Cancelled: the referred user cancelled their subscription before renewal.',
-        callout: { type: 'info', text: 'Commissions are confirmed within 48 hours of the referred user\'s successful payment.' }
+        content: 'A commission is added when your referral\'s payment goes through. There is no holding period. You can withdraw once your balance reaches the minimum shown on the page.'
       }
     ],
     relatedLinks: [
@@ -733,17 +751,17 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     category: 'Refer & Earn',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Refer & Earn', href: '/help/referral' },
+      { label: 'Refer & Earn', href: '/help#referral' },
       { label: 'Withdraw earnings', href: '/help/referral/withdraw' }
     ],
-    answer: 'Once your confirmed balance reaches the minimum withdrawal amount, you can request a payout to your bank account or UPI.',
+    answer: 'Once your available balance reaches the minimum withdrawal amount of ₹100, you can request a payout to your bank account or UPI.',
     steps: [
       'Go to Settings → Refer & Earn.',
       'Check that your confirmed balance meets the minimum withdrawal threshold.',
       'Click "Withdraw" and choose your payout method (UPI or bank transfer).',
       'Enter your UPI ID or bank account details.',
       'Confirm the withdrawal request.',
-      'Payouts are processed within 5-7 business days.'
+      'We send payouts by hand, usually within a week.'
     ],
     sections: [
       {
@@ -757,7 +775,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
         id: 'timeline',
         heading: 'Processing time',
         level: 2,
-        content: 'Withdrawal requests are reviewed and processed within 5-7 business days. You\'ll receive an email confirmation when the payout is sent. UPI transfers typically arrive the same day they\'re processed; bank transfers may take 1-2 additional days.'
+        content: 'Withdrawal requests are reviewed and paid by hand, usually within a week. You\'ll receive an email confirmation when the payout is sent. UPI transfers typically arrive the same day they\'re processed; bank transfers may take 1-2 additional days.'
       }
     ],
     relatedLinks: [
@@ -778,7 +796,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     category: 'Security & Privacy',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Security & Privacy', href: '/help/security' },
+      { label: 'Security & Privacy', href: '/help#security' },
       { label: 'Data protection', href: '/help/security/data' }
     ],
     answer: 'Clienter protects your data with industry-standard encryption, secure cloud infrastructure, strict access controls, and compliance with Indian data protection regulations. Your client data, invoices, and communications are safeguarded at every layer.',
@@ -787,20 +805,20 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
         id: 'infrastructure',
         heading: 'Secure infrastructure',
         level: 2,
-        content: 'Clienter runs on enterprise-grade cloud infrastructure with automated backups, redundancy, and 24/7 monitoring. All data is stored in secure, certified data centers. Database backups happen daily and are encrypted at rest.'
+        content: 'Clienter runs on Supabase and Vercel. Your data is stored in a database where every workspace is kept separate from the others by access rules.'
       },
       {
         id: 'encryption',
         heading: 'Encryption',
         level: 2,
-        content: 'All data in transit is protected by TLS 1.3 encryption. Data at rest is encrypted using AES-256. The encrypted vault feature uses end-to-end encryption (ECDH P-256 + AES-256-GCM) so that sensitive documents can only be decrypted by authorized users.'
+        content: 'Everything sent between your browser and Clienter is encrypted with HTTPS. The encrypted vault goes further with end-to-end encryption (ECDH P-256 + AES-256-GCM), so that passwords, keys, and other secrets can only be decrypted by the people you share them with.'
       },
       {
         id: 'access',
         heading: 'Access controls',
         level: 2,
-        content: 'Role-based access ensures team members only see what they need to. Magic-link and password authentication protect user accounts. Session tokens expire automatically, and you can revoke active sessions from Settings → Security.',
-        callout: { type: 'tip', text: 'Review your active sessions regularly in Settings → Security and revoke any you don\'t recognize.' }
+        content: 'Role-based access means team members only see what they need to. You can sign in with a password or a magic link, and turn on two-factor sign-in in Settings, under Account.',
+        callout: { type: 'tip', text: 'Changing your password signs you out on every other device.' }
       },
       {
         id: 'compliance',
@@ -816,7 +834,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     ],
     relatedDocs: [
       { title: 'Security Overview', href: '/docs/security' },
-      { title: 'Privacy Policy', href: '/docs/privacy-policy' }
+      { title: 'Privacy Policy', href: '/privacy' }
     ]
   },
 
@@ -824,33 +842,33 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     slug: 'security/encryption',
     title: 'What is E2E encryption?',
     metaTitle: 'End-to-End Encryption in Clienter — ECDH P-256 + AES-256-GCM',
-    metaDescription: 'Understand how Clienter\'s end-to-end encrypted vault works using ECDH P-256 key exchange and AES-256-GCM encryption to protect your sensitive documents.',
+    metaDescription: 'How Clienter\'s end-to-end encrypted vault uses ECDH P-256 and AES-256-GCM to protect your passwords, keys, and other secrets.',
     category: 'Security & Privacy',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Security & Privacy', href: '/help/security' },
+      { label: 'Security & Privacy', href: '/help#security' },
       { label: 'E2E encryption', href: '/help/security/encryption' }
     ],
-    answer: 'Clienter\'s encrypted vault uses end-to-end (E2E) encryption with ECDH P-256 for key exchange and AES-256-GCM for data encryption. This means sensitive documents stored in the vault can only be decrypted by you and the people you explicitly share them with — not even Clienter can read them.',
+    answer: 'Clienter\'s encrypted vault uses end-to-end (E2E) encryption with ECDH P-256 for key exchange and AES-256-GCM for data encryption. This means secrets stored in the vault can only be decrypted by you and the people you explicitly share them with — not even Clienter can read them.',
     sections: [
       {
         id: 'how-it-works',
         heading: 'How it works',
         level: 2,
-        content: 'When you store a document in the encrypted vault, your browser generates a unique encryption key using the Elliptic Curve Diffie-Hellman (ECDH) protocol with the P-256 curve. The document is encrypted locally in your browser using AES-256-GCM before it ever leaves your device. The encrypted data is then stored on our servers. To decrypt it, the recipient\'s browser uses their private key to derive the shared secret and decrypt the content.'
+        content: 'When you store a secret in the encrypted vault, your browser generates a unique encryption key using the Elliptic Curve Diffie-Hellman (ECDH) protocol with the P-256 curve. The secret is encrypted locally in your browser using AES-256-GCM before it ever leaves your device. The encrypted data is then stored on our servers. To decrypt it, the recipient\'s browser uses their private key to derive the shared secret and decrypt the content.'
       },
       {
         id: 'what-it-means',
         heading: 'What this means for you',
         level: 2,
-        content: 'Your vault documents are encrypted before they leave your browser. The encryption keys never touch our servers. Even if our servers were compromised, the attacker would only see encrypted data they cannot decrypt. Only you and people you explicitly share with can read the contents.',
-        callout: { type: 'warning', text: 'If you lose access to your account and haven\'t set up recovery, vault contents cannot be recovered — not even by Clienter support. This is by design.' }
+        content: 'Vault secrets are encrypted before they leave your browser. Your passphrase and unencrypted keys never reach our servers. Even if our servers were compromised, the attacker would only see encrypted data they cannot decrypt. Only you and people you explicitly share with can read the contents.',
+        callout: { type: 'warning', text: 'If you forget your vault passphrase and have not saved your recovery code, vault contents cannot be recovered, not even by Clienter support. This is by design.' }
       },
       {
         id: 'vault-vs-regular',
         heading: 'Vault vs. regular storage',
         level: 2,
-        content: 'Regular files in Clienter are encrypted at rest (AES-256) and in transit (TLS 1.3), but Clienter can access them to provide features like previews and search. Vault files use E2E encryption — they are opaque to Clienter\'s servers. Use the vault for contracts, financial documents, passwords, and anything highly sensitive.'
+        content: 'Regular files in Clienter are not end-to-end encrypted, so Clienter can process them to provide features like previews. The vault is end-to-end encrypted and stores text secrets such as passwords, API keys, and tokens. It does not store files, so keep contracts and other documents in your regular Clienter files.'
       }
     ],
     relatedLinks: [
@@ -870,7 +888,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     category: 'Security & Privacy',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Security & Privacy', href: '/help/security' },
+      { label: 'Security & Privacy', href: '/help#security' },
       { label: 'DPDP compliance', href: '/help/security/dpdp' }
     ],
     answer: 'Clienter complies with India\'s Digital Personal Data Protection (DPDP) Act, 2023. As a user, you have the right to access, correct, and delete your personal data, and to know how it is being used.',
@@ -892,7 +910,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
         id: 'exercising-rights',
         heading: 'Exercising your rights',
         level: 2,
-        content: 'To exercise any data right, email privacy@clienter.co.in with your request. We will verify your identity and respond within 30 days. For data deletion, see the dedicated article linked below. For grievances, you can reach our Grievance Officer at the same email address.'
+        content: 'Send a request from Settings, under Account, or email support@clienter.co.in. We may need to verify your identity first. We acknowledge requests within 72 hours and aim to resolve them within 30 days. For data deletion, see the article linked below. You can reach our Grievance Officer at the same address.'
       }
     ],
     relatedLinks: [
@@ -900,8 +918,8 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
       { title: 'How is my data protected?', href: '/help/security/data' }
     ],
     relatedDocs: [
-      { title: 'Privacy Policy', href: '/docs/privacy-policy' },
-      { title: 'Terms of Service', href: '/docs/terms-of-service' }
+      { title: 'Privacy Policy', href: '/privacy' },
+      { title: 'Terms of Service', href: '/terms' }
     ]
   },
 
@@ -913,16 +931,16 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     category: 'Security & Privacy',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Security & Privacy', href: '/help/security' },
+      { label: 'Security & Privacy', href: '/help#security' },
       { label: 'Data deletion', href: '/help/security/delete-data' }
     ],
     answer: 'You can request complete deletion of your personal data at any time. This permanently removes your account and all associated data from Clienter\'s systems.',
     steps: [
-      'Go to Settings → Account → Delete Account, or email privacy@clienter.co.in with the subject "Data Deletion Request."',
-      'Confirm your identity (you\'ll receive a verification email).',
-      'Review the summary of what will be deleted.',
-      'Confirm the deletion — this action cannot be undone.',
-      'Your data will be permanently deleted within 30 days.'
+      'If you are on a paid plan, cancel your subscription first. Deleting the account does not cancel it.',
+      'Go to **Settings** and find **Delete Account**, or email support@clienter.co.in with the subject "Data Deletion Request."',
+      'Enter your password and type "delete my account" to confirm.',
+      'Your account closes straight away. Nothing is erased for 30 days, and you can restore it in that time.',
+      'After 30 days the account can no longer be restored. We finish deleting or anonymizing your data within 90 days, except records we must keep by law.'
     ],
     sections: [
       {
@@ -930,19 +948,19 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
         heading: 'What gets deleted',
         level: 2,
         content: 'Account deletion removes: your profile and login credentials, all client records you created, all invoices and payment records, all projects and tasks, all files and vault contents, team membership and payroll data, and referral program data. Encrypted vault contents are permanently destroyed since the encryption keys are deleted.',
-        callout: { type: 'warning', text: 'Data deletion is permanent and cannot be reversed. Export any data you need before requesting deletion.' }
+        callout: { type: 'warning', text: 'After the 30-day window, deletion is permanent and cannot be reversed. Save any data you need before then.' }
       },
       {
         id: 'timeline',
         heading: 'Deletion timeline',
         level: 2,
-        content: 'After confirmation, your account is immediately deactivated (you can no longer log in). Data is purged from active systems within 7 days and from backups within 30 days. You\'ll receive an email confirmation when the deletion is complete.'
+        content: 'Your account closes as soon as you confirm. Your data is kept for 30 days so you can change your mind, and we email you a restore link. After 30 days the account can no longer be restored. We delete or irreversibly anonymize your data within 90 days, except records we must keep by law, such as billing and tax records.'
       },
       {
         id: 'partial',
         heading: 'Deleting specific data',
         level: 2,
-        content: 'If you want to delete specific client records or files without deleting your entire account, you can do so from the app directly (delete clients, invoices, or files individually). For bulk deletion requests, email privacy@clienter.co.in specifying exactly what you want removed.'
+        content: 'If you want to delete specific client records or files without deleting your entire account, you can do so from the app directly (delete clients, invoices, or files individually). For bulk deletion requests, email support@clienter.co.in specifying exactly what you want removed.'
       }
     ],
     relatedLinks: [
@@ -950,7 +968,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
       { title: 'How is my data protected?', href: '/help/security/data' }
     ],
     relatedDocs: [
-      { title: 'Privacy Policy', href: '/docs/privacy-policy' }
+      { title: 'Privacy Policy', href: '/privacy' }
     ]
   },
 
@@ -963,7 +981,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     category: 'Mobile App',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Mobile App', href: '/help/mobile' },
+      { label: 'Mobile App', href: '/help#mobile' },
       { label: 'Install on Android', href: '/help/mobile/install-android' }
     ],
     answer: 'Clienter is a Progressive Web App (PWA) — you install it directly from Chrome on your Android device. No app store needed. It works like a native app with its own icon, full-screen mode, and push notifications.',
@@ -1007,7 +1025,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     category: 'Mobile App',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Mobile App', href: '/help/mobile' },
+      { label: 'Mobile App', href: '/help#mobile' },
       { label: 'Install on iOS', href: '/help/mobile/install-ios' }
     ],
     answer: 'On iPhone and iPad, install Clienter as a PWA using Safari. It gets its own icon on your home screen and opens in full-screen mode like a native app.',
@@ -1051,7 +1069,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     category: 'Mobile App',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Mobile App', href: '/help/mobile' },
+      { label: 'Mobile App', href: '/help#mobile' },
       { label: 'Push notifications', href: '/help/mobile/notifications' }
     ],
     answer: 'Push notifications alert you to new leads, client messages, payment updates, and task reminders. Enable them from within the Clienter app after installing it on your device.',
@@ -1102,7 +1120,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     category: 'Troubleshooting',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Troubleshooting', href: '/help/troubleshooting' },
+      { label: 'Troubleshooting', href: '/help#troubleshooting' },
       { label: 'Payment not going through', href: '/help/troubleshooting/payment-failed' }
     ],
     answer: 'Payment failures can happen for several reasons — insufficient funds, bank declines, expired cards, or network issues. Here\'s how to diagnose and fix the problem.' + SUPPORT_FOOTER,
@@ -1111,7 +1129,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
         id: 'symptoms',
         heading: 'Symptoms',
         level: 2,
-        content: 'You see an error like "Payment failed," "Transaction declined," or "Unable to process payment" when trying to subscribe or when a client tries to pay an invoice.'
+        content: 'You see an error like "Payment failed," "Transaction declined," or "Unable to process payment" when trying to subscribe to a paid Clienter plan.'
       },
       {
         id: 'causes',
@@ -1134,20 +1152,13 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
           'If the problem persists, wait 30 minutes and retry — the payment gateway may be experiencing temporary issues.'
         ]
       },
-      {
-        id: 'client-payments',
-        heading: 'Client payment issues',
-        level: 2,
-        content: 'If a client reports that they can\'t pay your invoice, share the relevant steps above with them. You can also check the invoice status in your Clienter dashboard under Invoices — if the payment is stuck in "Processing," it usually resolves within a few hours.',
-        callout: { type: 'info', text: 'Razorpay payments are processed in INR. PayPal payments support international currencies. Make sure the correct gateway is configured for your client\'s location.' }
-      }
     ],
     relatedLinks: [
       { title: 'I can\'t log in', href: '/help/troubleshooting/cant-login' }
     ],
     relatedDocs: [
       { title: 'Invoicing Guide', href: '/docs/invoicing' },
-      { title: 'Plans & Pricing', href: '/docs/plans-and-pricing' }
+      { title: 'Plans & Pricing', href: '/pricing' }
     ]
   },
 
@@ -1159,7 +1170,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     category: 'Troubleshooting',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Troubleshooting', href: '/help/troubleshooting' },
+      { label: 'Troubleshooting', href: '/help#troubleshooting' },
       { label: 'Push notifications not working', href: '/help/troubleshooting/push-not-working' }
     ],
     answer: 'Push notifications may not work if permissions are blocked, the app isn\'t installed as a PWA, or your device settings override app-level preferences. Follow the steps below to fix it.' + SUPPORT_FOOTER,
@@ -1210,7 +1221,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     category: 'Troubleshooting',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Troubleshooting', href: '/help/troubleshooting' },
+      { label: 'Troubleshooting', href: '/help#troubleshooting' },
       { label: "Can't log in", href: '/help/troubleshooting/cant-login' }
     ],
     answer: 'Login problems are usually caused by expired magic links, incorrect credentials, or browser issues. Here\'s how to get back in.' + SUPPORT_FOOTER,
@@ -1260,7 +1271,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     category: 'Troubleshooting',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Troubleshooting', href: '/help/troubleshooting' },
+      { label: 'Troubleshooting', href: '/help#troubleshooting' },
       { label: 'Missing data', href: '/help/troubleshooting/missing-data' }
     ],
     answer: 'Missing data or error pages are usually caused by temporary network issues, stale cache, or permission changes. Your data is almost certainly safe — here\'s how to get it showing again.' + SUPPORT_FOOTER,
@@ -1291,7 +1302,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
           'Check status.clienter.co.in for any ongoing service incidents.',
           'If the issue persists, contact support@clienter.co.in with a screenshot of the error and the URL where it occurs.'
         ],
-        callout: { type: 'info', text: 'Your data is not deleted when a page shows an error. Clienter stores data on secure servers with daily backups — display issues are almost always temporary.' }
+        callout: { type: 'info', text: 'Your data is not deleted when a page shows an error. Display issues are almost always temporary.' }
       }
     ],
     relatedLinks: [
@@ -1311,7 +1322,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     category: 'Troubleshooting',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Troubleshooting', href: '/help/troubleshooting' },
+      { label: 'Troubleshooting', href: '/help#troubleshooting' },
       { label: "Client can't access portal", href: '/help/troubleshooting/portal-issues' }
     ],
     answer: 'If your client can\'t access their portal, the issue is usually with the invite email, portal access settings, or the magic link. Here\'s how to fix it.' + SUPPORT_FOOTER,
@@ -1349,7 +1360,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
       { title: 'How do I set up the portal?', href: '/help/portal/setup' }
     ],
     relatedDocs: [
-      { title: 'Client Portal Guide', href: '/docs/client-portal' }
+      { title: 'Client Portal Guide', href: '/docs/portal' }
     ]
   },
 
@@ -1361,7 +1372,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     category: 'Troubleshooting',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Troubleshooting', href: '/help/troubleshooting' },
+      { label: 'Troubleshooting', href: '/help#troubleshooting' },
       { label: 'Invoice not received', href: '/help/troubleshooting/invoice-not-received' }
     ],
     answer: 'If your client says they didn\'t receive an invoice email, the issue is usually with the email address, spam filters, or the invoice not actually being sent. Here\'s how to fix it.' + SUPPORT_FOOTER,
@@ -1411,7 +1422,7 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
     category: 'Troubleshooting',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Troubleshooting', href: '/help/troubleshooting' },
+      { label: 'Troubleshooting', href: '/help#troubleshooting' },
       { label: 'Calendar not syncing', href: '/help/troubleshooting/calendar-not-syncing' }
     ],
     answer: 'If Google Calendar events aren\'t syncing to Clienter (or vice versa), the issue is usually with permissions, the connected account, or sync settings.' + SUPPORT_FOOTER,
@@ -1420,13 +1431,13 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
         id: 'symptoms',
         heading: 'Symptoms',
         level: 2,
-        content: 'Google Calendar events don\'t appear in Clienter, Clienter deadlines don\'t show up in Google Calendar, or sync stopped working after it was previously fine.'
+        content: 'Google Calendar events do not appear in Clienter, a Clienter meeting is missing from Google Calendar, or sync stopped after it was working.'
       },
       {
         id: 'causes',
         heading: 'Common causes',
         level: 2,
-        content: 'Google Calendar permissions were revoked (e.g., during a Google security checkup). The connected Google account\'s password was changed. The selected calendar was deleted or hidden in Google. Sync direction settings were changed. Your plan was downgraded from Pro/Ultra to Free (calendar sync requires Pro or Ultra).'
+        content: 'Access was removed in your Google Account, for example during a security checkup. The event is on a secondary or shared calendar, because Clienter only reads the main one. The event was added a few minutes ago, and Clienter reads new events about every 15 minutes. You changed a Clienter meeting in Google, which is not copied back.'
       },
       {
         id: 'fixes',
@@ -1434,14 +1445,13 @@ export const HELP_REMAINING: Record<string, HelpArticle> = {
         level: 2,
         content: 'Try these:',
         steps: [
-          'Go to Settings → Integrations → Google Calendar and check the connection status.',
-          'If it shows "Disconnected" or "Requires reconnection," click "Reconnect" and sign in with your Google account again.',
-          'Verify you\'re connecting the correct Google account (the one with the calendar you want to sync).',
-          'Check that the correct calendar is selected in the sync settings — if you have multiple calendars, the wrong one might be selected.',
-          'Verify your sync direction settings (pull from Google, push to Google, or both).',
-          'Go to your Google Account → Security → Third-party apps and make sure Clienter still has access.',
-          'Confirm you\'re on Pro or Ultra — calendar sync is not available on the Free plan.',
-          'If all else fails, disconnect and reconnect the integration from scratch.'
+          'Go to Settings → Integrations and look at the Google Calendar card.',
+          'If it says reconnection is required, reconnect with the same Google account.',
+          'Check that the right Google account is connected.',
+          'Wait about 15 minutes for new Google events to appear.',
+          'If a meeting shows "Sync failed", open it and retry.',
+          'Check in your Google Account that Clienter still has access.',
+          'If nothing helps, disconnect and connect again.'
         ]
       }
     ],

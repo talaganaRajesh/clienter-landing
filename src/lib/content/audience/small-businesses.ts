@@ -14,7 +14,7 @@ export const SMALL_BUSINESSES: AudiencePageConfig = {
   audience: 'Small businesses',
   metaTitle: 'Small Business Management Software — Free All-in-One',
   metaDescription:
-    'Free small business management software to run clients, quotes, invoicing, payments, team and bookings in one place. All features free, limits scale. Start free.',
+    'Free small business management software to run clients, quotes, invoicing, payments and team in one place. Start free.',
   keywords: [
     'small business management software',
     'small business CRM',

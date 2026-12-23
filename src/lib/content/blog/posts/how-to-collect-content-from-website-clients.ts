@@ -5,7 +5,7 @@ export const POST: BlogPost = {
   title: 'How to Get Website Content From Clients (Before It Kills Your Deadline)',
   metaTitle: 'How to Get Content From Website Clients',
   description:
-    'The number one cause of late website projects is client content. A practical system for collecting copy, images and logins — contract clauses, deadlines, chasing scripts and what to do when it never arrives.',
+    'Late client content stalls website projects. A system for collecting copy, images and logins: contract clauses, deadlines and chasing scripts.',
   date: '2026-11-22',
   author: 'Talagana Rajesh',
   category: 'Web & software projects',
@@ -86,5 +86,7 @@ export const POST: BlogPost = {
     { href: '/features/client-portal', label: 'Client Portal', desc: 'Where clients see what the build is waiting on.' },
     { href: '/blog/how-to-prevent-scope-creep', label: 'How to prevent scope creep', desc: 'The other half of protecting a project.' },
     { href: '/for/web-developers', label: 'For Web Developers', desc: 'The workspace built around client web work.' },
+    { href: '/client-portal-for-web-design-clients', label: 'Client portal for web design clients', desc: 'Show clients what the build is waiting for.' },
+    { href: '/blog/client-stopped-responding-mid-project', label: 'When a client stops responding', desc: 'What to do if the content never arrives.' },
   ],
 }

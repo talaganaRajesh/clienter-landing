@@ -5,9 +5,9 @@ export const CLIENTER_VS_HUBSPOT: ComparePageConfig = {
   path: '/compare/clienter-vs-hubspot',
   competitor: 'HubSpot',
   competitorCategory: 'enterprise CRM & marketing platform',
-  metaTitle: 'Clienter vs HubSpot: Which CRM for Freelancers? (2026)',
+  metaTitle: 'Clienter vs HubSpot: Which CRM for Freelancers?',
   metaDescription:
-    'Clienter vs HubSpot compared for freelancers and small agencies — features, pricing in ₹, and who each is really built for. See the honest breakdown.',
+    'HubSpot is built for growing sales and marketing teams; Clienter is built for client work. Compare features, pricing and fit for freelancers and agencies.',
   keywords: [
     'clienter vs hubspot',
     'hubspot alternative for freelancers',
@@ -46,7 +46,7 @@ export const CLIENTER_VS_HUBSPOT: ComparePageConfig = {
   ],
   clienterPros: [
     'Clients, projects, invoices, payments, and a portal in one tool',
-    'Invoices in about 30 currencies, with GST-compliant invoicing for India',
+    'Invoices in 38 currencies, with GST-compliant invoicing for India',
     'Genuinely simple — usable the day you sign up',
     'Freelancer-friendly pricing with no per-seat sales-team model',
     'Verified reviews and a branded portal to look established',
@@ -72,7 +72,7 @@ export const CLIENTER_VS_HUBSPOT: ComparePageConfig = {
     heading: 'Pricing: freelancer budget vs team budget',
     body: [
       'HubSpot’s CRM has a well-known free tier, and for a solo user that free CRM can go a long way. The cost question shows up when you need the paid Sales, Marketing, or Service hubs — those are priced for teams and scale up as you add seats and contacts, which can become a serious monthly line item for a one-person business.',
-      'Clienter keeps it simple: a Free plan forever (up to 3 clients and 5 projects, full pipeline, invoicing, and meetings), Pro at $19/month (₹399 in India) — up to 20 clients, 40 projects, 5 team members, and the branded portal for every client), and Ultra at $39/month (₹799 in India) for unlimited everything. There is no per-seat sales-team pricing because Clienter is not built for a sales floor.',
+      'Clienter keeps it simple: a Free plan forever (the full pipeline, invoicing, and meetings included), Pro at $19/month (₹399 in India) with higher limits and the branded portal for every client, and Ultra at $39/month (₹799 in India) with unlimited clients, projects and team members. There is no per-seat sales-team pricing because Clienter is not built for a sales floor.',
       'The honest summary: if you only ever use HubSpot’s free CRM, it costs nothing — but you will still need separate tools for projects, invoicing, and a client portal. Clienter bundles all of that into one low monthly price.',
     ],
   },
@@ -114,7 +114,7 @@ export const CLIENTER_VS_HUBSPOT: ComparePageConfig = {
     },
     {
       q: 'Does HubSpot do GST invoicing?',
-      a: 'HubSpot does not list GST-compliant invoicing on its pricing page; billing typically relies on integrations or separate accounting tools. Clienter includes GST-compliant invoicing and quotations natively, with rupee pricing, which is a meaningful difference for Indian freelancers and agencies.',
+      a: 'HubSpot does not list GST-compliant invoicing on its pricing page; billing typically relies on integrations or separate accounting tools. Clienter includes GST-compliant invoicing and quotations natively, which is a meaningful difference if you bill in India.',
     },
     {
       q: 'Which is cheaper, Clienter or HubSpot?',
@@ -126,6 +126,8 @@ export const CLIENTER_VS_HUBSPOT: ComparePageConfig = {
     { href: '/alternatives/hubspot-alternative-for-freelancers', label: 'HubSpot alternatives', desc: 'The best HubSpot alternatives for freelancers.' },
     { href: '/crm-for-freelancers', label: 'CRM for Freelancers', desc: 'Why a freelancer CRM beats an enterprise one.' },
     { href: '/pricing', label: 'Clienter pricing', desc: 'Free forever, or Pro from $19/month.' },
+    { href: '/compare/clienter-vs-jetpack-crm', label: 'Comparing a WordPress CRM plugin', desc: 'Clienter vs Jetpack CRM.' },
+    { href: '/compare/clienter-vs-pipedrive', label: 'Compare with Pipedrive', desc: 'A sales-first CRM next to Clienter.' },
   ],
   ctaTitle: 'Get a CRM built for how you actually work',
   ctaSubtitle: 'Start Clienter free — a pipeline that ends in a paid invoice rather than a closed deal.',

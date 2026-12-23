@@ -1,9 +1,12 @@
 /**
  * Schema.org structured-data builders (JSON-LD). Rendered via <JsonLd>.
  *
- * These power rich results in Google: the Organization/WebSite graph helps the
- * brand panel and sitelinks search box; SoftwareApplication can surface price +
- * rating; FAQPage can show expandable Q&A directly in search results.
+ * What each type earns today (checked against Google's docs, 2026-12-22):
+ * Article, BreadcrumbList and Organization/WebSite (logo, site name) feed real
+ * Google features. SoftwareApplication needs genuine reviews to qualify for a
+ * rich result, so here it only describes the product. FAQPage rich results were
+ * retired in 2026 and the sitelinks search box in 2024: FAQPage stays only where
+ * the same questions are visible on the page. Never add invented ratings.
  */
 import {
   SITE_URL,
@@ -16,18 +19,22 @@ import {
 import { PLAN_PRICES } from '@/lib/pricing'
 import { FEATURE_PAGES } from '@/lib/feature-pages'
 
-/** Top tier — drives the AggregateOffer highPrice. */
-const ULTRA = PLAN_PRICES[PLAN_PRICES.length - 1]
-
 const LOGO = `${SITE_URL}/logo.png`
+const ORG_ID = `${SITE_URL}/#organization`
+const WEBSITE_ID = `${SITE_URL}/#website`
+const APP_ID = `${SITE_URL}/#software`
+const FOUNDER_ID = `${SITE_URL}/#founder`
 
 /** The brand entity. */
 export function organizationSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    '@id': `${SITE_URL}/#organization`,
+    '@id': ORG_ID,
     name: SITE_NAME,
+    // The domain is the one alternate name that tells this Clienter apart from
+    // the unrelated clienter.ai.
+    alternateName: 'clienter.co.in',
     url: SITE_URL,
     logo: LOGO,
     description: SITE_DESCRIPTION,
@@ -41,10 +48,11 @@ export function organizationSchema() {
       '@type': 'Person',
       // Stable @id so this and the Person node on /about are understood as one
       // node rather than two unconnected assertions about the same human.
-      '@id': `${SITE_URL}/#founder`,
+      '@id': FOUNDER_ID,
       name: FOUNDER.name,
       jobTitle: FOUNDER.role,
       url: `${SITE_URL}/about`,
+      worksFor: { '@id': ORG_ID },
       sameAs: SOCIAL_URLS,
     },
     // TODO(owner): add brand-owned profiles here once they exist (a Clienter
@@ -68,27 +76,54 @@ export function organizationSchema() {
   }
 }
 
-/** The site itself (enables the sitelinks search box). */
+/** The site itself. Google reads the site name from this node on the home page. */
 export function websiteSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
-    '@id': `${SITE_URL}/#website`,
+    '@id': WEBSITE_ID,
     url: SITE_URL,
     name: SITE_NAME,
+    alternateName: 'clienter.co.in',
     description: SITE_DESCRIPTION,
-    publisher: { '@id': `${SITE_URL}/#organization` },
+    publisher: { '@id': ORG_ID },
     inLanguage: 'en',
-    // Sitelinks search box → our blog search (which reads the `q` query param).
-    potentialAction: {
-      '@type': 'SearchAction',
-      target: {
-        '@type': 'EntryPoint',
-        urlTemplate: `${SITE_URL}/blog?q={search_term_string}`,
-      },
-      'query-input': 'required name=search_term_string',
-    },
   }
+}
+
+/**
+ * One Offer per plan and billing region: USD (PayPal, rest of world) and INR
+ * (Razorpay, India). Prices come from PLAN_PRICES. Plan LIMITS are deliberately
+ * absent: this is emitted on every page, and limits are published only on
+ * /pricing, where they can be kept in step with the app.
+ */
+function planOffers() {
+  return PLAN_PRICES.flatMap((plan) =>
+    (['USD', 'INR'] as const).map((currency) => {
+      const price = String(currency === 'USD' ? plan.usd : plan.inr)
+      return {
+        '@type': 'Offer',
+        name: `${plan.name} (monthly, ${currency === 'USD' ? 'USD' : 'INR, India'})`,
+        price,
+        priceCurrency: currency,
+        ...(price === '0'
+          ? {}
+          : {
+              priceSpecification: {
+                '@type': 'UnitPriceSpecification',
+                price,
+                priceCurrency: currency,
+                unitText: 'MONTH',
+              },
+            }),
+        ...(currency === 'INR'
+          ? { eligibleRegion: { '@type': 'Country', name: 'India' } }
+          : {}),
+        availability: 'https://schema.org/InStock',
+        url: `${SITE_URL}/pricing`,
+      }
+    }),
+  )
 }
 
 /** The product — with the three-tier pricing offers. */
@@ -96,6 +131,7 @@ export function softwareApplicationSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'SoftwareApplication',
+    '@id': APP_ID,
     name: SITE_NAME,
     // 'Web, Android' — not 'Web, iOS, Android'. There is a real Android build
     // (see /download) but no iOS app; claiming one we don't ship is exactly the
@@ -109,32 +145,10 @@ export function softwareApplicationSchema() {
     // Enumerate every capability so search engines and AI answer engines can
     // see the full scope of what Clienter does — and surface it for a query
     // about any single one. Derived from the feature-page registry so it never
-    // drifts from the site. Every feature is available on every plan.
+    // drifts from the site. A product-level list: some of these are paid.
     featureList: FEATURE_PAGES.map((f) => f.navLabel),
-    // Both billing regions are declared: USD (PayPal, rest of world) and INR
-    // (Razorpay, India). Google picks the offer matching the searcher's region,
-    // so omitting USD meant international searchers saw a rupee price or none.
-    // Prices here must match PLAN_PRICES in lib/pricing.ts.
-    offers: PLAN_PRICES.flatMap((plan) => [
-      {
-        '@type': 'Offer',
-        name: plan.name,
-        price: String(plan.usd),
-        priceCurrency: 'USD',
-        description: plan.offerDescription,
-        availability: 'https://schema.org/InStock',
-      },
-      {
-        '@type': 'Offer',
-        name: plan.name,
-        price: String(plan.inr),
-        priceCurrency: 'INR',
-        eligibleRegion: { '@type': 'Country', name: 'India' },
-        description: plan.offerDescription,
-        availability: 'https://schema.org/InStock',
-      },
-    ]),
-    publisher: { '@id': `${SITE_URL}/#organization` },
+    offers: planOffers(),
+    publisher: { '@id': ORG_ID },
   }
 }
 
@@ -162,11 +176,12 @@ export function mobileApplicationSchema(opts: { version: string; fileSize: strin
     url: `${SITE_URL}/download`,
     image: LOGO,
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
-    publisher: { '@id': `${SITE_URL}/#organization` },
+    isRelatedTo: { '@id': APP_ID },
+    publisher: { '@id': ORG_ID },
   }
 }
 
-/** Q&A rich result. Pass plain-text questions/answers. */
+/** Q&A markup. Only for questions that are visible on the same page. */
 export function faqSchema(items: { q: string; a: string }[]) {
   return {
     '@context': 'https://schema.org',
@@ -194,8 +209,9 @@ export function breadcrumbSchema(crumbs: { name: string; path: string }[]) {
 }
 
 /**
- * Blog-post Article schema. datePublished/dateModified are ISO dates; author is
- * a plain name. Publisher resolves to our Organization node.
+ * Blog-post schema. datePublished/dateModified are ISO dates; author is a plain
+ * name, linked to the founder's node when it is the founder. Publisher resolves
+ * to our Organization node.
  */
 export function articleSchema(opts: {
   headline: string
@@ -204,56 +220,65 @@ export function articleSchema(opts: {
   datePublished: string
   dateModified?: string
   authorName: string
-  image?: string
+  image: string
 }) {
   const url = `${SITE_URL}${opts.path}`
   return {
     '@context': 'https://schema.org',
-    '@type': 'Article',
+    '@type': 'BlogPosting',
+    '@id': `${url}#article`,
     headline: opts.headline,
     description: opts.description,
-    image: opts.image ?? LOGO,
+    image: opts.image,
     datePublished: opts.datePublished,
     dateModified: opts.dateModified ?? opts.datePublished,
-    author: { '@type': 'Person', name: opts.authorName },
-    publisher: {
-      '@type': 'Organization',
-      name: SITE_NAME,
-      logo: { '@type': 'ImageObject', url: LOGO },
-    },
+    author:
+      opts.authorName === FOUNDER.name
+        ? { '@type': 'Person', '@id': FOUNDER_ID, name: FOUNDER.name, url: `${SITE_URL}/about` }
+        : { '@type': 'Person', name: opts.authorName },
+    publisher: { '@id': ORG_ID },
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+    isPartOf: { '@id': WEBSITE_ID },
     inLanguage: 'en',
   }
 }
 
 /**
- * Product + AggregateOffer for the pricing page. Two AggregateOffers, one per
- * billing region, because a single node can only carry one priceCurrency and
- * the product is sold in USD (PayPal) and INR (Razorpay). aggregateRating is
- * deliberately omitted — we do not fabricate ratings without real reviews.
+ * Product + plan offers for the pricing page. Plain Offers rather than an
+ * AggregateOffer, which Google documents for one product sold by several
+ * merchants, not for plan tiers. aggregateRating is deliberately omitted: we do
+ * not fabricate ratings without real reviews.
  */
 export function pricingProductSchema() {
-  const aggregate = (currency: 'USD' | 'INR', high: string) => ({
-    '@type': 'AggregateOffer',
-    priceCurrency: currency,
-    lowPrice: '0',
-    highPrice: high,
-    offerCount: PLAN_PRICES.length,
-    offers: PLAN_PRICES.map((p) => ({
-      '@type': 'Offer',
-      name: p.name,
-      price: String(currency === 'USD' ? p.usd : p.inr),
-      priceCurrency: currency,
-    })),
-  })
   return {
     '@context': 'https://schema.org',
     '@type': 'Product',
-    name: `${SITE_NAME} — Client Management Software`,
+    '@id': `${SITE_URL}/pricing#product`,
+    name: SITE_NAME,
     description: SITE_DESCRIPTION,
     brand: { '@type': 'Brand', name: SITE_NAME },
     image: LOGO,
-    offers: [aggregate('USD', String(ULTRA.usd)), aggregate('INR', String(ULTRA.inr))],
+    url: `${SITE_URL}/pricing`,
+    isRelatedTo: { '@id': APP_ID },
+    offers: planOffers(),
+  }
+}
+
+/** One glossary term, as a member of the Clienter glossary. */
+export function definedTermSchema(t: { term: string; definition: string; path: string }) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'DefinedTerm',
+    '@id': `${SITE_URL}${t.path}#term`,
+    name: t.term,
+    description: t.definition,
+    url: `${SITE_URL}${t.path}`,
+    inDefinedTermSet: {
+      '@type': 'DefinedTermSet',
+      '@id': `${SITE_URL}/glossary#terms`,
+      name: `${SITE_NAME} glossary`,
+      url: `${SITE_URL}/glossary`,
+    },
   }
 }
 

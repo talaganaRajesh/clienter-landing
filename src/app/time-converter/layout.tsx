@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import { JsonLd } from '@/components/marketing/JsonLd'
-import { pageMetadata, SITE_URL, SITE_NAME } from '@/lib/site'
-import { breadcrumbSchema, faqSchema } from '@/lib/structured-data'
+import { pageMetadata, SITE_URL } from '@/lib/site'
+import { breadcrumbSchema } from '@/lib/structured-data'
 
 /**
  * Server layout for the Time Converter. The tool itself is a full-screen client
@@ -25,21 +25,6 @@ export const metadata: Metadata = pageMetadata({
   ],
 })
 
-const TC_FAQS = [
-  {
-    q: 'How do I convert time between two timezones?',
-    a: 'Pick a timezone on each side of the converter, then set or edit the time on either side. The other side updates instantly to show the matching local time, along with the offset and how many hours ahead or behind the zones are.',
-  },
-  {
-    q: 'Is this time zone converter free?',
-    a: 'Yes, the Clienter time zone converter is completely free to use, with no sign-up. It supports IST, UTC, EST, PST, GMT and over 200 timezones worldwide, and it updates live to the current time.',
-  },
-  {
-    q: 'Does it handle daylight saving time (DST)?',
-    a: 'Yes. Conversions use each region’s current UTC offset, including daylight saving time where it applies, so the times shown reflect the real local clock in each zone.',
-  },
-]
-
 const webAppSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebApplication',
@@ -52,7 +37,6 @@ const webAppSchema = {
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
   publisher: { '@id': `${SITE_URL}/#organization` },
   isPartOf: { '@id': `${SITE_URL}/#website` },
-  provider: { '@type': 'Organization', name: SITE_NAME },
 }
 
 export default function TimeConverterLayout({ children }: { children: React.ReactNode }) {
@@ -61,7 +45,6 @@ export default function TimeConverterLayout({ children }: { children: React.Reac
       <JsonLd
         data={[
           webAppSchema,
-          faqSchema(TC_FAQS),
           breadcrumbSchema([
             { name: 'Home', path: '/' },
             { name: 'Time Converter', path: '/time-converter' },

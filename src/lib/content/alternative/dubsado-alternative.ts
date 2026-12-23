@@ -6,7 +6,7 @@ export const DUBSADO_ALTERNATIVE: AlternativePageConfig = {
   path: '/alternatives/dubsado-alternative',
   competitor: 'Dubsado',
   tagline: 'A simpler, rupee-priced Dubsado alternative for Indian freelancers.',
-  metaTitle: 'The Best Dubsado Alternative for Indian Freelancers',
+  metaTitle: 'Dubsado Alternative for Indian Freelancers',
   metaDescription:
     'Looking for a Dubsado alternative? Clienter gives freelancers clients, projects, GST invoicing, and a client portal in rupees — starting free.',
   keywords: [
@@ -85,14 +85,14 @@ export const DUBSADO_ALTERNATIVE: AlternativePageConfig = {
     heading: 'Rupee pricing, and no setup weekend',
     body: [
       'Two costs matter here, not one. Dubsado is a paid, USD-priced product, so the rupee bill is higher than the sticker — and there’s the time cost of setting it up before it starts saving you any.',
-      'Clienter starts free forever (up to 3 clients and 5 projects, with the full pipeline, proposals, GST invoicing, and meetings). Pro is $19/month (₹399 in India) and adds the branded client portal for every client and higher limits, while Ultra at $39/month (₹799 in India) removes limits entirely. It’s ready to use the moment you sign in, and your data exports anytime, so nothing about switching is a trap.',
+      'Clienter starts free forever (with the full pipeline, proposals, GST invoicing, and meetings). Pro is $19/month (₹399 in India) and adds the branded client portal for every client and higher limits, and Ultra at $39/month (₹799 in India) makes clients, projects and team members unlimited. It’s ready to use the moment you sign in, and your data exports anytime, so nothing about switching is a trap.',
     ],
   },
   faqHeading: 'Dubsado alternative FAQs',
   faqs: [
     {
       q: 'What is the best Dubsado alternative?',
-      a: 'The best Dubsado alternative is usually whichever tool you can actually finish setting up. Dubsado’s depth is real but so is its setup time, and a half-configured workflow helps nobody. Clienter trades some of that depth for being usable the same day — proposals with e-signature, projects, invoices in about 30 currencies, payment tracking and a client portal in one tool, free to start and $19 a month on Pro (₹399 in India).',
+      a: 'The best Dubsado alternative is usually whichever tool you can actually finish setting up. Dubsado’s depth is real but so is its setup time, and a half-configured workflow helps nobody. Clienter trades some of that depth for being usable the same day — proposals with e-signature, projects, invoices in 38 currencies, payment tracking and a client portal in one tool, free to start and $19 a month on Pro (₹399 in India).',
     },
     {
       q: 'Is Clienter cheaper than Dubsado?',
@@ -108,6 +108,7 @@ export const DUBSADO_ALTERNATIVE: AlternativePageConfig = {
     },
   ],
   related: [
+    { href: '/alternatives/dubsado-alternatives', label: 'Outside India? Compare 5 Dubsado alternatives', desc: 'Five tools sorted by how fast you can start.' },
     { href: '/alternatives/honeybook-alternative-india', label: 'HoneyBook alternative', desc: 'Another creative-suite alternative for India.' },
     { href: '/alternatives/bonsai-alternative', label: 'Bonsai alternative', desc: 'A rupee-priced take on the all-in-one freelancer tool.' },
     { href: '/for/freelancers', label: 'For Freelancers', desc: 'How Clienter fits a creative freelance business.' },

@@ -9,7 +9,7 @@ export const GOOGLE_CALENDAR_INTEGRATION: FeaturePageConfig = {
   icon: CalendarClock,
   metaTitle: 'Google Calendar & Meet Integration — Sync Every Meeting',
   metaDescription:
-    'Sync Clienter meetings to Google Calendar, auto-generate a Google Meet link for each call, and get reminders so client meetings never slip — tied to the right client.',
+    'Sync Clienter meetings to Google Calendar, get a Google Meet link for each call, and keep reminders on, with every meeting tied to the right client.',
   keywords: [
     'google calendar integration',
     'google meet integration',
@@ -63,7 +63,7 @@ export const GOOGLE_CALENDAR_INTEGRATION: FeaturePageConfig = {
   faqs: [
     { q: 'Does every meeting get a Google Meet link?', a: 'Yes. When you schedule a meeting in Clienter, a Google Meet link is generated and attached automatically, so it’s ready to share the moment the call is booked.' },
     { q: 'Are meetings tied to the client?', a: 'Yes. Each meeting connects to the client it’s with, so opening that client shows the calls you’ve had and the next one coming up — all in one place.' },
-    { q: 'Is the Google Calendar integration free?', a: 'Yes — it’s free on every plan. You connect your Google account once, and any limits only ever apply to volume, never to syncing your meetings or creating Meet links.' },
+    { q: 'Is the Google Calendar integration free?', a: 'Yes — it’s free on every plan. You connect your Google account once, and your meetings sync with Meet links attached.' },
   ],
   ctaTitle: 'Put every client call on your calendar',
   ctaSubtitle: 'Start free and sync your first meeting with a Meet link in minutes. No credit card required.',

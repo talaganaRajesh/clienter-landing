@@ -12,7 +12,7 @@ import { breadcrumbSchema, itemListSchema } from '@/lib/structured-data'
 import { buildMetadata } from '@/lib/seo/metadata'
 import { BLOG_POSTS, BLOG_CATEGORIES, readingMinutes } from '@/lib/content/blog'
 
-export const metadata: Metadata = buildMetadata({
+const base = buildMetadata({
   title: 'The Clienter Blog — Web Freelance & Agency Guides',
   description:
     'Practical guides for freelancers and agencies who build websites and software for clients — pricing, scoping, contracts, handover, retainers and winning work.',
@@ -23,6 +23,12 @@ export const metadata: Metadata = buildMetadata({
     'agency operations',
   ],
 })
+
+// RSS autodiscovery, so feed readers and crawlers find /rss.xml by themselves.
+export const metadata: Metadata = {
+  ...base,
+  alternates: { ...base.alternates, types: { 'application/rss+xml': '/rss.xml' } },
+}
 
 export default function BlogIndexPage() {
   const featured = BLOG_POSTS.find((p) => p.featured) ?? BLOG_POSTS[0]

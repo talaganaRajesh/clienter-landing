@@ -61,7 +61,8 @@ const PLANS: Plan[] = [
       '20 clients, 40 projects, 200 active leads',
       'Up to 5 team members',
       'Client portal for every client, unbranded',
-      'Auto-invoicing & automatic lead reminders',
+      'Retainer auto-invoicing & payment reminders',
+      'Lead integrations: Meta, Google Ads & WhatsApp',
       '25 AI quotes & contracts / month',
     ],
     cta: 'Start Pro',
@@ -76,7 +77,6 @@ const PLANS: Plan[] = [
       'Team payroll & payslips',
       'White label: your brand across the app',
       'Client portal on your own domain',
-      'Lead integrations: Meta, Google Ads & webhooks',
       '100 AI quotes / month & priority support',
     ],
     cta: 'Start Ultra',
@@ -90,7 +90,7 @@ const PLANS: Plan[] = [
 // handful of paid extras.
 const INCLUDED = [
   'Clients, projects & tasks',
-  'Invoices in ~30 currencies',
+  'Invoices in 38 currencies',
   'Leads & e-signed contracts',
   'Client portal',
   'Meetings & Calendar',

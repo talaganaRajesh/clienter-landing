@@ -5,9 +5,9 @@ export const CLIENTER_VS_SPREADSHEETS: ComparePageConfig = {
   path: '/compare/clienter-vs-spreadsheets',
   competitor: 'spreadsheets',
   competitorCategory: 'manual Excel / Google Sheets',
-  metaTitle: 'Spreadsheet Alternative for Freelancers | Clienter',
+  metaTitle: 'Spreadsheet Alternative for Freelancers',
   metaDescription:
-    'Still running your freelance business on spreadsheets? See how Clienter compares to Excel and Google Sheets for clients, projects, and GST invoices.',
+    'Still running your freelance business on spreadsheets? See how Clienter compares to Excel and Google Sheets for clients, projects, and invoices.',
   keywords: [
     'spreadsheet alternative for freelancers',
     'clienter vs spreadsheets',
@@ -39,7 +39,7 @@ export const CLIENTER_VS_SPREADSHEETS: ComparePageConfig = {
     { feature: 'Project management', clienter: 'Yes — boards, tasks, budgets', other: 'Manual; no real task tracking' },
     { feature: 'GST-compliant invoicing', clienter: 'Built in', other: 'Manual templates, error-prone' },
     { feature: 'Payment & expense tracking', clienter: 'Built in + live profit dashboard', other: 'Manual formulas you maintain' },
-    { feature: 'Automated reminders', clienter: 'Built in', other: 'None — you remember, or you don’t' },
+    { feature: 'Automated reminders', clienter: 'Lead follow-ups on every plan, invoices on Pro and Ultra', other: 'None — you remember, or you don’t' },
     { feature: 'Branded client portal', clienter: 'Built in (1 client on Free, all on Pro & Ultra)', other: 'Not possible' },
     { feature: 'Scales as you grow', clienter: 'Yes', other: 'Breaks down as clients pile up' },
     { feature: 'Data safety', clienter: 'Cloud, backed up, role-based access', other: 'Easy to overwrite or lose' },
@@ -47,7 +47,7 @@ export const CLIENTER_VS_SPREADSHEETS: ComparePageConfig = {
   clienterPros: [
     'Clients, pipeline, projects, and invoices in one structured place',
     'GST-compliant invoicing and quotations instead of hand-built templates',
-    'Automated reminders and a live profit dashboard, no formulas to maintain',
+    'Lead follow-up reminders and a live profit dashboard, no formulas to maintain',
     'Branded client portal (1 client on Free, all on Pro & Ultra) to share work and invoices',
     'Cloud-based with backups and role-based access — much harder to lose data',
   ],
@@ -72,8 +72,8 @@ export const CLIENTER_VS_SPREADSHEETS: ComparePageConfig = {
     heading: 'Pricing: free vs the cost of your time',
     body: [
       'On price alone, spreadsheets win — they’re free, and they’ll stay free forever. If your budget is truly zero and you have only a handful of clients, a well-kept sheet is a perfectly honest starting point, and we’d rather you use one than nothing at all.',
-      'Clienter starts free too. The Free plan (up to 3 clients and 5 projects) includes the pipeline, GST-compliant invoicing, and meetings — so you can replace your spreadsheet without spending a rupee. When you outgrow it, Pro is $19/month (₹399 in India) — up to 20 clients, 40 projects, 5 team members, and the branded portal for every client — and Ultra is $39/month (₹799 in India) for unlimited everything.',
-      'The real comparison isn’t rupees, it’s hours. A spreadsheet is free in cash but expensive in time — the manual invoicing, the chasing, the fixing of broken formulas. Clienter trades a small, predictable monthly cost for the hours you get back, and it starts free so you can feel the difference before you ever pay.',
+      'Clienter starts free too. The Free plan includes the pipeline, invoicing, and meetings, so you can replace your spreadsheet without spending anything. When you outgrow it, Pro is $19/month (₹399 in India) with higher limits and the branded portal for every client, and Ultra is $39/month (₹799 in India) with unlimited clients, projects and team members.',
+      'The real comparison isn’t money, it’s hours. A spreadsheet is free in cash but expensive in time — the manual invoicing, the chasing, the fixing of broken formulas. Clienter trades a small, predictable monthly cost for the hours you get back, and it starts free so you can feel the difference before you ever pay.',
     ],
   },
   chooseClienter: {
@@ -81,7 +81,7 @@ export const CLIENTER_VS_SPREADSHEETS: ComparePageConfig = {
     points: [
       'Have enough clients that spreadsheet admin is eating your time',
       'Want GST-compliant invoicing instead of hand-built templates',
-      'Keep forgetting follow-ups and want automated reminders',
+      'Keep forgetting follow-ups and want automatic lead reminders',
       'Need a professional client portal to share work and invoices',
       'Worry about a stray edit wiping out your numbers',
     ],
@@ -114,15 +114,15 @@ export const CLIENTER_VS_SPREADSHEETS: ComparePageConfig = {
     },
     {
       q: 'What does Clienter do that a spreadsheet can’t?',
-      a: 'The big ones are automation and structure: GST-compliant invoicing and quotations, automated reminders, a visual lead pipeline, project boards with tasks and budgets, a live profit dashboard, and a branded client portal. A spreadsheet can fake some of these with enough manual effort, but they’re built in with Clienter — and far harder to accidentally break.',
+      a: 'The big ones are automation and structure: invoicing and quotations (GST-compliant for India), lead follow-up reminders, a visual lead pipeline, project boards with tasks and budgets, a live profit dashboard, and a branded client portal. A spreadsheet can fake some of these with enough manual effort, but they’re built in with Clienter — and far harder to accidentally break.',
     },
     {
       q: 'Is there a free way to move off spreadsheets?',
-      a: 'Yes. Clienter’s Free plan is free forever and covers up to 3 clients and 5 projects, with the pipeline, GST-compliant invoicing, and meetings included. That’s enough to replace a starter spreadsheet at no cost, and you only move to a paid plan if and when you outgrow those limits.',
+      a: 'Yes. Clienter’s Free plan is free forever, with the pipeline, invoicing, and meetings included. That’s enough to replace a starter spreadsheet at no cost, and you only move to a paid plan if and when you outgrow it.',
     },
   ],
   related: [
-    { href: '/tools/invoice-generator', label: 'Free invoice generator', desc: 'Ditch the invoice template — make one in minutes.' },
+    { href: '/invoice', label: 'Free invoice generator', desc: 'Ditch the invoice template — make one in minutes.' },
     { href: '/client-management-software', label: 'Client management software', desc: 'What replaces the spreadsheet as you grow.' },
     { href: '/for/indian-freelancers', label: 'Clienter for Indian freelancers', desc: 'Built for how Indian freelancers actually work.' },
     { href: '/pricing', label: 'Clienter pricing', desc: 'Free forever, or Pro from $19/month.' },

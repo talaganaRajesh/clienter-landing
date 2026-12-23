@@ -67,10 +67,9 @@ export function SiteFooter({ dark = false }: { dark?: boolean }) {
                 </span>
               </Link>
               <p className={`mt-5 max-w-xs text-sm leading-relaxed ${body}`}>
-                The free, all-in-one business platform for freelancers, agencies and small
-                businesses. CRM and leads, projects and tasks, quotes, contracts, invoicing, a
-                client portal and team management, all in one login. Every feature free; only the
-                usage limits scale.
+                Client management software for freelancers and agencies who build websites and
+                software. Leads, quotes, contracts, projects, invoicing and a client portal in one
+                login. The core tools are on every plan, including Free.
               </p>
               <div className="mt-6 flex items-center gap-1.5">
                 {SOCIAL_ICONS.map(({ href, label, Icon }) => (
@@ -104,6 +103,8 @@ export function SiteFooter({ dark = false }: { dark?: boolean }) {
                     alt="Clienter - Manage clients, projects, payments, quotations in one place | Product Hunt"
                     width={250}
                     height={54}
+                    loading="lazy"
+                    decoding="async"
                     src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1171179&theme=light&t=1785056301787"
                     className="w-full max-w-[220px]"
                   />

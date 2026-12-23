@@ -2,11 +2,12 @@ import type { BlogPost } from '../_type'
 
 export const POST: BlogPost = {
   slug: 'website-handover-checklist',
-  title: 'Website Handover: What to Give the Client After Launch',
-  metaTitle: 'Website Handover Checklist for Developers',
+  title: 'Website Handover Checklist: What to Give the Client',
+  metaTitle: 'Website Handover Checklist (Free to Copy)',
   description:
-    'A complete handover checklist for client websites — credentials, ownership, documentation, training, warranty terms and the maintenance conversation that should follow.',
+    'Website handover checklist for developers: ownership, logins, backups, training, warranty and sign-off. Copy it into your next client handover.',
   date: '2026-11-22',
+  updated: '2026-12-22',
   author: 'Talagana Rajesh',
   category: 'Web & software projects',
   categorySlug: 'web-development',
@@ -14,8 +15,61 @@ export const POST: BlogPost = {
   primaryKeyword: 'website handover checklist',
   featured: false,
   intro:
-    'Handover is the five minutes of a project that decides what the next two years look like. Done properly, the client knows what they own, how to change a phone number without calling you, and what a maintenance plan is for. Done the usual way — a WhatsApp message with an admin password — it produces a client who thinks they own nothing, cannot edit their own site, and will eventually blame you for both. This is the handover worth running.',
+    'Handover is the five minutes of a project that decides what the next two years look like. Done properly, the client knows what they own, how to change a phone number without calling you, and what a maintenance plan is for. Done the usual way — a WhatsApp message with an admin password — it produces a client who thinks they own nothing, cannot edit their own site, and will eventually blame you for both. This is a website handover checklist you can copy, followed by the reasoning behind each part.',
   body: [
+    { type: 'h2', text: 'Website handover checklist (copy this)', id: 'checklist' },
+    { type: 'p', text: 'Work through it top to bottom. Everything in the first five groups should be true before you tell the client that the project is finished.' },
+    { type: 'h3', text: '1. Ownership' },
+    { type: 'ul', items: [
+      'Domain registered in the client’s legal name, in an account they control.',
+      'Hosting in the client’s name, or a written note that you resell it and what happens if they leave.',
+      'Analytics, Search Console and tag manager owned by the client, with you added as a user.',
+      'Email delivery, payment, booking and other third-party accounts owned and paid for by the client.',
+    ] },
+    { type: 'h3', text: '2. Access' },
+    { type: 'ul', items: [
+      'Client can log in to the CMS as an administrator, with a separate editor login for daily work.',
+      'Client can log in to the hosting, registrar, DNS and email accounts.',
+      'Credentials sent through a password manager, vault or one-time link. None by email or chat.',
+      'Two-factor login switched on, with the recovery codes held by the client.',
+      'Your own access removed, or listed with the reason it stays.',
+    ] },
+    { type: 'h3', text: '3. Licences and renewals' },
+    { type: 'ul', items: [
+      'Theme, plugins, fonts and stock images licensed to the client.',
+      'Renewals table completed: item, date, cost, who pays, what breaks if it lapses.',
+      'First renewal reminders added to the client’s calendar.',
+    ] },
+    { type: 'h3', text: '4. Files, code and backups' },
+    { type: 'ul', items: [
+      'Repository and design source files transferred, or their location recorded, as the contract says.',
+      'Automatic backups running, stored somewhere other than the web server.',
+      'One restore tested, with the date written down.',
+      'Labelled backup of the launch version kept by both sides.',
+    ] },
+    { type: 'h3', text: '5. Final checks on the live site' },
+    { type: 'ul', items: [
+      'Each form submitted, and the message received at the client’s address.',
+      'Redirects from the old URLs return the right pages.',
+      'Search engines allowed to index the site, and the sitemap submitted.',
+      'SSL certificate valid and set to renew by itself.',
+      'Test content, test orders and unused accounts deleted.',
+    ] },
+    { type: 'h3', text: '6. Training and documents' },
+    { type: 'ul', items: [
+      'Handover document delivered, two to four pages.',
+      'One training call held, recorded and sent.',
+      'Short videos for the five everyday tasks.',
+    ] },
+    { type: 'h3', text: '7. Money and sign-off' },
+    { type: 'ul', items: [
+      'Final invoice sent and settled.',
+      'Warranty start and end dates confirmed in writing.',
+      'Written acceptance received from the client.',
+      'Maintenance plan proposed, or declined in writing.',
+      'Follow-up booked for thirty days after launch.',
+    ] },
+
     { type: 'h2', text: 'Ownership first: whose accounts are these?', id: 'ownership-first' },
     { type: 'p', text: 'The most consequential handover decision is made months earlier, when accounts are created. Wherever it is practical, the client should own the accounts and you should be a user on them — not the other way round.' },
     { type: 'ul', items: [
@@ -28,7 +82,7 @@ export const POST: BlogPost = {
     { type: 'p', text: 'This costs you nothing and protects you from a conversation that always ends badly. A developer holding a client’s domain hostage — even accidentally, even over a genuinely unpaid invoice — is a reputational event, and the professional norm is now firmly that clients own their own infrastructure.' },
 
     { type: 'h2', text: 'The credentials pack', id: 'credentials-pack' },
-    { type: 'p', text: 'Deliver credentials as a document, not a chat message, and never as plain text in an email thread that will be forwarded for years. A shared password manager vault is best; a one-time secret link is acceptable.' },
+    { type: 'p', text: 'Never send credentials in a chat message or as plain text in an email thread that will be forwarded for years, and keep them out of the handover document itself. A shared password manager vault is best; a one-time secret link is acceptable.' },
     { type: 'ul', items: [
       'CMS or admin login, with the client as the administrator account rather than sharing yours.',
       'Hosting control panel and, if relevant, SFTP or SSH details.',
@@ -40,8 +94,12 @@ export const POST: BlogPost = {
     ] },
     { type: 'callout', text: 'Include a renewals table: service, what it does, who it is billed to, and the renewal date. It takes ten minutes and prevents the single most common post-handover emergency — a domain or hosting plan lapsing because nobody knew it existed.' },
 
+    { type: 'h2', text: 'Backups and redirects: the two that get skipped', id: 'backups-and-redirects' },
+    { type: 'p', text: 'Both are invisible on a good day, which is why they are easy to assume. For backups, the only question that counts is whether one has been restored. Put the newest backup on a staging address, open the site, submit a form and log in. Then write down where backups are stored, how often they run, how long they are kept and who gets the alert when one fails.' },
+    { type: 'p', text: 'For redirects, take the list of old URLs you mapped before launch and request each one again now that DNS has settled. Every address should reach its new equivalent in one step, and not simply land on the homepage. Check Search Console a week later for pages you missed, because old links in brochures, email signatures and business listings rarely make it onto the original list.' },
+
     { type: 'h2', text: 'The handover document', id: 'handover-document' },
-    { type: 'p', text: 'Two to four pages, written for the client rather than for a developer. Nobody reads a thirty-page manual; everybody reads two pages when their phone number is wrong on the website.' },
+    { type: 'p', text: 'Two to four pages, written for the client rather than for a developer. Nobody reads a thirty-page manual; everybody reads two pages when their phone number is wrong on the website. There is a fill-in website handover document linked at the end of this post.' },
     { type: 'ol', items: [
       'What was built — the pages, the key features, the integrations, in plain language.',
       'How to do the five things they will actually want to do: edit text on a page, swap an image, add a blog post or news item, update contact details, and check form submissions.',
@@ -60,6 +118,11 @@ export const POST: BlogPost = {
     { type: 'p', text: 'State a defects period in writing — thirty days is typical — covering bugs in what you built: a broken form, a layout failure on a browser you agreed to support, something that does not work as specified. That is a warranty and it should be free.' },
     { type: 'p', text: 'Say equally clearly what is not covered: new features, changes of mind, content edits, problems caused by the client’s own changes, third-party plugin or platform updates, and anything after the period ends. Without that line, “it’s not working” becomes an unlimited free support contract, and the most common slow leak in web freelancing is a two-year-old project still quietly consuming your Tuesdays.' },
 
+    { type: 'h2', text: 'Acceptance and sign-off', id: 'acceptance' },
+    { type: 'p', text: 'End the handover with one written sentence from the client. It confirms that they received what you sent, and it fixes the warranty dates so that nobody has to reconstruct them later. An email reply is enough for most projects.' },
+    { type: 'quote', text: 'I confirm I have received the items listed above for [SITE] on [DATE]. The warranty period ends on [DATE].' },
+    { type: 'p', text: 'Ask for it on the call, while the list is on screen. If the client is not ready to confirm, find out which item is missing and give it a date.' },
+
     { type: 'h2', text: 'The commercial half of handover', id: 'commercial-half' },
     { type: 'p', text: 'Do these on the same day as the technical handover, not later.' },
     { type: 'ul', items: [
@@ -72,11 +135,8 @@ export const POST: BlogPost = {
     { type: 'p', text: 'This is the part that separates a project that ended from a client who continues. Most developers do the technical handover well and skip all five of these, then wonder why a good project produced no recurring revenue and no referrals.' },
 
     { type: 'h2', text: 'Keep the record', id: 'keep-the-record' },
-    { type: 'p', text: 'Everything handed over should stay on the client’s record: the credentials document, the handover pack, the training recording, the warranty terms, the final invoice, and the maintenance proposal — whether accepted or not. In two years, when they return for a redesign or come back after their in-house attempt, that record is what lets you pick the relationship up in five minutes rather than reconstructing it.' },
+    { type: 'p', text: 'Everything handed over should stay on the client’s record: the list of accounts, the handover pack, the training recording, the warranty terms, the final invoice, and the maintenance proposal — whether accepted or not. In two years, when they return for a redesign or come back after their in-house attempt, that record is what lets you pick the relationship up in five minutes rather than reconstructing it.' },
     { type: 'p', text: 'That is what a client record is for in Clienter: the project, its documents, its invoices and its history sit on one profile that outlives the project. Any system works as long as the handover does not end up as attachments in a mail thread, which is where it usually ends up.' },
-
-    { type: 'h2', text: 'The checklist, short', id: 'the-checklist-short' },
-    { type: 'p', text: 'Client owns the domain, hosting, analytics and third-party accounts. Credentials delivered securely as a document with a renewals table. A two-to-four page handover doc plus short screen recordings. One recorded training call covering only what they will do. A written thirty-day warranty with clear exclusions. Final invoice settled, maintenance plan proposed, testimonial and referrals asked for, and a thirty-day follow-up booked. Then store all of it on the client record.' },
   ],
   faqs: [
     { q: 'What should be included in a website handover?', a: 'Credentials for every account involved, a renewals table showing what costs money and when, a short handover document covering what was built and how to do the five everyday tasks, a recorded training session, written warranty terms with exclusions, and the commercial close — final invoice, maintenance proposal, testimonial request and a thirty-day follow-up.' },
@@ -90,5 +150,10 @@ export const POST: BlogPost = {
     { href: '/blog/wordpress-maintenance-plan-pricing', label: 'Maintenance plan pricing', desc: 'What to propose on handover day.' },
     { href: '/features/client-management', label: 'Client Management', desc: 'Keeping the handover record on the client profile.' },
     { href: '/for/web-development-agencies', label: 'For Web Development Agencies', desc: 'Handover as a repeatable agency process.' },
+    { href: '/templates/website-handover-document', label: 'Website handover document', desc: 'The fill-in document to give the client.' },
+    { href: '/templates/website-sign-off-form', label: 'Website sign-off form', desc: 'Approval, open items and warranty dates.' },
+    { href: '/blog/website-warranty-period', label: 'Website warranty period', desc: 'How long, what is covered, and a clause.' },
+    { href: '/for/website-maintenance-agencies', label: 'For Website Maintenance Agencies', desc: 'Running care plans after handover.' },
+    { href: '/crm-for-web-development-agency', label: 'CRM for web development agencies', desc: 'The next project, and this client’s history.' },
   ],
 }

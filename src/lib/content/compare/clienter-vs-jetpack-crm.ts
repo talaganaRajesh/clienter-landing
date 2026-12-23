@@ -5,9 +5,9 @@ export const CLIENTER_VS_JETPACK_CRM: ComparePageConfig = {
   path: '/compare/clienter-vs-jetpack-crm',
   competitor: 'Jetpack CRM',
   competitorCategory: 'self-hosted CRM plugin for WordPress',
-  metaTitle: 'Clienter vs Jetpack CRM: The Honest Comparison (2026)',
+  metaTitle: 'Clienter vs Jetpack CRM: The Honest Comparison',
   metaDescription:
-    'Clienter vs Jetpack CRM compared for freelancers and small agencies — features, ₹ pricing, and who each is really built for. See the honest breakdown.',
+    'Jetpack CRM is a plugin inside WordPress; Clienter is a hosted workspace. Compare features, pricing and fit for freelancers and small agencies.',
   keywords: [
     'clienter vs jetpack crm',
     'jetpack crm alternative',
@@ -72,7 +72,7 @@ export const CLIENTER_VS_JETPACK_CRM: ComparePageConfig = {
     heading: 'Pricing: self-hosted plugin vs hosted all-in-one',
     body: [
       'Jetpack CRM’s core plugin is free, which is a real strength — but the parts that make it a full client tool, such as invoicing, quotes, and a client portal, come as paid extensions or bundles, and you also need to pay for and maintain the WordPress hosting it runs on. The “free” headline is genuine, yet a complete setup means stacking add-ons and running your own site.',
-      'Clienter is hosted, with no hosting to buy or plugins to stitch together. There is a Free plan forever (up to 3 clients and 5 projects, with the full pipeline, invoicing, and meetings), Pro at $19/month (₹399 in India) — up to 20 clients, 40 projects, 5 team members, and the branded portal for every client), and Ultra at $39/month (₹799 in India) for unlimited everything. What you see is what you get — no extensions required.',
+      'Clienter is hosted, with no hosting to buy or plugins to stitch together. There is a Free plan forever (the full pipeline, invoicing, and meetings included), Pro at $19/month (₹399 in India) with higher limits and the branded portal for every client, and Ultra at $39/month (₹799 in India) with unlimited clients, projects and team members. What you see is what you get — no extensions required.',
       'The honest summary: if you already run WordPress and want to self-host, Jetpack CRM can be very economical. If you would rather not manage a site and want invoicing, projects, and a portal included from day one, Clienter’s all-in-one plans are simpler and predictable.',
     ],
   },

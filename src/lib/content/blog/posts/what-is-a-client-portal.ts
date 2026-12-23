@@ -1,7 +1,8 @@
 import type { BlogPost } from '../_type'
+import { priceSentence } from '@/lib/pricing'
 
 /**
- * DRAFT — see `draft` in ../_type.ts. Written 2026-10-04, unpublished.
+ * Written 2026-10-04, published 2026-11-22.
  * Cluster: client portals (docs/content-plan.md). Top of funnel, definitional —
  * written answer-first for AI citation, with a visible FAQ.
  */
@@ -10,8 +11,8 @@ export const POST: BlogPost = {
   title: 'What Is a Client Portal? And Does Your Agency Need One?',
   metaTitle: 'What Is a Client Portal? A Guide for Agencies',
   description:
-    'A client portal is a private, branded space where your client sees progress, files, invoices and approvals. What one contains, who benefits, and when to skip it.',
-  date: '2026-10-04',
+    'A client portal is a private, branded space where clients see progress, files, invoices and approvals. What one contains and when to skip it.',
+  date: '2026-11-22',
   author: 'Talagana Rajesh',
   category: 'Agency operations',
   categorySlug: 'agency-operations',
@@ -22,7 +23,7 @@ export const POST: BlogPost = {
   body: [
     {
       type: 'p',
-      text: 'The rest of this answers the questions that follow: what a portal typically contains, what changes when you have one, when it is not worth the trouble, what to look for in a tool, and how a portal differs from the things people confuse it with.',
+      text: `Clienter is one example: client management software for web and software freelancers and agencies, with a client portal on every plan, including Free. Paid plans start at ${priceSentence('Pro')}. The sections below cover what a portal contains, when to skip it and how to choose.`,
     },
 
     { type: 'h2', text: 'What is in a client portal?', id: 'whats-in-it' },
@@ -135,7 +136,7 @@ export const POST: BlogPost = {
     { type: 'h2', text: 'How Clienter does it', id: 'in-clienter' },
     {
       type: 'p',
-      text: 'For completeness, since this is our site: every Clienter plan includes a client portal carrying your agency name and logo. On the Free plan it covers one client and shows a small "Powered by Clienter" line; Pro and Ultra open it to every client and remove that mark; Ultra adds your own brand colour across the app and lets the portal live on your own domain, which we set up for you.',
+      text: 'For completeness, since this is our site: every Clienter plan includes a client portal carrying your agency name and logo. On the Free plan it comes with a client limit and a small "Powered by Clienter" line; Pro and Ultra open it to every client and remove that mark; Ultra adds your own brand colour across the app and lets the portal live on your own domain, which we set up for you.',
       },
     {
       type: 'p',
@@ -189,5 +190,6 @@ export const POST: BlogPost = {
       label: 'What is white label?',
       desc: 'Why the branding question matters.',
     },
+    { href: '/client-portal-for-web-design-clients', label: 'Client portal for web design clients', desc: 'What a website client sees during a build.' },
   ],
 }

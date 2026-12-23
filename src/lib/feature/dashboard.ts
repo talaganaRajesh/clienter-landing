@@ -9,7 +9,7 @@ export const DASHBOARD: FeaturePageConfig = {
   icon: LayoutDashboard,
   metaTitle: 'Business Dashboard — Revenue, Profit & Forecasting',
   metaDescription:
-    'The Clienter business dashboard shows revenue, profitability, and paid, pending and overdue payments — plus a forecast panel — pulled live from your real work.',
+    'The Clienter business dashboard shows revenue, profit, paid, pending and overdue payments, and a forecast panel, all pulled live from your real work.',
   keywords: [
     'free business dashboard',
     'revenue dashboard',
@@ -63,7 +63,7 @@ export const DASHBOARD: FeaturePageConfig = {
   faqs: [
     { q: 'Where does the dashboard get its numbers?', a: 'It pulls live from your invoices, payments, and expenses. As you raise invoices, record payments, and log costs in Clienter, the dashboard updates on its own — there’s nothing to enter twice.' },
     { q: 'Does it show profit, not just revenue?', a: 'Yes. Alongside revenue it shows profitability — revenue minus the expenses you’ve logged — so you see what the business actually keeps, not only what it billed.' },
-    { q: 'Is the dashboard free?', a: 'Yes. The business dashboard is free on every plan, including Free. Plans differ only on the volume of data you run through Clienter, never on access to the dashboard itself.' },
+    { q: 'Is the dashboard free?', a: 'Yes. The business dashboard is free on every plan, including Free. Paid plans raise your client, project and team limits.' },
   ],
   ctaTitle: 'Know where your business stands',
   ctaSubtitle: 'Start free and watch your dashboard fill in as you work. No credit card required.',

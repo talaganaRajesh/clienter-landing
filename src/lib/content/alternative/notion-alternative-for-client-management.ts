@@ -6,9 +6,9 @@ export const NOTION_ALTERNATIVE: AlternativePageConfig = {
   path: '/alternatives/notion-alternative-for-client-management',
   competitor: 'Notion',
   tagline: 'A purpose-built Notion alternative for client management — no DIY setup.',
-  metaTitle: 'Best Notion Alternative for Client Management 2026',
+  metaTitle: 'Best Notion Alternative for Client Management',
   metaDescription:
-    'Using Notion for client management? Clienter is a purpose-built alternative with a pipeline, GST invoicing, payments, and a client portal — no DIY setup.',
+    'Using Notion for client management? Clienter is a purpose-built alternative with a pipeline, invoicing, payments and a client portal, and no DIY setup.',
   keywords: [
     'notion alternative for client management',
     'notion alternative',
@@ -18,7 +18,7 @@ export const NOTION_ALTERNATIVE: AlternativePageConfig = {
   ],
   ogTitle: 'The Notion alternative for real client management',
   ogDescription:
-    'Clienter replaces a DIY Notion client system with a purpose-built one — pipeline, projects, GST invoices, payments, and a client portal, rupee-priced.',
+    'Clienter replaces a DIY Notion client system with a purpose-built one — pipeline, projects, invoices, payments, and a client portal, at one flat price.',
   breadcrumbLabel: 'Notion Alternative',
   eyebrow: 'Notion alternative',
   h1: 'The Notion alternative for real',
@@ -49,7 +49,7 @@ export const NOTION_ALTERNATIVE: AlternativePageConfig = {
     items: [
       { icon: KanbanSquare, title: 'Lead pipeline', desc: 'A simple Kanban pipeline that moves enquiries to won — not a static database you update yourself.' },
       { icon: FolderKanban, title: 'Projects & tasks', desc: 'Boards, deadlines, budgets, and tasks for real delivery, built in rather than assembled.' },
-      { icon: ReceiptText, title: 'GST invoicing', desc: 'GST-compliant invoices and quotations with your GSTIN, in rupees — issued, not just recorded.' },
+      { icon: ReceiptText, title: 'Invoicing', desc: 'Invoices and quotations in 38 currencies, GST-compliant for India. Issued, not just recorded.' },
       { icon: CreditCard, title: 'Payments & expenses', desc: 'Track dues, payments, and expenses that feed a live profit view, no manual tables.' },
       { icon: LayoutDashboard, title: 'Client portal', desc: 'A branded portal where clients view work and download invoices (one client on Free, every client on Pro and Ultra).' },
       { icon: FileSignature, title: 'Proposals & e-sign', desc: 'Send proposals and quotations clients accept and sign digitally.' },
@@ -86,14 +86,14 @@ export const NOTION_ALTERNATIVE: AlternativePageConfig = {
     heading: 'Pay for a system, not for your own time',
     body: [
       'Notion’s own plans are affordable, and it even has a free tier, so on the sticker it looks cheap. The real cost is hidden elsewhere: the hours you spend designing and maintaining your client system, and the extra tools you bolt on for invoicing, e-signature, and payments because Notion doesn’t do them.',
-      'Clienter charges for the system so you don’t pay in time. It’s free forever for up to 3 clients and 5 projects — pipeline, GST invoicing, and meetings included. Pro is $19/month (₹399 in India) and adds the branded client portal for every client and higher limits, while Ultra at $39/month (₹799 in India) removes limits entirely. Everything exports, so nothing about trying it locks you in.',
+      'Clienter charges for the system so you don’t pay in time. It’s free forever — pipeline, invoicing, and meetings included. Pro is $19/month (₹399 in India) and adds the branded client portal for every client and higher limits, and Ultra at $39/month (₹799 in India) makes clients, projects and team members unlimited. Everything exports, so nothing about trying it locks you in.',
     ],
   },
   faqHeading: 'Notion alternative FAQs',
   faqs: [
     {
       q: 'What is the best Notion alternative for client management?',
-      a: 'The best Notion alternative for client management is a purpose-built tool that gives you the structure Notion makes you assemble — a lead pipeline, projects, GST invoicing, payments, and a client portal — without the DIY upkeep. Clienter does exactly that in one rupee-priced tool, starting free and with Pro at $19/month (₹399 in India).',
+      a: 'The best Notion alternative for client management is a purpose-built tool that gives you the structure Notion makes you assemble — a lead pipeline, projects, GST invoicing, payments, and a client portal — without the DIY upkeep. Clienter does exactly that in one flat-priced tool, starting free and with Pro at $19/month (₹399 in India).',
     },
     {
       q: 'Can’t I just build client management in Notion?',
@@ -105,7 +105,7 @@ export const NOTION_ALTERNATIVE: AlternativePageConfig = {
     },
     {
       q: 'Does Clienter work for Indian freelancers and GST?',
-      a: 'Yes — it’s built for it. Clienter issues GST-compliant invoices and quotations with your GSTIN in rupees, tracks payments the way you collect them in India, and gives clients a branded portal. Pricing is priced plainly too: free forever to start, Pro at $19/month (₹399 in India), and Ultra at $39/month (₹799 in India) for unlimited use.',
+      a: 'Yes. Clienter issues GST-compliant invoices and quotations with your GSTIN in rupees, tracks payments the way you collect them in India, and gives clients a branded portal. Pricing is plain too: free forever to start, Pro at $19/month (₹399 in India), and Ultra at $39/month (₹799 in India) with unlimited clients, projects and team members.',
     },
   ],
   related: [

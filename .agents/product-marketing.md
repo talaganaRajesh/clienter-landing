@@ -9,10 +9,10 @@
 
 ## Product Overview
 **One-liner:** Clienter is the all-in-one workspace for freelancers and agencies anywhere: leads, quotes, contracts, projects, client portal, invoices and payment tracking in one login.
-**What it does:** Agencies capture leads, send AI-assisted quotations and e-signed contracts, run projects on kanban boards, share progress through a branded client portal, and track what clients owe and have paid with invoices, payment reminders, proof-of-payment review and auto-invoiced retainers. It also handles team payouts, payroll and a cash forecast. Works in about 30 currencies, with a separate currency per client. Clienter records and tracks client payments; clients pay the agency directly (bank transfer, UPI and so on), not through Clienter.
+**What it does:** Agencies capture leads, send AI-assisted quotations and e-signed contracts, run projects on kanban boards, share progress through a branded client portal, and track what clients owe and have paid with invoices, payment reminders, proof-of-payment review and auto-invoiced retainers. It also handles team payouts, payroll and a cash forecast. Works in 38 currencies, with a separate currency per client. Clienter records and tracks client payments; clients pay the agency directly (bank transfer, UPI and so on), not through Clienter.
 **Product category:** Client management software and agency management software for freelancers and small agencies. Search phrases the site already targets: "client management software", "CRM for freelancers", "project management CRM", "business management software".
 **Product type:** Multi-tenant SaaS (web app, installable PWA, Android app)
-**Business model:** Freemium with three plans: Free, Pro and Ultra. India: ₹0 / ₹199 / ₹799 per month, billed in INR through Razorpay. International: $19 (Pro) and $39 (Ultra) per month, billed in USD through PayPal. Billing region is chosen at first checkout. The Free plan is free forever with no credit card required. Exact plan limits come from the app's `plans.ts`, never from copy written here.
+**Business model:** Freemium with three plans: Free, Pro and Ultra. India: ₹0 / ₹399 / ₹799 per month, billed in INR through Razorpay. International: $19 (Pro) and $39 (Ultra) per month, billed in USD through PayPal. Billing region is chosen at first checkout. The Free plan is free forever with no credit card required. Exact plan limits come from the app's `plans.ts`, never from copy written here.
 
 ## Target Audience
 **Target companies:** Agencies of 2-15 people and established freelancers with 5+ clients and 10+ projects, anywhere in the world. Early base is India; expansion targets are the US, UK, Australia and Canada.
@@ -52,10 +52,10 @@
 ## Differentiation
 **Key differentiators:**
 - Whole lifecycle in one place: lead, quote, contract, project, portal, invoice, payroll
-- Works across borders: about 30 currencies, per-client currency, PayPal (USD) and Razorpay (INR) billing. Invoices carry a custom tax rate per line item in any currency, with GST-compliant invoicing for India. No country-specific VAT or sales-tax formats beyond that, so never claim them.
+- Works across borders: 38 currencies, per-client currency, PayPal (USD) and Razorpay (INR) billing. Invoices carry a custom tax rate per line item in any currency, with GST-compliant invoicing for India. No country-specific VAT or sales-tax formats beyond that, so never claim them.
 - AI quote builder that learns the agency's own rates and writes a full quotation from a requirements document
 - Client portal, public business page and agencies marketplace with verified client reviews
-- Core tools (CRM, quotes, contracts, projects, client portal, invoicing, AI quotes, Google Calendar) are on every plan including Free. Payroll, white-label branding, lead integrations and a custom domain are Ultra only.
+- Core tools (CRM, quotes, contracts, projects, client portal, invoicing, AI quotes, Google Calendar) are on every plan including Free. Lead follow-up reminders are on every plan too. Retainer auto-invoicing, invoice payment reminders, lead integrations and the MCP connector are on Pro and Ultra. Payroll, white-label branding and a custom domain are Ultra only.
 **Why customers choose us:** One workspace instead of many, a Free plan that covers the whole workflow, and pricing that starts free and stays low (Pro from $19 per month).
 
 ## Objections
@@ -109,6 +109,7 @@
 
 ## Changelog
 *Newest first.*
+- v4 (2026-12-22) — Pro is ₹399 in India (raised 4 Dec). Plan gating matched to the app: lead reminders on every plan; lead integrations, invoice reminders and MCP on Pro and Ultra.
 - v3 (2026-10-04) — Removed all open placeholders. Corrected "every feature on every plan" (Payroll, white-label, lead integrations and custom domain are Ultra only). Added that Clienter tracks but does not collect client payments, and that only a custom tax rate (plus GST for India) is supported for non-India invoices. Removed the unconfirmed time-limited trial idea. Marked proof points as none available.
 - v2 (2026-10-04) — Corrected from India-first to global positioning; added US/UK/AU/CA expansion targets and PayPal international pricing.
 - v1 (2026-10-03) — Initial draft from the Clienter handbook.

@@ -12,9 +12,9 @@ export const DESIGN_AGENCIES: AudiencePageConfig = {
   slug: 'design-agencies',
   path: '/for/design-agencies',
   audience: 'Design agencies',
-  metaTitle: 'Design Agency Management Software & Creative CRM',
+  metaTitle: 'Design Agency Management Software & CRM',
   metaDescription:
-    'Free all-in-one design agency management software for creative studios — pipeline, creative projects, approvals, team, invoicing, and a client portal in one place. Start free.',
+    'Software for web and product design studios: pipeline, design projects, client approvals, team, invoices and a client portal in one place. Start free.',
   keywords: [
     'design agency management software',
     'creative agency CRM',
@@ -24,9 +24,9 @@ export const DESIGN_AGENCIES: AudiencePageConfig = {
     'client portal for design agency',
     'design studio project management',
     'creative project approval software',
-    'design agency software India',
+    'web and product design studio software',
   ],
-  ogTitle: 'Design Agency Management Software — Clienter',
+  ogTitle: 'Design agency management software',
   ogDescription:
     'Run a multi-discipline creative studio from one workspace — pipeline, creative projects, revision rounds, deliverables, team, and billing. Free to start.',
   breadcrumbLabel: 'For Design Agencies',
@@ -38,9 +38,9 @@ export const DESIGN_AGENCIES: AudiencePageConfig = {
   intro: {
     heading: 'The system around the creative work',
     body: [
-      'A design agency rarely does one thing. A single studio of five to fifteen people might be running a brand identity, a motion piece, a packaging line, and a product UI in the same month — different disciplines, different deliverables, different clients, all moving at once. The design happens in your creative tools; what tends to go missing is everything around it. The proposal and deposit that start the job, the rounds of revisions and sign-offs that carry it, the final files handed over at the end, and the invoice that closes it.',
+      'A design agency rarely does one thing. A single studio of five to fifteen people might be running a website redesign, a product UI, a design system, and a brand refresh in the same month — different disciplines, different deliverables, different clients, all moving at once. The design happens in your creative tools; what tends to go missing is everything around it. The proposal and deposit that start the job, the rounds of revisions and sign-offs that carry it, the final files handed over at the end, and the invoice that closes it.',
       'That middle layer is where studios lose time. A concept gets approved over email, a revision request arrives on WhatsApp, the deposit is tracked in a spreadsheet, and the deliverables sit in a drive nobody but the lead can navigate. When a client asks which round they are on or when the next milestone is due, someone has to piece the answer together from four places. A creative agency CRM should keep those threads tied to the client and the project, so the studio spends its hours on the work, not on reassembling where the work stands.',
-      'Clienter is that layer, built for how creative studios actually deliver. A pipeline for new briefs, projects that hold their revision rounds and approvals, a place to organise every deliverable, the team assignments across all your live jobs, and GST invoices in rupees tied to deposits and milestones. It sits around your design tools, not inside them.',
+      'Clienter is that layer, built for how creative studios actually deliver. A pipeline for new briefs, projects that hold their revision rounds and approvals, a place to organise every deliverable, the team assignments across all your live jobs, and invoices tied to deposits and milestones. It sits around your design tools, not inside them.',
     ],
   },
   pains: {
@@ -91,7 +91,7 @@ export const DESIGN_AGENCIES: AudiencePageConfig = {
       },
       {
         title: '5. Hand off files and bill the balance',
-        desc: 'Organise final deliverables and source files against the project, give the client a branded portal to review and download them, and raise the closing GST invoice as the milestone lands.',
+        desc: 'Organise final deliverables and source files against the project, give the client a branded portal to review and download them, and raise the closing invoice as the milestone lands.',
       },
     ],
   },
@@ -104,7 +104,7 @@ export const DESIGN_AGENCIES: AudiencePageConfig = {
       { icon: MessageSquareReply, title: 'Revisions & approvals', desc: 'Track each round of feedback and its sign-off, so revision creep stays visible instead of silent.' },
       { icon: FolderOpen, title: 'Deliverable & file organisation', desc: 'Keep concepts, final artwork, and source files against the project, ready to find months later.' },
       { icon: LayoutDashboard, title: 'Client portal', desc: 'A branded portal where clients review work, approve rounds, and download the finished files.' },
-      { icon: ReceiptText, title: 'Deposits & invoicing', desc: 'GST invoices tied to deposits and milestones, with outstanding balances tracked per project.' },
+      { icon: ReceiptText, title: 'Deposits & invoicing', desc: 'Invoices tied to deposits and milestones, with outstanding balances tracked per project.' },
     ],
   },
   compare: {
@@ -128,8 +128,8 @@ export const DESIGN_AGENCIES: AudiencePageConfig = {
   pricing: {
     heading: 'Studio software without per-seat pain',
     body: [
-      'Start free while you see whether it fits the studio — the Free plan covers up to 3 clients and 5 projects with the full pipeline, proposals, revision tracking, invoicing, and meetings, free forever and no card required.',
-      'For a working studio, Pro at $19/month (₹399 in India) covers up to 20 clients, 40 projects, and 5 team members with the branded client portal for every account, while Ultra at $39/month (₹799 in India) removes every limit — unlimited clients, projects, and designers — for studios running many jobs at once. Every feature is included on all plans; only the usage limits scale, so adding a designer to the team never means a bigger software bill or a renegotiated contract.',
+      'Start free while you see whether it fits the studio: the pipeline, proposals, revision tracking, invoicing, and meetings, free forever and no card required.',
+      'For a working studio, Pro at $19/month (₹399 in India) has higher limits and the branded client portal for every account, while Ultra at $39/month (₹799 in India) gives you unlimited clients, projects, and team members for running many jobs at once. The core tools are on every plan, including Free. Paid plans raise the limits and add automation.',
     ],
   },
   faqHeading: 'Design agency FAQs',

@@ -5,7 +5,7 @@ export const LEADS_DOCS: Record<string, DocPage> = {
     slug: 'leads',
     title: 'Lead Management',
     metaTitle: 'Lead Management — Clienter Docs',
-    metaDescription: 'Track every prospect from first contact to signed deal. Clienter gives you a visual pipeline, follow-up reminders, file attachments, and lead-source integrations so nothing slips through the cracks.',
+    metaDescription: 'Track every prospect from first contact to signed deal with a visual pipeline, follow-up reminders, file attachments, and lead-source integrations.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Leads', href: '/docs/leads' }
@@ -32,7 +32,7 @@ export const LEADS_DOCS: Record<string, DocPage> = {
           'Star important leads so they always float to the top',
           'Group leads by assignee with the "By Person" view',
           'CSV/Excel import and export for bulk operations',
-          'Lead source integrations with Meta Ads, IndiaMART, webhooks, and contact forms (Ultra plan)'
+          'Lead source integrations with Meta Ads, IndiaMART, webhooks, and website forms (Pro and Ultra)'
         ]
       },
       {
@@ -52,14 +52,14 @@ export const LEADS_DOCS: Record<string, DocPage> = {
         id: 'plan-limits',
         heading: 'Lead Limits by Plan',
         level: 2,
-        content: 'The Free plan supports up to 30 active leads, Pro supports up to 300, and Ultra gives you unlimited active leads. Archived or converted leads do not count toward your active limit. If you hit your cap, archive older leads or upgrade your plan to keep adding new ones.',
-        callout: { type: 'info', text: 'Need more leads on Free? Convert or archive stale leads to free up slots before upgrading.' }
+        content: 'Each plan includes a set number of active leads. Only leads in an open pipeline stage count, so won, lost, converted, and trashed leads do not. If you hit your cap, close out older leads or upgrade your plan to keep adding new ones. See the pricing page for the current limits on each plan.',
+        callout: { type: 'info', text: 'Need more room? Move stale leads to Lost or convert them to free up slots before upgrading.' }
       }
     ],
     faqs: [
       { q: 'Can I use Clienter leads on mobile?', a: 'Yes. The Clienter mobile app gives you full access to your pipeline, lead cards, follow-ups, and file attachments on the go.' },
-      { q: 'Is there a way to automatically capture leads?', a: 'On the Ultra plan you can connect Meta Ads, IndiaMART, a webhook endpoint, or your website contact form to push leads straight into your pipeline.' },
-      { q: 'What happens to my leads if I downgrade?', a: 'Your existing leads are preserved, but you will not be able to add new ones until your active count falls within the lower plan\'s limit.' }
+      { q: 'Is there a way to automatically capture leads?', a: 'On Pro and Ultra you can connect Meta Ads, IndiaMART, a webhook endpoint, or your website to push leads straight into your pipeline.' },
+      { q: 'What happens to my leads if I downgrade?', a: 'Nothing is deleted. You keep full editing for 7 days after your paid plan ends. After that, leads above the Free limit become read-only, and you cannot add new ones until you are back under the limit.' }
     ],
     relatedLinks: [
       { title: 'Sales Pipeline', href: '/docs/leads/pipeline' },
@@ -74,7 +74,7 @@ export const LEADS_DOCS: Record<string, DocPage> = {
     slug: 'leads/pipeline',
     title: 'Sales Pipeline',
     metaTitle: 'Sales Pipeline — Clienter Docs',
-    metaDescription: 'Visualize your entire sales process with Clienter\'s Kanban pipeline. Create custom stages, drag-and-drop leads between columns, and track deal value at every step.',
+    metaDescription: 'See your whole sales process on Clienter\'s Kanban pipeline. Create custom stages, drag leads between them, and track deal value.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Leads', href: '/docs/leads' },
@@ -175,19 +175,19 @@ export const LEADS_DOCS: Record<string, DocPage> = {
         id: 'quick-add',
         heading: 'Quick Add from Mobile',
         level: 2,
-        content: 'On the Clienter mobile app, tap the floating "+" button on the Leads screen to open a streamlined form. You can also use your phone\'s share menu to send a contact directly into Clienter as a new lead.'
+        content: 'On a phone, open Leads and tap the "+ New" button at the top of the page. Fill in the details and save the lead.'
       },
       {
         id: 'duplicates',
-        heading: 'Duplicate Detection',
+        heading: 'Avoiding Duplicates',
         level: 2,
-        content: 'Clienter checks for existing leads with the same phone number or email address. If a match is found, you will see a warning with a link to the existing record so you can update it instead of creating a duplicate.',
-        callout: { type: 'warning', text: 'Duplicate detection is based on phone and email. If you add a lead with only a name, Clienter cannot check for duplicates.' }
+        content: 'When you add a lead by hand, Clienter does not check for duplicates, so search the board for the phone number or email first. Leads that arrive through an integration are different: if the same email or phone number is already on your board, the new enquiry can be added to that lead as a note.',
+        callout: { type: 'info', text: 'You can turn this on or off for each lead source, under Routing in Leads → Integrations.' }
       }
     ],
     faqs: [
       { q: 'Can I add leads in bulk?', a: 'Yes — use the CSV/Excel import feature to add hundreds of leads at once. See the Import & Export guide for details.' },
-      { q: 'Is there a limit to how many leads I can add?', a: 'Free accounts can have up to 30 active leads, Pro up to 300, and Ultra is unlimited. Archived or converted leads do not count.' }
+      { q: 'Is there a limit to how many leads I can add?', a: 'Yes, each plan has a limit on active leads. Won, lost, and converted leads do not count. The pricing page lists the current numbers.' }
     ],
     relatedLinks: [
       { title: 'Import & Export Leads', href: '/docs/leads/import-export' },
@@ -201,7 +201,7 @@ export const LEADS_DOCS: Record<string, DocPage> = {
     slug: 'leads/import-export',
     title: 'Import & Export Leads',
     metaTitle: 'Import & Export Leads — Clienter Docs',
-    metaDescription: 'Bulk-import leads into Clienter from CSV or Excel files and export your lead data anytime. Map columns, handle duplicates, and keep your data portable.',
+    metaDescription: 'Import leads into Clienter from a CSV or Excel file, match your columns, and export your leads to Excel or CSV at any time.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Leads', href: '/docs/leads' },
@@ -212,47 +212,46 @@ export const LEADS_DOCS: Record<string, DocPage> = {
         id: 'import-overview',
         heading: 'Importing Leads',
         level: 2,
-        content: 'Clienter supports CSV (.csv) and Excel (.xlsx) file imports so you can migrate from spreadsheets, other CRMs, or lead lists in just a few steps.',
+        content: 'Import a CSV or Excel file to move leads in from a spreadsheet or another CRM.',
         steps: [
-          'Go to Leads and click the "Import" button in the top bar.',
-          'Upload your CSV or Excel file (max 5 MB).',
-          'Clienter reads the column headers and shows a mapping screen.',
-          'Map each file column to a Clienter field (Name, Email, Phone, Company, Deal Value, Stage, Source, Notes).',
-          'Choose how to handle duplicates: skip, overwrite, or create new.',
-          'Click "Start Import" and wait for the confirmation summary.'
+          'Go to Leads and choose Import.',
+          'Upload your CSV or Excel file. One file can have up to 1,000 rows and be up to 5 MB.',
+          'Choose the stage all the leads should go to.',
+          'Check how the columns are matched, and change any that are wrong.',
+          'Look at the preview, then import.',
+          'You see how many leads were added and how many rows were skipped.'
         ],
-        callout: { type: 'info', text: 'The import respects your plan\'s active lead limit. If the file would push you over the cap, Clienter imports as many as your limit allows and lists the skipped rows.' }
+        callout: { type: 'info', text: 'The import respects your plan\'s active lead limit. If the file has more leads than you have room for, nothing is imported and Clienter tells you how many would fit.' }
       },
       {
         id: 'column-mapping',
         heading: 'Column Mapping Tips',
         level: 3,
-        content: 'Clienter auto-matches common header names like "Name", "Email", "Phone", and "Company". For non-standard headers, use the dropdown to manually assign each column. Columns you leave unmapped are ignored during import. If your file uses "Deal Amount" instead of "Deal Value", just map it manually — no need to rename the file.'
+        content: 'Clienter matches common column names for you. You can match a column to name, company, email, phone, location, estimated value, source, or notes. Any other column can be kept on the lead as an extra field, or ignored. You do not need to rename anything in your file.'
+      },
+      {
+        id: 'import-rules',
+        heading: 'What to Check Before You Import',
+        level: 3,
+        content: 'Only the name is required, and rows without one are skipped. All leads in a file go to the same stage, so split the file if you need several stages. The import does not look for duplicates, so remove leads you already have from the file first.'
       },
       {
         id: 'export',
         heading: 'Exporting Leads',
         level: 2,
-        content: 'Export your leads at any time for backups, reporting, or migration.',
+        content: 'Export your leads at any time for backups or reporting.',
         steps: [
-          'Go to Leads and click the "Export" button.',
-          'Choose the format: CSV or Excel.',
-          'Select whether to export all leads or only the currently filtered set.',
-          'Click "Download" — the file is generated and saved to your device.'
+          'Go to Leads.',
+          'Search or filter if you only want some of them.',
+          'Choose Export and pick Excel or CSV.',
+          'The file downloads to your device.'
         ],
-        callout: { type: 'tip', text: 'Apply filters before exporting to create targeted lists — for example, export only "Won" leads from the last quarter for a revenue report.' }
-      },
-      {
-        id: 'data-format',
-        heading: 'Supported Data Formats',
-        level: 2,
-        content: 'Name fields accept up to 200 characters. Phone numbers can include country codes with or without the "+" prefix. Email addresses are validated on import — invalid emails are flagged but the row is still imported. Deal values should be numeric; currency symbols are stripped automatically. Date fields accept ISO 8601 (YYYY-MM-DD) and common regional formats (DD/MM/YYYY, MM/DD/YYYY).'
+        callout: { type: 'tip', text: 'The export contains the leads you are looking at. Filter first to get a smaller list.' }
       }
     ],
     faqs: [
-      { q: 'Can I import leads from Google Sheets?', a: 'Download your Google Sheet as a CSV or Excel file first, then import that file into Clienter.' },
-      { q: 'What happens if my file has more leads than my plan allows?', a: 'Clienter imports leads up to your plan\'s active limit and provides a report of skipped rows so you know exactly which ones were not imported.' },
-      { q: 'Does exporting include archived leads?', a: 'By default, the export includes active leads only. Toggle the "Include archived" option on the export dialog to include them.' }
+      { q: 'Can I import leads from Google Sheets?', a: 'Yes. Download your Google Sheet as a CSV or Excel file first, then import that file.' },
+      { q: 'What happens if my file has more leads than my plan allows?', a: 'The file is not imported, and you see how many leads would fit. Shorten the file, close some old leads, or upgrade.' }
     ],
     relatedLinks: [
       { title: 'Adding Leads Manually', href: '/docs/leads/adding-leads' },
@@ -265,7 +264,7 @@ export const LEADS_DOCS: Record<string, DocPage> = {
     slug: 'leads/follow-ups',
     title: 'Follow-up Reminders',
     metaTitle: 'Follow-up Reminders — Clienter Docs',
-    metaDescription: 'Never lose a deal to silence. Schedule follow-up reminders on any lead in Clienter and get notified via push notification and in-app alert when it is time to reach out.',
+    metaDescription: 'Set a follow-up reminder on any lead in Clienter and get a push notification and in-app alert when it is time to reach out.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Leads', href: '/docs/leads' },
@@ -327,7 +326,7 @@ export const LEADS_DOCS: Record<string, DocPage> = {
     slug: 'leads/converting',
     title: 'Converting a Lead to a Client',
     metaTitle: 'Converting Leads to Clients — Clienter Docs',
-    metaDescription: 'When a lead says yes, convert them to a full client in Clienter with one click. All notes, files, and history carry over so onboarding starts instantly.',
+    metaDescription: 'When a lead says yes, convert them to a client in Clienter. Contact details, quotations, contracts and files move with them.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Leads', href: '/docs/leads' },
@@ -338,40 +337,38 @@ export const LEADS_DOCS: Record<string, DocPage> = {
         id: 'overview',
         heading: 'From Lead to Client',
         level: 2,
-        content: 'Converting a lead creates a new client record in your Clients module and carries over all the important context — name, contact details, notes, files, and activity history. The lead is marked as "Won" in the pipeline and archived so it no longer counts against your active lead limit.'
+        content: 'Converting a lead creates a client in your Clients module and links it to the lead. The lead moves to your "Won" stage, so it no longer counts against your active lead limit.'
       },
       {
         id: 'how-to',
         heading: 'How to Convert a Lead',
         level: 2,
-        content: 'The conversion process takes just a few seconds.',
+        content: 'It takes a few seconds.',
         steps: [
-          'Open the lead card for the prospect who has agreed to work with you.',
-          'Click the "Convert to Client" button at the top of the card.',
-          'Review the pre-filled client details (name, email, phone, company).',
-          'Add any extra client-specific information such as billing address or GST number.',
-          'Click "Confirm" to create the client record.'
+          'Open the lead.',
+          'Click "Convert to Client".',
+          'Check the details that were filled in from the lead, and add anything missing.',
+          'Save. The client is created and the lead is marked as Won.'
         ],
-        callout: { type: 'info', text: 'After conversion, you will be redirected to the new client profile where you can immediately create a project, send an invoice, or schedule onboarding.' }
+        callout: { type: 'info', text: 'Team members can convert leads too, if they have permission. Your plan\'s client limit applies.' }
       },
       {
         id: 'what-carries-over',
         heading: 'What Carries Over',
         level: 2,
-        content: 'All notes, files, meeting history, follow-up logs, and activity timeline entries are copied to the client record. The original lead card is preserved in a "Won" state so you can always trace back to the sales history. Team assignment is carried over as well — whoever owned the lead becomes the primary contact for the client.'
+        content: 'The name, phone number, and email go to the new client. Quotations and contracts you made for the lead, the files you uploaded to it, and their answers to a discovery form also move to the client. Notes, follow-ups, and the activity history stay on the lead, which you can still open from the Won stage.'
       },
       {
         id: 'after-conversion',
         heading: 'What to Do After Converting',
         level: 2,
-        content: 'Once the client exists, you unlock the full Clienter suite for that relationship: projects, invoices, proposals, tasks, and payments. A good next step is to create a project and share an onboarding checklist so both you and the client know what comes next.',
-        callout: { type: 'tip', text: 'Create a project template for onboarding so you can kick off every new client relationship in one click.' }
+        content: 'Once the client exists you can create projects, send invoices, and turn on the client portal for them. A good next step is to create the first project so you both know what comes next.'
       }
     ],
     faqs: [
-      { q: 'Can I undo a conversion?', a: 'You cannot reverse a conversion automatically, but you can delete the client record and re-open the lead manually if needed.' },
-      { q: 'Does converting a lead free up my lead limit?', a: 'Yes. Converted leads are archived and do not count toward your active lead cap.' },
-      { q: 'Can I convert a lead without an email address?', a: 'Yes. Only the name is required. You can add the email to the client record later.' }
+      { q: 'Can I undo a conversion?', a: 'No, there is no undo. The lead stays in Won and is locked for editing.' },
+      { q: 'Does converting a lead free up my lead limit?', a: 'Yes. Only leads in an open stage count toward your active lead limit, and a converted lead moves to Won.' },
+      { q: 'Can I convert a lead without an email address?', a: 'Yes. You can add the email to the client later.' }
     ],
     relatedLinks: [
       { title: 'Sales Pipeline', href: '/docs/leads/pipeline' },
@@ -420,12 +417,12 @@ export const LEADS_DOCS: Record<string, DocPage> = {
         id: 'conversion',
         heading: 'Files After Conversion',
         level: 2,
-        content: 'When you convert a lead to a client, all attached files are carried over to the new client record. The originals remain on the archived lead card as well, so nothing is lost.',
+        content: 'When you convert a lead to a client, the files move to the Files tab of the new client. They are no longer listed on the lead.',
         callout: { type: 'tip', text: 'Attach the signed proposal or contract before converting — it becomes the first document in your client\'s file library.' }
       }
     ],
     faqs: [
-      { q: 'Is there a total storage limit?', a: 'Storage limits depend on your plan. Check the Plans page at app.clienter.co.in for current storage quotas.' },
+      { q: 'Is there a total storage limit?', a: 'Yes. Storage depends on your plan. See the pricing page for the current limits.' },
       { q: 'Can I attach files from Google Drive?', a: 'Currently you need to download the file first and then upload it to Clienter. Direct cloud-storage integration is on the roadmap.' }
     ],
     relatedLinks: [
@@ -494,7 +491,7 @@ export const LEADS_DOCS: Record<string, DocPage> = {
     slug: 'leads/lead-meetings',
     title: 'Scheduling Meetings with Leads',
     metaTitle: 'Lead Meetings — Clienter Docs',
-    metaDescription: 'Schedule and track meetings with prospects directly from their lead card in Clienter. Add date, time, agenda, and location — everything your team needs to show up prepared.',
+    metaDescription: 'Schedule and track meetings with prospects from inside the lead in Clienter, so the full history of a deal stays in one place.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Leads', href: '/docs/leads' },
@@ -505,40 +502,37 @@ export const LEADS_DOCS: Record<string, DocPage> = {
         id: 'overview',
         heading: 'Meetings in the Lead Workflow',
         level: 2,
-        content: 'Many deals require one or more meetings before a prospect converts. Clienter lets you create meeting records on any lead card with a date, time, location, and agenda. Your team can see upcoming meetings at a glance and review past ones for context.'
+        content: 'Many deals need more than one call. You can schedule meetings inside the lead, see what is coming up, and look back at past calls.'
       },
       {
         id: 'scheduling',
         heading: 'Creating a Meeting',
         level: 2,
-        content: 'Schedule a meeting in just a few steps.',
+        content: 'Schedule a meeting in a few steps.',
         steps: [
-          'Open the lead card.',
-          'Go to the "Meetings" section and tap "Schedule Meeting".',
-          'Enter the meeting title, date, and time.',
-          'Add a location (physical address or virtual meeting link).',
-          'Write an optional agenda or talking points.',
+          'Open the lead.',
+          'Find the Meetings section and click "Schedule".',
+          'Check the title and attendees, which are filled in for you.',
+          'Set the date, time, and duration.',
           'Save the meeting.'
-        ],
-        callout: { type: 'tip', text: 'Paste a Google Meet or Zoom link into the location field so your team can join with one click.' }
+        ]
       },
       {
         id: 'reminders',
         heading: 'Meeting Reminders',
         level: 2,
-        content: 'Clienter sends a notification before each scheduled meeting so you are never caught off-guard. The reminder includes the meeting title, lead name, and location. You can adjust reminder timing in your notification settings.'
+        content: 'Clienter reminds you before each meeting. The default is 15 minutes before. You can change the default in Settings, or set a different time when you edit a meeting on the Meetings page.'
       },
       {
         id: 'history',
         heading: 'Meeting History',
         level: 2,
-        content: 'Past meetings stay on the lead card in reverse-chronological order. After a meeting, add notes summarizing what was discussed and any action items. This history carries over if you convert the lead to a client, giving your delivery team full context.',
-        callout: { type: 'info', text: 'Meeting notes are searchable, so you can quickly find a discussion point across all your leads.' }
+        content: 'Past meetings stay on the lead below the upcoming ones. Cancelled meetings are marked as cancelled.'
       }
     ],
     faqs: [
-      { q: 'Can I sync meetings with Google Calendar?', a: 'Direct calendar sync is on the roadmap. For now, you can copy the meeting details and add them to your calendar manually, or paste a calendar event link into the meeting location field.' },
-      { q: 'Who can see meetings on a lead?', a: 'All team members with access to the lead can view and add meetings.' }
+      { q: 'Can I sync meetings with Google Calendar?', a: 'Yes. When the workspace owner connects Google Calendar, meetings made in Clienter are added to it.' },
+      { q: 'Who can schedule a meeting on a lead?', a: 'Owners, and team members who are allowed to create meetings and manage that lead.' }
     ],
     relatedLinks: [
       { title: 'Follow-up Reminders', href: '/docs/leads/follow-ups' },
@@ -659,8 +653,8 @@ export const LEADS_DOCS: Record<string, DocPage> = {
     slug: 'leads/lead-sources',
     title: 'Lead Source Integrations',
     metaTitle: 'Lead Source Integrations — Clienter Docs',
-    metaDescription: 'Automatically capture leads from Meta Ads, IndiaMART, webhooks, and your website contact form into Clienter. Available on the Ultra plan.',
-    planBadge: 'Ultra',
+    metaDescription: 'Capture leads automatically from Meta Ads, IndiaMART, webhooks and your website into Clienter. Available on the Pro and Ultra plans.',
+    planBadge: 'Pro',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Leads', href: '/docs/leads' },
@@ -671,69 +665,78 @@ export const LEADS_DOCS: Record<string, DocPage> = {
         id: 'overview',
         heading: 'Automatic Lead Capture',
         level: 2,
-        content: 'On the Ultra plan, Clienter can pull leads directly from your advertising platforms, marketplaces, and website forms. Instead of manually copying prospect details, leads flow into your pipeline the moment someone fills out a form or submits an inquiry.',
-        planBadge: 'Ultra',
-        callout: { type: 'info', text: 'Lead source integrations are available exclusively on the Ultra plan. Upgrade at app.clienter.co.in to enable them.' }
+        content: 'On the Pro and Ultra plans, leads can arrive on your board on their own from ads, marketplaces, and your website. An owner or admin sets this up under Leads → Integrations.',
+        planBadge: 'Pro',
+        callout: { type: 'info', text: 'Lead source integrations are available on the Pro and Ultra plans. You can upgrade from the Billing page.' }
       },
       {
         id: 'meta-ads',
-        heading: 'Meta Ads (Facebook & Instagram)',
+        heading: 'Meta Lead Ads (Facebook & Instagram)',
         level: 2,
-        content: 'Connect your Meta Ads account to automatically import leads from Facebook Lead Ads and Instagram Lead Ads.',
+        content: 'Bring in leads from the lead forms on your Facebook and Instagram ads.',
         steps: [
-          'Go to Settings > Integrations in your Clienter dashboard.',
-          'Click "Connect" next to Meta Ads.',
-          'Authorize Clienter to access your Meta Business account.',
-          'Select the ad accounts and lead forms you want to sync.',
-          'New leads from those forms will appear in your pipeline within minutes.'
+          'Go to Leads → Integrations.',
+          'Pick Meta Lead Ads and continue with Facebook.',
+          'Allow access to the Pages you want.',
+          'Switch on each Page. You can import its recent leads at the same time.',
+          'New leads appear on your board within seconds.'
         ],
-        planBadge: 'Ultra'
+        planBadge: 'Pro'
       },
       {
         id: 'indiamart',
         heading: 'IndiaMART',
         level: 2,
-        content: 'If you receive buyer inquiries on IndiaMART, connect your IndiaMART seller account to route those leads into Clienter automatically.',
+        content: 'Bring buyer enquiries from IndiaMART to your board.',
         steps: [
-          'Go to Settings > Integrations.',
-          'Click "Connect" next to IndiaMART.',
-          'Enter your IndiaMART CRM key (found in your IndiaMART seller dashboard under Lead Manager > CRM Integration).',
-          'Save the connection. New IndiaMART inquiries will sync to your Clienter pipeline.'
+          'Go to Leads → Integrations.',
+          'Pick IndiaMART.',
+          'Paste your CRM key from seller.indiamart.com, under Lead Manager → CRM API.',
+          'Create the connection. Clienter checks for new enquiries about every 15 minutes.',
+          'For instant delivery, also add the Push URL from the Setup tab in IndiaMART.'
         ],
-        planBadge: 'Ultra'
+        planBadge: 'Pro'
       },
       {
         id: 'webhook',
-        heading: 'Webhook Integration',
+        heading: 'Webhook',
         level: 2,
-        content: 'For platforms not natively supported, use the webhook endpoint to push leads into Clienter from any source that can send an HTTP POST request — Zapier, Make (Integromat), Pabbly, or your own backend.',
+        content: 'For anything else, use a webhook. It accepts leads from Zapier, Make, Pabbly, a form builder, or your own code.',
         steps: [
-          'Go to Settings > Integrations > Webhook.',
-          'Copy your unique webhook URL.',
-          'Configure your external tool to POST JSON with fields: name, email, phone, company, source, and notes.',
-          'Clienter validates the payload and creates a new lead in the "New" stage.'
+          'Go to Leads → Integrations.',
+          'Pick Webhook and give it a name.',
+          'Copy the URL and paste it into the other tool.',
+          'Send at least one of name, email, phone, or message. Other fields are kept on the lead too.',
+          'Send a test lead and check the Activity tab.'
         ],
-        callout: { type: 'tip', text: 'Use the webhook test button in Settings to send a sample lead and verify your integration before going live.' },
-        planBadge: 'Ultra'
+        planBadge: 'Pro'
       },
       {
         id: 'contact-form',
         heading: 'Website Contact Form',
         level: 2,
-        content: 'Embed a Clienter-powered contact form on your website or point your existing form\'s submission to the Clienter webhook URL. Every form submission becomes a lead in your pipeline with the source automatically tagged as "Contact Form".',
-        planBadge: 'Ultra'
+        content: 'Add one line of code to your website and every enquiry from your existing form is copied to your board. If you have no form, choose "Collect form" on the Leads page to get a hosted form with a link you can share. The hosted form works on every plan.',
+        planBadge: 'Pro'
+      },
+      {
+        id: 'more-sources',
+        heading: 'More Sources',
+        level: 2,
+        content: 'Google Ads lead forms, WhatsApp Business, and Instagram messages can be connected from the same page.',
+        planBadge: 'Pro'
       },
       {
         id: 'source-tracking',
         heading: 'Tracking Lead Sources',
         level: 2,
-        content: 'Every lead captured through an integration is automatically tagged with its source (e.g., "Meta Ads", "IndiaMART", "Webhook", "Contact Form"). Filter your pipeline by source to measure which channels bring the most — and the best — prospects. This data helps you allocate ad spend and marketing effort more effectively.'
+        content: 'Leads from an integration are tagged with their source, such as Facebook, IndiaMART, or Website. You can choose the source for each connection. Compare sources to see which channels bring the leads that become clients.'
       }
     ],
     faqs: [
-      { q: 'Can I use lead source integrations on the Pro plan?', a: 'No. Automatic lead capture from external platforms is an Ultra-exclusive feature. On Pro, you can add leads manually or via CSV import.' },
-      { q: 'Is there a delay in lead sync?', a: 'Most integrations sync within two to five minutes. Webhooks are near-instant.' },
-      { q: 'Can I customize which pipeline stage new leads land in?', a: 'By default, captured leads enter the "New" stage. You can change the default intake stage in Settings > Integrations for each source.' }
+      { q: 'Which plans include lead source integrations?', a: 'Pro and Ultra. On the Free plan you can add leads by hand, import a CSV or Excel file, or share a hosted form link.' },
+      { q: 'Is there a delay in lead sync?', a: 'Meta, webhook, and website leads arrive within seconds. IndiaMART enquiries arrive instantly with the Push URL, or within about 15 minutes with the CRM key.' },
+      { q: 'Can I customize which pipeline stage new leads land in?', a: 'Yes. Open the connection in Leads → Integrations and set the stage under Routing. You can also set who gets the lead and when to follow up.' },
+      { q: 'What happens when I reach my active lead limit?', a: 'New leads are kept, not lost. Make room or upgrade, then release them to your board.' }
     ],
     relatedLinks: [
       { title: 'Sales Pipeline', href: '/docs/leads/pipeline' },
@@ -747,7 +750,7 @@ export const LEADS_DOCS: Record<string, DocPage> = {
     slug: 'leads/limits',
     title: 'Lead Limits per Plan',
     metaTitle: 'Lead Limits per Plan — Clienter Docs',
-    metaDescription: 'Understand how many active leads you can have on each Clienter plan. Free allows 30, Pro allows 300, and Ultra gives you unlimited active leads.',
+    metaDescription: 'How Clienter counts active leads, what happens when you reach your plan\'s lead limit, and how to free up slots without upgrading.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Leads', href: '/docs/leads' },
@@ -758,26 +761,21 @@ export const LEADS_DOCS: Record<string, DocPage> = {
         id: 'overview',
         heading: 'How Lead Limits Work',
         level: 2,
-        content: 'Clienter counts the number of active leads in your workspace to determine whether you can add more. Active leads are those in any pipeline stage that have not been archived or converted to a client. Archived and converted leads are free — they do not count toward your limit.'
+        content: 'Clienter counts the active leads in your workspace to decide whether you can add more. A lead is active while it sits in an open pipeline stage. Won, lost, converted, and trashed leads do not count toward your limit.'
       },
       {
         id: 'plan-breakdown',
         heading: 'Limits by Plan',
         level: 2,
-        content: 'Each plan comes with a different active lead allowance to match the scale of your business.',
-        steps: [
-          'Free plan — up to 30 active leads',
-          'Pro plan (₹399/month) — up to 300 active leads',
-          'Ultra plan (₹799/month) — unlimited active leads'
-        ],
-        callout: { type: 'info', text: 'These are active lead limits. There is no cap on the total number of archived or converted leads stored in your account.' }
+        content: 'Pro includes more active leads than Free, and Ultra has no cap. See the pricing page for the current limits on each plan.',
+        callout: { type: 'info', text: 'These limits cover active leads only. Won, lost, and converted leads stay in your account without counting.' }
       },
       {
         id: 'hitting-limit',
         heading: 'What Happens When You Hit the Limit',
         level: 2,
-        content: 'When you reach your plan\'s active lead cap, Clienter prevents you from adding new leads manually or via import. Automatic lead capture (Ultra only) also pauses. You will see a clear notification explaining the limit and your options.',
-        callout: { type: 'warning', text: 'If you are close to your limit and have lead source integrations running, incoming leads may be queued until you free up space or upgrade.' }
+        content: 'When you reach your plan\'s active lead cap, Clienter prevents you from adding new active leads. You will see a message explaining the limit and your options.',
+        callout: { type: 'warning', text: 'If you have lead integrations running at your limit, incoming leads are held in the integration log instead of being added to your board. You can retry them after you free up space or upgrade.' }
       },
       {
         id: 'freeing-space',
@@ -785,8 +783,8 @@ export const LEADS_DOCS: Record<string, DocPage> = {
         level: 2,
         content: 'You have several ways to make room without upgrading.',
         steps: [
-          'Convert won leads to clients — they move out of active count.',
-          'Archive cold or lost leads — they stop counting toward your limit.',
+          'Convert won leads to clients. They stop counting as active.',
+          'Move cold leads to a Lost stage. They stop counting toward your limit.',
           'Delete leads that were created by mistake or are no longer relevant.'
         ]
       },
@@ -794,18 +792,17 @@ export const LEADS_DOCS: Record<string, DocPage> = {
         id: 'upgrading',
         heading: 'Upgrading Your Plan',
         level: 2,
-        content: 'If you regularly hit your lead cap, upgrading is the easiest solution. Go to Settings > Billing in the Clienter dashboard or visit app.clienter.co.in to compare plans and upgrade instantly. Your new limit takes effect immediately and any queued leads are imported automatically.',
-        callout: { type: 'tip', text: 'Pro at ₹399/month gives you 10x the leads of the Free plan — the best value for growing agencies.' }
+        content: 'If you regularly hit your lead cap, upgrading is the easiest solution. Go to Settings > Billing in the Clienter dashboard or visit app.clienter.co.in to compare plans and upgrade instantly. Your new limit takes effect immediately.'
       },
       {
         id: 'downgrading',
         heading: 'What Happens If You Downgrade',
         level: 3,
-        content: 'If you downgrade to a lower plan, your existing leads are preserved — Clienter never deletes data. However, you will not be able to add new active leads until your count falls below the new plan\'s limit through archiving, converting, or deleting.'
+        content: 'Your existing leads are never deleted. You keep full editing for 7 days after your paid plan ends. After that, leads above the Free limit become read-only until you upgrade again or bring the count down by closing, converting, or deleting leads.'
       }
     ],
     faqs: [
-      { q: 'Do converted clients count as leads?', a: 'No. Once a lead is converted to a client, it is archived from the leads module and no longer counts toward your active lead limit.' },
+      { q: 'Do converted clients count as leads?', a: 'No. Once a lead is converted to a client, it no longer counts toward your active lead limit.' },
       { q: 'Do team members affect lead limits?', a: 'No. Lead limits are per workspace, not per user. All team members share the same pool of active leads.' },
       { q: 'Can I buy extra lead slots without upgrading?', a: 'Currently, lead limits are tied to your plan tier. There is no option to purchase additional slots a la carte.' }
     ],

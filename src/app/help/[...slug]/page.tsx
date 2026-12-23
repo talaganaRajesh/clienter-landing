@@ -9,6 +9,7 @@ import { getHelpArticle, buildSearchIndex, stripDocsBrandTail } from '@/lib/docs
 import { getAllHelpSlugs, getHelpCategoryForSlug } from '@/lib/docs/sections'
 import { Breadcrumbs } from '@/components/docs/Breadcrumbs'
 import { Callout } from '@/components/docs/Callout'
+import { InlineText } from '@/components/docs/InlineText'
 import { StepList } from '@/components/docs/StepList'
 import { RelatedArticles } from '@/components/docs/RelatedArticles'
 import { ArticleFeedback } from '@/components/docs/ArticleFeedback'
@@ -39,9 +40,13 @@ export default function HelpArticlePage({ params }: { params: { slug: string[] }
 
   const searchItems = buildSearchIndex()
   const category = getHelpCategoryForSlug(slug)
-  const crumbsData = article.breadcrumbs.map((b) => ({ name: b.label, path: b.href }))
+  // The category crumb is a section of /help (/help#billing), not a page of its
+  // own, so it is shown to readers but left out of the BreadcrumbList.
+  const crumbsData = article.breadcrumbs
+    .filter((b) => !b.href.includes('#'))
+    .map((b) => ({ name: b.label, path: b.href }))
 
-  const faqData = [{ q: article.title, a: article.answer }]
+  const faqData = [{ q: article.title, a: article.answer.replaceAll('**', '') }]
 
   return (
     <PageShell>
@@ -63,7 +68,7 @@ export default function HelpArticlePage({ params }: { params: { slug: string[] }
 
             <div className="mt-6 rounded-xl border border-lp-line bg-lp-tint p-5">
               <p className="text-sm font-medium text-lp-ink leading-relaxed">
-                {article.answer}
+                <InlineText>{article.answer}</InlineText>
               </p>
             </div>
 
@@ -88,10 +93,12 @@ export default function HelpArticlePage({ params }: { params: { slug: string[] }
                     {section.heading}
                   </Tag>
                   <div className="mt-3 text-lp-copy leading-relaxed whitespace-pre-line">
-                    {section.content}
+                    <InlineText>{section.content}</InlineText>
                   </div>
                   {section.callout && (
-                    <Callout type={section.callout.type}>{section.callout.text}</Callout>
+                    <Callout type={section.callout.type}>
+                      <InlineText>{section.callout.text}</InlineText>
+                    </Callout>
                   )}
                   {section.steps && <StepList steps={section.steps} />}
                 </section>
@@ -114,7 +121,7 @@ export default function HelpArticlePage({ params }: { params: { slug: string[] }
                   .filter((s) => s !== slug)
                   .slice(0, 5)
                   .map((s) => ({
-                    title: s.split('/').pop()!.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()),
+                    title: getHelpArticle(s)?.title ?? s,
                     href: `/help/${s}`,
                   }))}
               />

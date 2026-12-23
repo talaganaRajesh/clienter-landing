@@ -5,25 +5,25 @@ export const CLIENTER_VS_FRESHBOOKS: ComparePageConfig = {
   path: '/compare/clienter-vs-freshbooks',
   competitor: 'FreshBooks',
   competitorCategory: 'invoicing & accounting for small businesses',
-  metaTitle: 'Clienter vs FreshBooks for Freelancers (2026)',
+  metaTitle: 'Clienter vs FreshBooks for Freelancers',
   metaDescription:
-    'Clienter vs FreshBooks compared — all-in-one client management vs invoicing-first accounting. See which fits Indian freelancers and agencies best.',
+    'Clienter vs FreshBooks: client management with invoicing built in, or invoicing-first accounting? See which one fits a freelancer or small agency.',
   keywords: ['clienter vs freshbooks', 'freshbooks alternative', 'freshbooks vs clienter'],
   ogTitle: 'Clienter vs FreshBooks — the honest comparison',
   ogDescription:
-    'All-in-one client management with GST invoicing vs invoicing-first accounting. A fair Clienter vs FreshBooks breakdown.',
+    'All-in-one client management with invoicing vs invoicing-first accounting. A fair Clienter vs FreshBooks breakdown.',
   breadcrumbLabel: 'Clienter vs FreshBooks',
   eyebrow: 'Clienter vs FreshBooks',
   h1: 'Clienter vs FreshBooks: the honest',
   h1Highlight: 'comparison',
   subheading:
-    'FreshBooks is beloved for simple invoicing and light accounting. Clienter wraps GST invoicing inside a full client-and-project workspace. Here’s which one fits how you work.',
+    'FreshBooks is beloved for simple invoicing and light accounting. Clienter wraps invoicing inside a full client-and-project workspace. Here’s which one fits how you work.',
   intro: {
     heading: 'Invoicing-first vs client-first',
     body: [
       'FreshBooks built its reputation on making invoicing and small-business accounting genuinely pleasant — clean invoices, expense tracking, time tracking, and reports that a non-accountant can understand. For a freelancer whose main need is “bill clients and track the money,” it’s a polished, well-loved option.',
-      'Clienter starts from the client, not the invoice. You get a lead pipeline, one profile per client, project boards, and a client portal — with GST-compliant invoicing and payment tracking built in. The invoice is one part of a bigger workflow rather than the whole product.',
-      'For Indian users there’s also the practical matter of GST-native invoicing and rupee pricing, which Clienter is built around. This comparison is really about whether you want a finance-first tool or a client-operations tool that also invoices.',
+      'Clienter starts from the client, not the invoice. You get a lead pipeline, one profile per client, project boards, and a client portal — with invoicing and payment tracking built in. The invoice is one part of a bigger workflow rather than the whole product.',
+      'If you bill in India, there’s also the practical matter of GST-compliant invoices and INR billing, which Clienter has built in. This comparison is really about whether you want a finance-first tool or a client-operations tool that also invoices.',
     ],
   },
   tableHeading: 'Clienter vs FreshBooks at a glance',
@@ -31,7 +31,7 @@ export const CLIENTER_VS_FRESHBOOKS: ComparePageConfig = {
     { feature: 'Primary job', clienter: 'Clients, projects & invoicing', other: 'Invoicing & light accounting' },
     { feature: 'Client management / CRM', clienter: 'Yes — profiles & lead pipeline', other: 'Basic client records' },
     { feature: 'Project management', clienter: 'Yes — boards, tasks, budgets', other: 'Light projects' },
-    { feature: 'GST-compliant invoicing', clienter: 'Yes, India-first', other: 'Invoicing, less India/GST-specific' },
+    { feature: 'GST-compliant invoicing', clienter: 'Yes', other: 'Invoicing, less India/GST-specific' },
     { feature: 'Accounting reports', clienter: 'Profit view (not full books)', other: 'Stronger accounting reports' },
     { feature: 'Client portal', clienter: 'Yes (1 client on Free, all on Pro & Ultra)', other: 'Client-facing invoices' },
     { feature: 'Verified reviews', clienter: 'Yes', other: 'No' },
@@ -39,10 +39,10 @@ export const CLIENTER_VS_FRESHBOOKS: ComparePageConfig = {
   ],
   clienterPros: [
     'Clients, projects, invoicing, and a portal in one place',
-    'GST-compliant invoicing and rupee pricing',
+    'Invoices in 38 currencies, GST-compliant for India',
     'A genuinely usable free plan',
     'Lead pipeline and verified reviews included',
-    'Built for the Indian freelance workflow',
+    'Built around client projects, not only the books',
   ],
   clienterCons: [
     'Not a full accounting tool — lighter reports than FreshBooks',
@@ -62,10 +62,10 @@ export const CLIENTER_VS_FRESHBOOKS: ComparePageConfig = {
     'Finance-first, not client-operations-first',
   ],
   pricing: {
-    heading: 'Pricing: USD accounting vs rupee all-in-one',
+    heading: 'Pricing: accounting tiers vs a flat workspace',
     body: [
-      'FreshBooks is a paid, USD-priced product with tiers based on the number of billable clients. For an Indian freelancer, that converts to a meaningful monthly cost with no free tier to grow into.',
-      'Clienter starts free forever (up to 3 clients and 5 projects), with Pro at $19/month (₹399 in India) and Ultra at $39/month (₹799 in India). If you need heavier accounting, you can keep a dedicated accounting tool alongside Clienter — but for client management plus GST invoicing, Clienter covers it in one affordable plan.',
+      'FreshBooks is a paid, USD-priced product with tiers based on the number of billable clients. There is no free tier to grow into.',
+      'Clienter starts free forever, with Pro at $19/month (₹399 in India) and Ultra at $39/month (₹799 in India). If you need heavier accounting, you can keep a dedicated accounting tool alongside Clienter — but for client management plus invoicing, Clienter covers it in one affordable plan.',
     ],
   },
   chooseClienter: {
@@ -75,7 +75,7 @@ export const CLIENTER_VS_FRESHBOOKS: ComparePageConfig = {
       'Need GST-compliant invoices for India, or to invoice in another currency',
       'Want a client portal and lead pipeline included',
       'Prefer to start on a free plan',
-      'Run client-services work in India',
+      'Build or maintain websites and software for clients',
     ],
   },
   chooseOther: {
@@ -98,15 +98,15 @@ export const CLIENTER_VS_FRESHBOOKS: ComparePageConfig = {
   faqs: [
     {
       q: 'Is Clienter a good FreshBooks alternative?',
-      a: 'For Indian freelancers and agencies, yes — Clienter covers invoicing plus the client management, projects, and portal that FreshBooks leaves out, with GST-compliant invoices and rupee pricing. If your only need is finance-first accounting, a dedicated accounting tool may suit you better.',
+      a: 'For freelancers and agencies doing client work, yes — Clienter covers invoicing plus the client management, projects, and portal that FreshBooks leaves out. If your only need is finance-first accounting, a dedicated accounting tool may suit you better.',
     },
     {
       q: 'Does Clienter do GST invoices better than FreshBooks?',
-      a: 'Clienter is built India-first, so GST-compliant invoicing (GSTIN, CGST/SGST/IGST) is native. FreshBooks handles invoicing well but isn’t designed specifically around Indian GST, which is a meaningful difference for Indian users.',
+      a: 'Clienter has GST-compliant invoicing built in, with your GSTIN and the CGST/SGST split. FreshBooks handles invoicing well but isn’t designed specifically around Indian GST, which is a meaningful difference if you bill in India.',
     },
     {
       q: 'Which is cheaper?',
-      a: 'Clienter has a free plan and paid plans from $19/month (₹399 in India); FreshBooks is paid and USD-priced with no free tier. For an all-in-one client-and-invoicing setup, Clienter is usually the more affordable path for Indian freelancers.',
+      a: 'Clienter has a free plan and paid plans from $19/month (₹399 in India); FreshBooks is paid and USD-priced with no free tier. For an all-in-one client-and-invoicing setup, Clienter is usually the more affordable path.',
     },
     {
       q: 'Can Clienter track expenses like FreshBooks?',
@@ -117,7 +117,8 @@ export const CLIENTER_VS_FRESHBOOKS: ComparePageConfig = {
     { href: '/compare/clienter-vs-quickbooks', label: 'Clienter vs QuickBooks', desc: 'Compared with accounting software.' },
     { href: '/compare/clienter-vs-zoho-books', label: 'Clienter vs Zoho Books', desc: 'Compared with an India-first accounting tool.' },
     { href: '/features/invoicing', label: 'Invoicing', desc: 'How GST invoicing works in Clienter.' },
-    { href: '/tools/invoice-generator', label: 'Free invoice generator', desc: 'Make an invoice in seconds.' },
+    { href: '/invoice', label: 'Free invoice generator', desc: 'Make an invoice in seconds.' },
+    { href: '/compare/clienter-vs-harvest', label: 'Billing from time entries? See Harvest', desc: 'Time tracking next to client management.' },
   ],
   ctaTitle: 'Get invoicing plus everything around it',
   ctaSubtitle: 'Start Clienter free and run clients, projects, and invoices in one place.',

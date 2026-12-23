@@ -14,17 +14,17 @@ export const WEB_DEVELOPERS: AudiencePageConfig = {
   audience: 'Web developers',
   metaTitle: 'CRM for Freelance Web Developers, Clients & Invoices',
   metaDescription:
-    'A CRM for freelance web developers: keep clients, projects, feedback, and GST invoices in one place so scope creep stops and you get paid. Start free today.',
+    'A CRM for freelance web developers: keep clients, projects, feedback and invoices in one place, so scope creep stops and you get paid. Start free today.',
   keywords: [
     'CRM for freelance web developers',
     'freelance web developer client management',
     'web developer project management',
     'invoicing for web developers',
-    'web developer CRM India',
+    'web developer CRM',
   ],
-  ogTitle: 'CRM for Freelance Web Developers — Clienter',
+  ogTitle: 'CRM for freelance web developers',
   ogDescription:
-    'Clients, build stages, revision rounds, and GST invoices in one workspace built for freelance web developers. Start free.',
+    'Clients, build stages, revision rounds, and invoices in one workspace built for freelance web developers. Start free.',
   breadcrumbLabel: 'For Web Developers',
   eyebrow: 'For web developers',
   h1: 'A CRM for freelance web developers, from first brief to final',
@@ -36,7 +36,7 @@ export const WEB_DEVELOPERS: AudiencePageConfig = {
     body: [
       'Freelance web development is never just the development. For every hour in your editor there’s another spent scoping the job, sending staging links, collecting feedback, quoting the ‘small extra’, raising an invoice, and reminding a client that the site is ready the moment they clear the balance. A CRM for freelance web developers exists to hold all of that — the client relationship and the money around the code — so it stops living in your inbox, your WhatsApp, and your head.',
       'Most developers cobble this together: a Trello board for one client, a Google Doc of scope for another, a Word invoice template, and a mental note about who still owes what. It works until you’re running four builds at once and a client asks ‘did we agree that change was included?’ — and you have no single place to check. Clienter replaces the scattered stack with one workspace where every client profile, project board, proposal, and invoice is connected.',
-      'It’s built for how Indian devs actually get paid, too — GST-compliant invoices in rupees, payment tracking that matches UPI and bank transfers, and pricing that fits a freelance income instead of an enterprise procurement team. Whether you build in WordPress, Webflow, or a custom stack, the admin around the work is the same — and this is where it goes.',
+      'It fits how freelance devs actually get paid, too: invoices in 38 currencies (GST-compliant for India), payments recorded however they arrive, and pricing that fits a freelance income instead of an enterprise procurement team. Whether you build in WordPress, Webflow, or a custom stack, the admin around the work is the same — and this is where it goes.',
     ],
   },
   pains: {
@@ -83,7 +83,7 @@ export const WEB_DEVELOPERS: AudiencePageConfig = {
       },
       {
         title: '4. Bill milestones and retainers',
-        desc: 'Raise a GST invoice for the deposit, the balance on launch, and a recurring one for hosting or maintenance. Payment status sits next to the project so you know before you hand over credentials.',
+        desc: 'Raise an invoice for the deposit, the balance on launch, and a recurring one for hosting or maintenance. Payment status sits next to the project so you know before you hand over credentials.',
       },
       {
         title: '5. Turn launch into the next lead',
@@ -98,7 +98,7 @@ export const WEB_DEVELOPERS: AudiencePageConfig = {
       { icon: Users, title: 'Client profiles', desc: 'Every client’s brief, contacts, files, and full history in one tidy profile.' },
       { icon: FolderKanban, title: 'Project boards', desc: 'Kanban boards with deadlines and budgets to track each build from discovery to launch.' },
       { icon: FileSignature, title: 'Proposals & scope', desc: 'E-signed proposals that pin down what’s included — your defence against scope creep.' },
-      { icon: ReceiptText, title: 'GST invoices', desc: 'Deposit, balance, and recurring invoices in rupees with GST, exported as clean PDFs.' },
+      { icon: ReceiptText, title: 'Invoices', desc: 'Deposit, balance, and recurring invoices in your client’s currency, exported as clean PDFs.' },
       { icon: Repeat, title: 'Retainers', desc: 'Recurring projects for hosting, maintenance, and care plans so nothing is billed late.' },
       { icon: Wallet, title: 'Payments & profit', desc: 'See what’s paid, what’s outstanding, and your real profit per project at a glance.' },
     ],
@@ -116,7 +116,7 @@ export const WEB_DEVELOPERS: AudiencePageConfig = {
     calm: [
       'Scope e-signed up front and easy to point back to',
       'Feedback and tasks attached to the right project',
-      'Outstanding balances tracked with automatic reminders',
+      'Outstanding balances tracked, with automatic reminders on Pro and Ultra',
       'Recurring retainers invoiced on schedule, every time',
       'Every build on one board, from discovery to launch',
     ],
@@ -124,15 +124,15 @@ export const WEB_DEVELOPERS: AudiencePageConfig = {
   pricing: {
     heading: 'Priced for a solo dev, not a procurement team',
     body: [
-      'Clienter’s Free plan runs your first builds properly — up to 3 clients and 5 projects, the full lead pipeline, proposals, GST invoicing, and meetings, free forever with no card required. For a developer taking on their first few paying clients, it replaces the spreadsheet without costing a rupee.',
-      'When you’re juggling more work, Pro is $19/month (₹399 in India) — up to 20 clients, 40 projects, and 5 team members) and opens the branded client portal to every client — handy when you bring in a designer or a second dev. Ultra at $39/month (₹799 in India) removes the limits entirely for a growing studio. No per-seat pricing, no annual lock-in.',
+      'Clienter’s Free plan runs your first builds properly: the lead pipeline, proposals, project boards, invoicing, and meetings, free forever with no card required. For a developer taking on their first few paying clients, it replaces the spreadsheet at no cost.',
+      'When you’re juggling more work, Pro is $19/month (₹399 in India) with higher limits and the branded client portal for every client, which is handy when you bring in a designer or a second dev. Ultra at $39/month (₹799 in India) makes clients, projects and team members unlimited for a growing studio. No per-seat pricing, no annual lock-in.',
     ],
   },
   faqHeading: 'Web developer FAQs',
   faqs: [
     {
       q: 'What is the best CRM for freelance web developers?',
-      a: 'The best CRM for freelance web developers does more than store contacts — it ties each client to their project board, proposal, invoices, and payment status so nothing about a build lives in a separate app. Clienter combines client management, project boards, e-signed proposals, and GST invoicing in one workspace, starting free with Pro at $19/month (₹399 in India).',
+      a: 'The best CRM for freelance web developers does more than store contacts — it ties each client to their project board, proposal, invoices, and payment status so nothing about a build lives in a separate app. Clienter combines client management, project boards, e-signed proposals, and invoicing in one workspace, starting free with Pro at $19/month (₹399 in India).',
     },
     {
       q: 'How do I stop scope creep on web projects?',
@@ -149,9 +149,12 @@ export const WEB_DEVELOPERS: AudiencePageConfig = {
   ],
   related: [
     { href: '/features/project-management', label: 'Project Management', desc: 'Kanban boards, deadlines, and budgets for every build.' },
-    { href: '/features/invoicing', label: 'Invoicing', desc: 'GST invoices, quotations, and payment tracking.' },
+    { href: '/features/invoicing', label: 'Invoicing', desc: 'Invoices, quotations, and payment tracking.' },
     { href: '/crm-for-freelancers', label: 'CRM for Freelancers', desc: 'The lead-and-client pipeline, explained in depth.' },
-    { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from ₹399/month.' },
+    { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from $19/month (₹399 in India).' },
+    { href: '/crm-for-web-development-agency', label: 'CRM for a growing dev agency', desc: 'For when it is no longer only you.' },
+    { href: '/for/wordpress-developers', label: 'Building mostly on WordPress?', desc: 'Builds and care plans side by side.' },
+    { href: '/for/shopify-developers', label: 'Building Shopify stores?', desc: 'Theme work, launches and store retainers.' },
   ],
   ctaTitle: 'Build the sites, not the spreadsheets',
   ctaSubtitle: 'Create your free account and bring every client, project, and invoice into one place today.',

@@ -36,7 +36,7 @@ export const CLIENTER_VS_BONSAI: ComparePageConfig = {
     heading: 'Two all-in-one suites, priced on opposite principles',
     body: [
       'Bonsai is one of the most polished all-in-one suites built for freelancers. Proposals, contracts with e-signature, invoicing, a client CRM, projects and tasks, time tracking, and bookkeeping and tax tooling, all in one well-designed workspace. The template library is genuinely excellent and there are years of refinement behind it. For a solo freelancer it is one of the strongest options on the market.',
-      'Clienter covers the same lifecycle — lead pipeline, AI-assisted quotations, e-signed contracts, projects with boards and budgets, a branded client portal, invoices in about 30 currencies with payment tracking — and then adds the parts a small agency needs that a solo tool does not: teammate logins with permissions, per-project assignments, team payouts and payroll, and a cash forecast.',
+      'Clienter covers the same lifecycle — lead pipeline, AI-assisted quotations, e-signed contracts, projects with boards and budgets, a branded client portal, invoices in 38 currencies with payment tracking — and then adds the parts a small agency needs that a solo tool does not: teammate logins with permissions, per-project assignments, team payouts and payroll, and a cash forecast.',
       'The difference that matters most is structural, not featural. Bonsai bills per user: the price on its pricing page is per seat, per month. Clienter bills per workspace: Pro includes five team members for one flat $19 a month, and Ultra is unlimited. With one person, Bonsai Basic is cheaper than Clienter Pro. With four, it is not close. Work out which of those you are before comparing anything else.',
     ],
   },
@@ -62,9 +62,9 @@ export const CLIENTER_VS_BONSAI: ComparePageConfig = {
   ],
   clienterPros: [
     'One flat price for the workspace — five team members on Pro, unlimited on Ultra',
-    'Invoices in about 30 currencies with a different currency per client, plus GST-compliant invoices for India',
+    'Invoices in 38 currencies with a different currency per client, plus GST-compliant invoices for India',
     'Leads, projects, invoicing, payments, and a client portal in one workspace',
-    'Free-forever plan (3 clients, 5 projects) — start without a credit card',
+    'Free-forever plan — start without a credit card',
     'Branded client portal (every client on Pro & Ultra) to look established to clients',
     'Team payouts and payroll in the same place you invoice clients',
   ],
@@ -91,7 +91,7 @@ export const CLIENTER_VS_BONSAI: ComparePageConfig = {
     heading: 'Pricing: per user vs per workspace',
     body: [
       'Bonsai’s own pricing page and its FAQ structured data, read on 4 October 2026, listed four tiers billed per user, per month: Basic $15, Essentials $25, Premium $39 and Elite $59, with lower rates when billed annually ($9, $19, $29 and $49). There is a 7-day free trial and no free-forever plan. The page is linked below — check it, because plans move.',
-      'Clienter is $19 a month for Pro and $39 for Ultra, billed in USD through PayPal, or ₹399 and ₹799 in INR through Razorpay if you are in India. Free is free forever with the whole product in it, for up to 3 clients and 5 projects. The number that matters: Pro includes five team members at that one price, and Ultra is unlimited, so adding a designer or a second developer does not change your bill.',
+      'Clienter is $19 a month for Pro and $39 for Ultra, billed in USD through PayPal, or ₹399 and ₹799 in INR through Razorpay if you are in India. Free is free forever with the core tools in it. Paid plans raise the limits and add automation. The number that matters: Pro includes five team members at that one price, and Ultra is unlimited, so adding a designer or a second developer does not change your bill.',
       'Work the sums for your own headcount. One person on Bonsai Basic is $15 against Clienter Pro at $19 — Bonsai wins. Three people who need proposals and invoicing are $75 a month on Essentials against $19 on Clienter Pro. At five, it is $125 against $19. That is the whole pricing argument, and it is arithmetic rather than opinion.',
       'What Bonsai’s price buys that Clienter’s does not: time tracking, a bookkeeping module and tax tooling, and a much larger template library. If you are solo and those matter to you, the per-user price is not a problem — you are the one user.',
     ],
@@ -102,7 +102,7 @@ export const CLIENTER_VS_BONSAI: ComparePageConfig = {
       'Have anyone else working with you, now or soon — the flat price is the whole argument',
       'Need team assignments, payouts or payroll alongside client invoicing',
       'Invoice in several currencies, or need GST-compliant invoices for India',
-      'Want to try the whole product free, indefinitely, before paying anything',
+      'Want to use the core tools free, indefinitely, before paying anything',
       'Want a branded client portal, on your own domain if you are on Ultra',
     ],
   },
@@ -120,7 +120,7 @@ export const CLIENTER_VS_BONSAI: ComparePageConfig = {
     heading: 'Moving from Bonsai to Clienter',
     body: [
       'Switching from Bonsai to Clienter is mostly a copy-over, not a project. Export your clients, projects, and invoices from Bonsai (CSV and PDF), then recreate your active clients and open projects in Clienter and rebuild your go-to proposal and invoice as reusable templates once. Most freelancers only carry a manageable set of active relationships at a time, so this is usually an afternoon of setup.',
-      'Two things to plan for honestly. If you rely on Bonsai’s time tracking, Clienter does not replace it — you will need a separate tracker. And if you use its bookkeeping or tax features, those have no equivalent here; Clienter runs the client side of the business, not your ledgers. What you gain is the flat price, the free plan, invoicing in about 30 currencies, and the team and payout features Bonsai does not list.',
+      'Two things to plan for honestly. If you rely on Bonsai’s time tracking, Clienter does not replace it — you will need a separate tracker. And if you use its bookkeeping or tax features, those have no equivalent here; Clienter runs the client side of the business, not your ledgers. What you gain is the flat price, the free plan, invoicing in 38 currencies, and the team and payout features Bonsai does not list.',
       'You can export your Clienter data whenever you want, so trying it costs only the setup time.',
     ],
   },

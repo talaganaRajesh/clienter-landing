@@ -85,7 +85,7 @@ export const HONEYBOOK_ALTERNATIVE: AlternativePageConfig = {
     heading: 'Priced in rupees, ready for GST',
     body: [
       'This is the honest heart of the comparison. HoneyBook is a paid, USD-priced product; for an Indian creative that converts to a meaningful monthly cost, with no free tier to grow into and no GST invoicing when you need to bill a client properly.',
-      'Clienter starts free forever — up to 3 clients and 5 projects, with the full pipeline, proposals, GST invoicing, and meetings included. Pro is $19/month (₹399 in India) and adds the branded client portal for every client and higher limits, while Ultra at $39/month (₹799 in India) removes limits entirely. Your data exports anytime, so moving in — or back out — is never a trap.',
+      'Clienter starts free forever, with the full pipeline, proposals, GST invoicing, and meetings included. Pro is $19/month (₹399 in India) and adds the branded client portal for every client and higher limits, and Ultra at $39/month (₹799 in India) makes clients, projects and team members unlimited. Your data exports anytime, so moving in — or back out — is never a trap.',
     ],
   },
   faqHeading: 'HoneyBook alternative FAQs',
@@ -108,6 +108,7 @@ export const HONEYBOOK_ALTERNATIVE: AlternativePageConfig = {
     },
   ],
   related: [
+    { href: '/alternatives/honeybook-alternatives', label: 'Outside India? Compare 5 HoneyBook alternatives', desc: 'Five tools with prices from their own pages.' },
     { href: '/alternatives/dubsado-alternative', label: 'Dubsado alternative', desc: 'Another creative-suite alternative for India.' },
     { href: '/alternatives/bonsai-alternative', label: 'Bonsai alternative', desc: 'A rupee-priced take on the all-in-one freelancer tool.' },
     { href: '/for/freelancers', label: 'For Freelancers', desc: 'How Clienter fits a creative freelance business.' },

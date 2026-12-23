@@ -12,17 +12,17 @@ export const FREELANCERS: AudiencePageConfig = {
   slug: 'freelancers',
   path: '/for/freelancers',
   audience: 'Freelancers',
-  metaTitle: 'Freelance Business Management Software (Free to Start)',
+  metaTitle: 'Freelancer Software for Websites & Client Work',
   metaDescription:
-    'Run your whole freelance business in one place — clients, projects, invoices, and payments. Freelance business management software built for India. Start free.',
+    'Run your freelance web or software work in one place: leads, proposals, project boards, invoices, payment tracking and a client portal. Start free.',
   keywords: [
     'freelance business management software',
     'software for freelancers',
     'all-in-one freelancer software',
     'how to manage clients as a freelancer',
-    'freelance software India',
+    'software for freelance web developers',
   ],
-  ogTitle: 'Freelance Business Management Software — Clienter',
+  ogTitle: 'Freelancer software for websites and client work',
   ogDescription:
     'Clients, projects, invoices, and payments in one calm workspace built for freelancers. Start free.',
   breadcrumbLabel: 'For Freelancers',
@@ -36,7 +36,7 @@ export const FREELANCERS: AudiencePageConfig = {
     body: [
       'When you go freelance, nobody warns you that you have just taken a second unpaid job: running the business around the work. Suddenly you are the salesperson chasing leads, the account manager keeping five clients happy, the accountant raising invoices and reconciling payments, and the operations person trying to remember what you promised whom. Most freelancers stitch this together with a notes app, a WhatsApp folder, an Excel invoice, and their own memory — and things slip.',
       'Freelance business management software replaces that scattered stack with one system. Instead of a spreadsheet for clients, a template for invoices, and your inbox for everything else, you get a single workspace where every client, project, invoice, and payment lives together and stays connected. Clienter is built for exactly this — the operating system for a one-person business that still needs to look and run like a real company.',
-      'It is built for the Indian freelance reality too: invoices in rupees with GST where you need it, payment tracking that matches how UPI and bank transfers actually arrive, and pricing that makes sense on a freelancer’s income rather than an enterprise budget.',
+      'It is made for freelancers who build and maintain websites and software. You can invoice in 38 currencies with your own tax rate, or GST-compliant in India, record payments however they arrive, and pay a price that makes sense on a freelancer’s income.',
     ],
   },
   pains: {
@@ -53,7 +53,7 @@ export const FREELANCERS: AudiencePageConfig = {
       },
       {
         title: 'Invoices rebuilt from scratch',
-        desc: 'Every month you copy last month’s Word invoice, change the numbers, fix the formatting, and hope you didn’t miss a GST detail.',
+        desc: 'Every month you copy last month’s Word invoice, change the numbers, fix the formatting, and hope you didn’t miss a tax detail.',
       },
       {
         title: 'No idea what you actually earned',
@@ -79,7 +79,7 @@ export const FREELANCERS: AudiencePageConfig = {
       },
       {
         title: '3. Quote, then invoice',
-        desc: 'Send a quotation before the work and a GST-ready invoice after — both reuse the client’s details, so there’s no re-typing.',
+        desc: 'Send a quotation before the work and an invoice after — both reuse the client’s details, so there’s no re-typing.',
       },
       {
         title: '4. Track the money',
@@ -97,7 +97,7 @@ export const FREELANCERS: AudiencePageConfig = {
     items: [
       { icon: Users, title: 'Client profiles', desc: 'One tidy profile per client with contacts, files, notes, and full history.' },
       { icon: KanbanSquare, title: 'Lead pipeline & projects', desc: 'A visual pipeline for leads and Kanban boards for the work you win.' },
-      { icon: FileText, title: 'GST-compliant invoices', desc: 'Branded invoices and quotations with one-click PDF export.' },
+      { icon: FileText, title: 'Invoices & quotations', desc: 'Branded, in 38 currencies, with one-click PDF export.' },
       { icon: Wallet, title: 'Payments & profit', desc: 'Track dues, expenses, and net profit without a spreadsheet.' },
       { icon: CalendarClock, title: 'Meetings & reminders', desc: 'Google Calendar sync, auto Meet links, and follow-up reminders.' },
       { icon: BadgeCheck, title: 'Verified reviews', desc: 'Turn finished projects into credible social proof automatically.' },
@@ -115,8 +115,8 @@ export const FREELANCERS: AudiencePageConfig = {
     ],
     calm: [
       'Every client in one profile with full history',
-      'GST-compliant invoices generated in under a minute',
-      'Dues tracked automatically with reminders',
+      'Branded invoices generated in under a minute',
+      'Dues tracked automatically, with invoice reminders on Pro and Ultra',
       'Live profit, paid, and outstanding on a dashboard',
       'A branded portal and reviews that look established',
     ],
@@ -124,15 +124,15 @@ export const FREELANCERS: AudiencePageConfig = {
   pricing: {
     heading: 'Priced for one person, not a sales team',
     body: [
-      'Clienter’s Free plan is genuinely usable for a solo freelancer just starting out — up to 3 clients and 5 projects, the full leads and CRM pipeline, invoicing, and meetings, free forever with no credit card. It’s enough to run your first clients properly instead of from a spreadsheet.',
-      'When you outgrow it, Pro is $19/month (₹399 in India) — up to 20 clients, 40 projects, and 5 team members) and opens the branded client portal to every client. Ultra at $39/month (₹799 in India) removes the limits entirely for when you’re busy enough to think about scaling into a small studio. No per-seat enterprise pricing, no annual lock-in.',
+      'Clienter’s Free plan is genuinely usable for a solo freelancer just starting out: the leads and CRM pipeline, projects, invoicing, and meetings, free forever with no credit card. It’s enough to run your first clients properly instead of from a spreadsheet.',
+      'When you outgrow it, Pro is $19/month (₹399 in India) with higher limits and the branded client portal for every client. Ultra at $39/month (₹799 in India) makes clients, projects and team members unlimited, for when you’re busy enough to think about scaling into a small studio. No per-seat enterprise pricing, no annual lock-in.',
     ],
   },
   faqHeading: 'Freelancer FAQs',
   faqs: [
     {
-      q: 'What is the best software for freelancers in India?',
-      a: 'The best software for an Indian freelancer handles the whole business, not just one slice — clients, projects, GST invoices, and payments in rupees, at a price that fits a freelance income. Clienter combines all of that in one workspace, starting free and with Pro at $19/month (₹399 in India).',
+      q: 'What is the best software for freelancers?',
+      a: 'The best software for a freelancer handles the whole business, not just one slice — clients, projects, invoices, and payments, at a price that fits a freelance income. Clienter combines all of that in one workspace, starting free and with Pro at $19/month (₹399 in India).',
     },
     {
       q: 'How do I manage clients as a freelancer?',
@@ -151,7 +151,7 @@ export const FREELANCERS: AudiencePageConfig = {
     { href: '/for/indian-freelancers', label: 'For Indian Freelancers', desc: 'GST, UPI, and the Indian freelance market in detail.' },
     { href: '/crm-for-freelancers', label: 'CRM for Freelancers', desc: 'The lead-and-client CRM side, in depth.' },
     { href: '/tools/freelance-rate-calculator', label: 'Freelance Rate Calculator', desc: 'Work out what to actually charge per hour.' },
-    { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from ₹399/month.' },
+    { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from $19/month (₹399 in India).' },
   ],
   ctaTitle: 'Run your freelance business without the chaos',
   ctaSubtitle: 'Create your free account and stop running your client work out of four different apps.',

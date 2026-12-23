@@ -20,9 +20,9 @@ export const SOFTWARE_AGENCIES: AudiencePageConfig = {
     'software development agency CRM',
     'agency operations software',
     'managing dev projects and clients',
-    'software agency CRM India',
+    'software agency CRM',
   ],
-  ogTitle: 'Software Agency Management Platform — Clienter',
+  ogTitle: 'Software agency management platform',
   ogDescription:
     'Unify your sales pipeline, dev projects, team allocation, and milestone billing in one operations platform built for software agencies. Start free.',
   breadcrumbLabel: 'For Software Agencies',
@@ -36,7 +36,7 @@ export const SOFTWARE_AGENCIES: AudiencePageConfig = {
     body: [
       'A software agency management platform has to hold everything that isn’t the code — the sales pipeline that feeds the team, the multi-month projects that run across sprints, the people allocated to each build, and the milestone billing that keeps cash flowing. Your engineers already have their tools for the work itself; what usually goes missing is the operations layer around it, where clients, projects, and money are supposed to stay connected but rarely do.',
       'Growing agencies feel this as friction: a deal closes in one tool, the project lives in another, resourcing is a spreadsheet someone updates on Fridays, and the client has no idea where things stand without pulling an engineer into a call. A proper software development agency CRM ties those threads together — every client account linked to its projects, its team, its proposals, and its invoices — so the answer to ‘where are we on this build?’ is one screen, not four.',
-      'Clienter is that layer, built for Indian software agencies — GST invoices and milestone billing in rupees, UPI and bank-transfer tracking, role-based access for your team, and a live profit view per project so you know which builds actually make money. It’s agency operations software that sits above your dev stack, not another board your engineers have to babysit.',
+      'Clienter is that layer for software agencies: milestone billing in each client’s currency, payment tracking, role-based access for your team, and a live profit view per project so you know which builds actually make money. It’s agency operations software that sits above your dev stack, not another board your engineers have to babysit.',
     ],
   },
   pains: {
@@ -83,7 +83,7 @@ export const SOFTWARE_AGENCIES: AudiencePageConfig = {
       },
       {
         title: '4. Bill milestones and retainers',
-        desc: 'Raise GST invoices as each milestone lands, and set up retainer projects for ongoing support or AMC, so revenue is tied to delivery instead of chased at random.',
+        desc: 'Raise invoices as each milestone lands, and set up retainer projects for ongoing support or AMC, so revenue is tied to delivery instead of chased at random.',
       },
       {
         title: '5. Give clients a portal, watch the profit',
@@ -99,7 +99,7 @@ export const SOFTWARE_AGENCIES: AudiencePageConfig = {
       { icon: FolderKanban, title: 'Sprint & project boards', desc: 'Boards with milestones, deadlines, and budgets to track long builds across sprints.' },
       { icon: Briefcase, title: 'Team & allocation', desc: 'Role-based access and assignments so you can see who’s on what across every account.' },
       { icon: LayoutDashboard, title: 'Client portal', desc: 'A branded portal that gives clients progress without handing over Jira access.' },
-      { icon: ReceiptText, title: 'Milestone invoicing', desc: 'GST invoices tied to milestones and retainers, with outstanding balances tracked.' },
+      { icon: ReceiptText, title: 'Milestone invoicing', desc: 'Invoices tied to milestones and retainers, with outstanding balances tracked.' },
       { icon: PieChart, title: 'Profit dashboard', desc: 'Live paid, outstanding, and net profit per project — see which builds actually pay.' },
     ],
   },
@@ -124,8 +124,8 @@ export const SOFTWARE_AGENCIES: AudiencePageConfig = {
   pricing: {
     heading: 'Operations software priced without per-seat pain',
     body: [
-      'Try it free while you validate the fit — the Free plan covers up to 3 clients and 5 projects with the full CRM pipeline, proposals, invoicing, and meetings, free forever and no card required.',
-      'For a working agency, Pro at $19/month (₹399 in India) covers up to 20 clients, 40 projects, and 5 team members with the branded client portal for every client, while Ultra at $39/month (₹799 in India) removes every limit — unlimited clients, projects, and team members — for agencies running many builds at once. Because there’s no per-seat enterprise pricing and no annual lock-in, growing the dev team never means a jump in software cost or a renegotiated contract.',
+      'Try it free while you validate the fit. The Free plan has the CRM pipeline, proposals, project boards, invoicing, and meetings, free forever and no card required.',
+      'For a working agency, Pro at $19/month (₹399 in India) has higher limits and the branded client portal for every client, while Ultra at $39/month (₹799 in India) gives you unlimited clients, projects, and team members for running many builds at once. There’s no per-seat enterprise pricing and no annual lock-in.',
     ],
   },
   faqHeading: 'Software agency FAQs',
@@ -140,7 +140,7 @@ export const SOFTWARE_AGENCIES: AudiencePageConfig = {
     },
     {
       q: 'How does milestone billing work for long software projects?',
-      a: 'Set milestones on the project and raise a GST invoice as each one is delivered, so revenue tracks the work instead of landing in one lump at the end. Outstanding balances sit next to the project, and you can add retainer projects for ongoing support or AMC that need recurring invoices.',
+      a: 'Set milestones on the project and raise an invoice as each one is delivered, so revenue tracks the work instead of landing in one lump at the end. Outstanding balances sit next to the project, and you can add retainer projects for ongoing support or AMC that need recurring invoices.',
     },
     {
       q: 'Can clients see project progress without technical tools?',
@@ -152,6 +152,10 @@ export const SOFTWARE_AGENCIES: AudiencePageConfig = {
     { href: '/features/crm-lead-pipeline', label: 'CRM & Lead Pipeline', desc: 'Keep deals flowing while the team delivers.' },
     { href: '/business-management-software', label: 'Business Management Software', desc: 'The all-in-one operations view, in depth.' },
     { href: '/for/web-design-agencies', label: 'For Web Design Agencies', desc: 'The same platform, tuned for design studios.' },
+    { href: '/crm-for-web-development-agency', label: 'CRM for web development agencies', desc: 'The lead-to-launch view for web builds.' },
+    { href: '/client-management-software', label: 'Client management software for your studio', desc: 'One record per client, from quote to support.' },
+    { href: '/for/agencies', label: 'Run the whole agency, not only the builds', desc: 'Pipeline, team, billing and clients together.' },
+    { href: '/compare/clienter-vs-linear', label: 'Already tracking issues in Linear?', desc: 'Where each tool fits.' },
   ],
   ctaTitle: 'Run the agency, not the tool sprawl',
   ctaSubtitle: 'Create your free account and bring sales, delivery, team, and billing into one platform today.',

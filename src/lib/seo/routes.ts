@@ -26,13 +26,83 @@ export type RouteEntry = {
 }
 
 /**
- * Deterministic last-modified date for pages that do not carry their own (blog
+ * Deterministic last-modified dates for pages that do not carry their own (blog
  * posts do). Avoids `new Date()`, which would stamp every page as changed on
- * every deploy and teach crawlers to ignore the field. Bump this by hand when a
- * content pass genuinely touches the site: 2026-10-04 is the global-positioning
- * and metadata overhaul (see docs/seo-changelog.md).
+ * every deploy and teach crawlers to ignore the field.
+ *
+ * Google only trusts lastmod when it matches real content changes. After a
+ * content pass: set CONTENT_PASS to its date and list what it changed below.
+ * Everything else keeps DEFAULT_LAST_MODIFIED. Design-only passes do not count.
+ * Current pass: the 22 Dec 2026 SEO audit (see docs/seo-changelog.md).
  */
 export const DEFAULT_LAST_MODIFIED = '2026-11-22'
+const CONTENT_PASS = '2026-12-22'
+
+/** Sections where the pass changed nearly every page. */
+const REVISED_SECTION = /^\/(features|for|compare|alternatives|docs|help)\//
+/** Pages inside those sections whose text did not change. */
+const NOT_REVISED = new Set<string>([
+  '/alternatives/quickbooks-alternative-india',
+  '/compare/clienter-vs-quickbooks',
+  '/docs/dashboard',
+  '/docs/dashboard/announcements',
+  '/docs/dashboard/setup-checklist',
+  '/docs/invoicing/editing',
+  '/docs/partner-program/how-it-works',
+  '/docs/portal/login',
+  '/docs/settings',
+  '/docs/settings/bank-details',
+  '/docs/settings/branding',
+  '/docs/settings/currency',
+  '/docs/settings/dark-mode',
+  '/docs/settings/files-vault',
+  '/docs/settings/timezone',
+  '/features/google-calendar-integration',
+  '/features/messaging',
+  '/features/public-profile',
+  '/features/task-management',
+  '/features/verified-reviews',
+])
+/** Pages outside those sections whose text did change, or that are new. */
+const REVISED = new Set<string>([
+  '/',
+  '/about',
+  '/blog',
+  '/business-management-software',
+  '/client-management-software',
+  '/client-portal-for-web-design-clients',
+  '/crm-for-freelancers',
+  '/crm-for-web-development-agency',
+  '/faq',
+  '/glossary/client-portal',
+  '/glossary/crm',
+  '/glossary/dunning',
+  '/glossary/intake-form',
+  '/glossary/proposal',
+  '/glossary/quotation',
+  '/glossary/retainer',
+  '/glossary/statement-of-work',
+  '/help',
+  '/how-it-works',
+  '/pricing',
+  '/project-management-crm',
+  '/templates',
+  '/templates/freelance-contract-template',
+  '/templates/scope-of-work-template',
+  '/templates/website-change-request-form',
+  '/templates/website-handover-document',
+  '/templates/website-sign-off-form',
+  '/tools/contract-template-generator',
+  '/tools/late-payment-reminder-generator',
+  '/tools/proposal-template-generator',
+  '/tools/quotation-generator',
+  '/tools/timesheet-generator',
+])
+
+function lastModifiedFor(path: string): string | undefined {
+  const revised = REVISED.has(path) || (REVISED_SECTION.test(path) && !NOT_REVISED.has(path))
+  return revised ? CONTENT_PASS : undefined
+}
 
 // ── Static, hand-tuned marketing routes ──────────────────────────────────────
 const STATIC_ROUTES: RouteEntry[] = [
@@ -175,6 +245,7 @@ const DOCS_ROUTES: RouteEntry[] = [
 
 const HELP_ROUTES: RouteEntry[] = [
   { path: '/help', priority: 0.8, changeFrequency: 'weekly' },
+  { path: '/help/contact', priority: 0.4, changeFrequency: 'yearly' },
   ...getAllHelpSlugs().map((slug) => ({
     path: `/help/${slug}`,
     priority: 0.6,
@@ -200,9 +271,11 @@ export function getAllRoutes(): RouteEntry[] {
     ...HELP_ROUTES,
   ]
   const seen = new Set<string>()
-  return all.filter((r) => {
-    if (seen.has(r.path)) return false
-    seen.add(r.path)
-    return true
-  })
+  return all
+    .filter((r) => {
+      if (seen.has(r.path)) return false
+      seen.add(r.path)
+      return true
+    })
+    .map((r) => ({ ...r, lastModified: r.lastModified ?? lastModifiedFor(r.path) }))
 }

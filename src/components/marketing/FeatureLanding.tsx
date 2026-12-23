@@ -42,6 +42,7 @@ export function FeatureLanding({ config }: { config: FeaturePageConfig }) {
     capabilities,
     faqHeading,
     faqs,
+    relatedLink,
     ctaTitle,
     ctaSubtitle,
   } = config
@@ -221,7 +222,16 @@ export function FeatureLanding({ config }: { config: FeaturePageConfig }) {
             </Reveal>
           ))}
         </div>
-        <Reveal className="mt-10 text-center">
+        <Reveal className="mt-10 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-center">
+          {relatedLink && (
+            <Link
+              href={relatedLink.href}
+              className="inline-flex items-center gap-1.5 font-semibold text-lp-brand transition-colors hover:text-lp-brandDeep"
+            >
+              {relatedLink.label}
+              <ArrowRight className="h-4 w-4" />
+            </Link>
+          )}
           <Link
             href="/features"
             className="inline-flex items-center gap-1.5 font-semibold text-lp-brand transition-colors hover:text-lp-brandDeep"

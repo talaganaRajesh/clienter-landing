@@ -29,7 +29,7 @@ export type PlanPrice = {
   usd: number
   /** Monthly price in INR — billed through Razorpay in India. */
   inr: number
-  /** One-sentence plan summary used in SoftwareApplication Offer nodes. */
+  /** One-sentence plan summary used by /pricing.md and /llms-full.txt. */
   offerDescription: string
 }
 
@@ -39,7 +39,7 @@ export const PLAN_PRICES: PlanPrice[] = [
     usd: 0,
     inr: 0,
     offerDescription:
-      'Free forever: up to 3 clients, 5 projects, 1 teammate and 20 active leads, the client portal for one client, GST-ready invoicing, quotes, e-signatures and Google Calendar sync.',
+      'Free forever: up to 3 clients, 5 projects, 1 teammate and 20 active leads, the client portal for one client, GST-ready invoicing, quotes, e-signatures, lead follow-up reminders and Google Calendar sync.',
   },
   {
     name: 'Pro',
@@ -49,14 +49,14 @@ export const PLAN_PRICES: PlanPrice[] = [
     // Must match PLAN_PRICES_PAISE in the app repo (src/lib/plans.ts).
     inr: 399,
     offerDescription:
-      'Up to 20 clients, 40 projects, 5 team members and 200 active leads, the client portal for every client, auto-invoiced retainers, lead follow-up reminders and 25 AI-written quotes a month.',
+      'Up to 20 clients, 40 projects, 5 team members and 200 active leads, the client portal for every client, auto-invoiced retainers, invoice payment reminders, lead integrations and 25 AI-written quotes a month.',
   },
   {
     name: 'Ultra',
     usd: 39,
     inr: 799,
     offerDescription:
-      'Unlimited clients, projects, leads and team members, plus team payroll, white-label branding, a custom portal domain, lead integrations and 100 AI-written quotes a month.',
+      'Unlimited clients, projects, leads and team members, plus team payroll, white-label branding, a custom portal domain and 100 AI-written quotes a month.',
   },
 ]
 

@@ -241,6 +241,12 @@
     transform: translateY(0);
   }
 
+  /* Homepage hero entrance: slides without fading, so the headline is painted
+     on the first frame and can count as the largest contentful paint. */
+  .hero-rise {
+    animation: hero-rise 0.7s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+  }
+
   /* Animated text gradient for hero highlights. */
   .text-gradient-brand {
     @apply bg-gradient-to-r from-orange-500 via-amber-500 to-orange-600 bg-clip-text text-transparent;
@@ -453,9 +459,31 @@
     transform: none !important;
     transition: none !important;
   }
+  .hero-rise {
+    animation: none;
+  }
+}
+
+/* No JavaScript: nothing will ever mark these visible, so show them. */
+@media (scripting: none) {
+  .reveal,
+  .reveal-mask,
+  .reveal-wipe-x {
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+  }
 }
 
 /* ---- Keyframes ---- */
+@keyframes hero-rise {
+  from {
+    transform: translateY(28px);
+  }
+  to {
+    transform: none;
+  }
+}
 @keyframes trust-scroll {
   0% { transform: translateX(0); }
   100% { transform: translateX(-50%); }

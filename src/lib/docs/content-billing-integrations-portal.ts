@@ -17,38 +17,38 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
         id: 'how-billing-works',
         heading: 'How Billing Works',
         level: 2,
-        content: 'Clienter offers three plans — Free, Pro, and Ultra — billed monthly. All paid plans are processed through Razorpay for Indian users (UPI AutoPay, cards, netbanking) and PayPal for international users. Your subscription renews automatically on the same date each month. You can upgrade, downgrade, or cancel at any time from your account settings.',
-        callout: { type: 'info', text: 'Clienter never charges hidden fees. The price you see on the pricing page is exactly what you pay — taxes included for Indian billing.' }
+        content: 'Clienter offers three plans: Free, Pro, and Ultra. Paid plans are billed monthly. Payments are processed through Razorpay for users in India (UPI AutoPay, cards, netbanking) and PayPal for users elsewhere. Your subscription renews automatically each month. You can upgrade or cancel at any time from your billing settings.',
+        callout: { type: 'info', text: 'Clienter never charges hidden fees. The price of each plan is listed on the pricing page.' }
       },
       {
         id: 'invoices',
         heading: 'Invoices & Receipts',
         level: 2,
-        content: 'Every payment generates an invoice that is emailed to your registered address and available under Settings → Billing → Invoice History inside the app. Invoices include your GST number if you have added one to your billing profile. International invoices are issued in USD via PayPal.',
+        content: 'Your billing page lists your subscription charges with the date, plan, amount, and status, and you can download the history as a PDF. Subscriptions paid through PayPal are charged in USD.',
         steps: [
           'Open app.clienter.co.in and go to Settings → Billing.',
-          'Click Invoice History to see all past charges.',
-          'Click the download icon next to any invoice to save it as PDF.'
+          'Scroll to Payment history to see your recent charges.',
+          'Open the menu next to Payment history and choose Download PDF.'
         ]
       },
       {
         id: 'billing-cycle',
-        heading: 'Billing Cycle & Proration',
+        heading: 'Billing Cycle & Plan Changes',
         level: 2,
-        content: 'When you upgrade mid-cycle, you are charged the prorated difference for the remaining days. When you downgrade, the current plan stays active until the end of the billing period, and the lower plan takes effect from the next cycle. No partial refunds are issued for downgrades.',
+        content: 'When you upgrade, the new plan starts straight away on its own monthly subscription at the full monthly price, and your old subscription is cancelled. When you cancel, your current plan stays active until the end of the period you have paid for, then your account moves to Free. Payments already made are not refunded for unused days.',
         callout: { type: 'tip', text: 'Upgrading from Free to Pro or Ultra takes effect immediately — you get instant access to all the features of the new plan.' }
       },
       {
         id: 'failed-payments',
         heading: 'Failed Payments',
         level: 3,
-        content: 'If a renewal payment fails, Clienter retries the charge up to three times over the next five days. During this retry window your account stays fully active. If all retries fail, your account enters read-only mode — you can view and export data but cannot create new clients, projects, or invoices until payment is resolved.',
-        callout: { type: 'warning', text: 'Update your payment method before the retry window ends to avoid any disruption. Go to Settings → Billing → Payment Method.' }
+        content: 'If a renewal payment fails, the payment provider retries it automatically and we email you. If the charge still does not go through, your account moves to the Free plan once your paid period has ended. Nothing is deleted. See the Grace Period page for what happens to records above the Free limits.',
+        callout: { type: 'warning', text: 'Check that your card or UPI mandate is active and has enough balance. If the charge keeps failing, contact support@clienter.co.in.' }
       }
     ],
     faqs: [
-      { q: 'Is there a yearly plan?', a: 'Not yet. Clienter currently offers monthly billing only. Annual plans are on the roadmap.' },
-      { q: 'Can I get a refund?', a: 'Clienter offers a full refund within 7 days of your first paid subscription. After that, refunds are not available, but you can cancel anytime to stop future charges.' },
+      { q: 'Is there a yearly plan?', a: 'No. Clienter is billed monthly only.' },
+      { q: 'Can I get a refund?', a: 'Payments already made are non-refundable, but you can cancel anytime to stop future charges and keep your plan until the end of the paid period. If you were charged twice or by mistake, contact us within 7 days of the charge. The Refund & Cancellation Policy has the details.' },
       { q: 'Do I need a credit card for the Free plan?', a: 'No. The Free plan requires no payment method at all.' }
     ],
     relatedLinks: [
@@ -63,7 +63,7 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
     slug: 'billing/plans',
     title: 'Plan Comparison',
     metaTitle: 'Free vs Pro vs Ultra — Clienter Plan Comparison',
-    metaDescription: 'Compare Clienter Free, Pro (₹399/mo), and Ultra (₹799/mo) plans side by side — clients, projects, teammates, portal, integrations, and more.',
+    metaDescription: 'Compare the Clienter Free, Pro, and Ultra plans: what every plan includes, what Pro and Ultra add, and how to choose the right one for your business.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Billing', href: '/docs/billing' },
@@ -74,35 +74,35 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
         id: 'plan-overview',
         heading: 'Plan Overview',
         level: 2,
-        content: 'Clienter has three plans designed to grow with your business. The Free plan lets you try the platform with real work — no trial timer, no credit card. Pro unlocks the tools a working freelancer needs daily. Ultra is built for agencies managing high volumes of clients and leads across multiple channels.'
+        content: 'Clienter has three plans designed to grow with your business. The Free plan lets you try the platform with real work, with no trial timer and no credit card. Pro raises the limits and adds automation such as lead integrations, invoice reminders, and retainer auto-invoicing. Ultra is built for agencies that need the highest limits, payroll, and white-label branding.'
       },
       {
         id: 'feature-matrix',
-        heading: 'Feature Matrix',
+        heading: 'What Each Plan Includes',
         level: 2,
-        content: '**Clients** — Free: 3 · Pro: Unlimited · Ultra: Unlimited | **Projects** — Free: 5 · Pro: Unlimited · Ultra: Unlimited | **Teammates** — Free: 1 (just you) · Pro: 3 · Ultra: 10 | **Client Portal Access** — Free: 1 client · Pro: Unlimited · Ultra: Unlimited | **Invoices** — Free: 5/mo · Pro: Unlimited · Ultra: Unlimited | **File Storage** — Free: 500 MB · Pro: 10 GB · Ultra: 50 GB | **Custom Domain Portal** — Free: No · Pro: No · Ultra: Yes | **Google Calendar & Meet** — Free: No · Pro: Yes · Ultra: Yes | **Meta Lead Ads** — Free: No · Pro: No · Ultra: Yes | **IndiaMART Integration** — Free: No · Pro: No · Ultra: Yes | **Webhook Leads** — Free: No · Pro: Yes · Ultra: Yes | **Review Badge** — Free: Yes · Pro: Yes · Ultra: Yes | **Priority Support** — Free: No · Pro: Email · Ultra: Email + Chat | **Data Export** — Free: CSV · Pro: CSV + PDF · Ultra: CSV + PDF + API.'
+        content: 'Every plan includes clients, projects, leads, documents, invoicing, the client portal, Google Calendar and Meet, lead follow-up reminders, and the AI Quote Builder. Pro and Ultra add lead integrations (Meta Lead Ads, IndiaMART, webhooks), invoice payment reminders, retainer auto-invoicing, MCP access for AI assistants, and a client portal without the "Powered by Clienter" line. Ultra adds team payroll, white-label branding, and your own domain for the client portal. Support is community-based on Free, by email on Pro, and priority on Ultra. The number of clients, projects, teammates, active leads, portal clients, and the storage you get also grow with each plan. See the pricing page for the current limits.'
       },
       {
         id: 'pricing',
         heading: 'Pricing',
         level: 2,
-        content: '**Free** — ₹0 forever. **Pro** — ₹399/month (international: $19/month via PayPal). **Ultra** — ₹799/month (international: $39/month via PayPal). All prices are inclusive of applicable taxes for Indian billing.',
-        callout: { type: 'info', text: 'Launch pricing is active right now. These rates are locked in for as long as your subscription stays active — even if prices increase later.' }
+        content: '**Free**: ₹0 forever. **Pro**: ₹399/month (international: $19/month via PayPal). **Ultra**: ₹799/month (international: $39/month via PayPal).',
       },
       {
         id: 'which-plan',
         heading: 'Which Plan Is Right for You?',
         level: 2,
-        content: 'Choose **Free** if you are just starting out and have a handful of clients. Choose **Pro** if you are an active freelancer who needs unlimited clients, Google Calendar sync, and webhook integrations. Choose **Ultra** if you run an agency with a team, need lead-source integrations like Meta Ads and IndiaMART, or want a custom-domain client portal.',
+        content: 'Choose **Free** if you are just starting out and have a handful of clients. Choose **Pro** if you have outgrown the Free limits or want lead integrations, invoice reminders, and retainer auto-invoicing. Choose **Ultra** if you run an agency that needs the highest limits, team payroll, white-label branding, or a client portal on your own domain.',
         callout: { type: 'tip', text: 'You can start on Free and upgrade anytime. Your data carries over — nothing is lost when you switch plans.' }
       }
     ],
     faqs: [
-      { q: 'What happens to my data if I downgrade?', a: 'Your data is never deleted on downgrade. If you exceed the lower plan limits, your account enters read-only mode for the excess records. See the Grace Period docs for details.' },
-      { q: 'Can I switch plans mid-month?', a: 'Yes. Upgrades are prorated and take effect immediately. Downgrades take effect at the next billing cycle.' },
-      { q: 'Is the launch pricing permanent?', a: 'Your rate is locked for the lifetime of your continuous subscription. If you cancel and resubscribe later, the price at that time applies.' }
+      { q: 'What happens to my data if I downgrade?', a: 'Your data is never deleted. If you move to Free with more records than it allows, you keep full editing for 7 days, then the records above the limit become read-only. See the Grace Period docs for details.' },
+      { q: 'Can I switch plans mid-month?', a: 'You can upgrade at any time and the new plan starts immediately at its full monthly price. There is no direct switch from Ultra to Pro. To move down, cancel and your account goes to Free when the paid period ends.' },
+      { q: 'What price applies if I cancel and come back later?', a: 'You pay the price listed on the pricing page at the time you subscribe again.' }
     ],
     relatedLinks: [
+      { title: 'Pricing', href: '/pricing' },
       { title: 'Upgrade Your Plan', href: '/docs/billing/upgrade' },
       { title: 'Grace Period & Read-Only', href: '/docs/billing/grace-period' },
       { title: 'Payment Methods', href: '/docs/billing/payment-methods' }
@@ -113,7 +113,7 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
     slug: 'billing/upgrade',
     title: 'How to Upgrade Your Plan',
     metaTitle: 'Upgrade Your Clienter Plan — Step-by-Step Guide',
-    metaDescription: 'Learn how to upgrade from Clienter Free to Pro or Ultra — instant activation, prorated billing, and no data loss.',
+    metaDescription: 'Learn how to upgrade from Clienter Free to Pro or Ultra: how to pay, when the new plan starts, how billing works, and what happens to your data.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Billing', href: '/docs/billing' },
@@ -138,15 +138,14 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
           'Click "Upgrade Plan" next to the plan you want.',
           'If you are in India, choose your payment method — UPI AutoPay, debit/credit card, or netbanking. International users will be redirected to PayPal.',
           'Complete the payment. Your new plan is active immediately.',
-          'You will receive a confirmation email with your invoice.'
+          'You will receive a confirmation email.'
         ]
       },
       {
         id: 'proration',
-        heading: 'How Proration Works',
+        heading: 'How Upgrades Are Billed',
         level: 3,
-        content: 'When you upgrade mid-billing-cycle, Clienter calculates the unused days on your current plan and credits that amount toward the new plan. You only pay the difference for the remaining days. From the next cycle onward, you are billed the full amount of the new plan.',
-        callout: { type: 'tip', text: 'Example: If you upgrade from Pro (₹399) to Ultra (₹799) halfway through your cycle, you pay roughly ₹400 for the remaining 15 days, not the full ₹799.' }
+        content: 'Upgrading starts a new monthly subscription at the full price of the new plan. Once that payment is confirmed, your old subscription is cancelled. Unused days on the old plan are not credited, so if you want to use up a paid month first, upgrade near your renewal date.',
       },
       {
         id: 'upgrade-confirmation',
@@ -191,19 +190,13 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
         id: 'update-payment-method',
         heading: 'Updating Your Payment Method',
         level: 2,
-        content: 'You can change your payment method at any time without affecting your subscription.',
-        steps: [
-          'Go to Settings → Billing → Payment Method.',
-          'Click "Update Payment Method".',
-          'Follow the prompts to add a new card, UPI ID, or PayPal account.',
-          'The new method is used for all future charges. No re-subscription is needed.'
-        ]
+        content: 'Your payment method is tied to your subscription. UPI and card mandates are managed with Razorpay, and PayPal subscriptions are managed in your PayPal account. A workspace that has subscribed through one provider stays with it, so contact support@clienter.co.in if you need to switch.'
       },
       {
         id: 'payment-security',
         heading: 'Payment Security',
         level: 3,
-        content: 'Clienter never stores your card numbers or bank credentials on its servers. All payment data is handled by Razorpay (PCI-DSS Level 1 compliant) and PayPal. Transactions are encrypted end to end. Razorpay tokenizes card details, meaning even Clienter cannot access your full card number after the initial transaction.'
+        content: 'Clienter never stores your card numbers or bank credentials on its servers. All payment data is handled by Razorpay (PCI-DSS Level 1 compliant) and PayPal. Razorpay tokenizes card details, meaning even Clienter cannot access your full card number after the initial transaction.'
       }
     ],
     faqs: [
@@ -222,7 +215,7 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
     slug: 'billing/manage',
     title: 'Managing Your Subscription',
     metaTitle: 'Manage Your Clienter Subscription — Billing Settings',
-    metaDescription: 'Learn how to manage your Clienter subscription — update payment methods, change plans, view invoices, and cancel your subscription.',
+    metaDescription: 'Learn how to manage your Clienter subscription: upgrade your plan, view your payment history, cancel, and what happens to your data afterwards.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Billing', href: '/docs/billing' },
@@ -233,25 +226,24 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
         id: 'billing-dashboard',
         heading: 'Your Billing Dashboard',
         level: 2,
-        content: 'The billing dashboard at Settings → Billing shows your current plan, next billing date, payment method on file, and complete invoice history. From here you can upgrade, downgrade, update your payment method, add a GST number, and cancel your subscription.'
+        content: 'The billing page shows your current plan, next billing date, and payment history. From here you can upgrade your plan or cancel your subscription.'
       },
       {
         id: 'change-plan',
         heading: 'Changing Your Plan',
         level: 2,
-        content: 'You can switch between Pro and Ultra at any time. Upgrades take effect immediately with prorated billing. Downgrades take effect at the end of the current billing cycle — you keep access to your current plan features until then.',
+        content: 'You can move up from Free to Pro or Ultra, or from Pro to Ultra, at any time. The new plan starts immediately at its full monthly price. There is no direct switch from Ultra to Pro. To move down, cancel your subscription: you keep your current plan until the paid period ends, then your account moves to Free and you can subscribe to Pro.',
         steps: [
           'Go to Settings → Billing.',
-          'Click "Change Plan".',
-          'Select the new plan.',
-          'Confirm the change. For upgrades, complete payment for the prorated amount.'
+          'Choose the higher plan you want.',
+          'Complete the payment. The new plan is active immediately.'
         ]
       },
       {
         id: 'cancel-subscription',
         heading: 'Cancelling Your Subscription',
         level: 2,
-        content: 'You can cancel your paid subscription at any time. When you cancel, your current plan stays active until the end of the billing period. After that, your account reverts to the Free plan. Your data is not deleted — but if you exceed Free plan limits, excess records become read-only.',
+        content: 'You can cancel your paid subscription at any time. When you cancel, your current plan stays active until the end of the billing period. After that, your account reverts to the Free plan. Your data is not deleted. If you are above the Free limits, you keep full editing for 7 days, then the excess records become read-only.',
         steps: [
           'Go to Settings → Billing.',
           'Click "Cancel Subscription".',
@@ -260,15 +252,9 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
         ],
         callout: { type: 'warning', text: 'Cancelling does not delete your data. To permanently delete your account and all data, see the Delete Account page.' }
       },
-      {
-        id: 'gst-billing',
-        heading: 'GST & Tax Information',
-        level: 3,
-        content: 'Indian users can add their GSTIN to receive GST-compliant invoices. Go to Settings → Billing → Tax Info and enter your 15-digit GSTIN. Once saved, all future invoices will include your GST number and the tax breakup. This cannot be applied retroactively to past invoices.'
-      }
     ],
     faqs: [
-      { q: 'Will I lose my data if I cancel?', a: 'No. Your data stays on Clienter. You revert to the Free plan, and records beyond Free limits become read-only.' },
+      { q: 'Will I lose my data if I cancel?', a: 'No. Your data stays on Clienter. You revert to the Free plan, and after a 7-day grace period the records beyond the Free limits become read-only. You can still view, export, and delete them.' },
       { q: 'Can I pause my subscription instead of cancelling?', a: 'Pausing is not available yet. You can cancel and resubscribe later — your data will still be there.' }
     ],
     relatedLinks: [
@@ -282,7 +268,7 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
     slug: 'billing/grace-period',
     title: 'Downgrade Grace Period & Read-Only Records',
     metaTitle: 'Downgrade Grace Period — Clienter Billing',
-    metaDescription: 'What happens when you downgrade or cancel your Clienter plan — grace period, read-only access, and how to regain full access to your records.',
+    metaDescription: 'What happens when your paid Clienter plan ends: the 7-day grace period, which records become read-only, and how to get full editing back.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Billing', href: '/docs/billing' },
@@ -293,32 +279,31 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
         id: 'what-happens-on-downgrade',
         heading: 'What Happens When You Downgrade',
         level: 2,
-        content: 'When your plan changes to a lower tier — whether by choice or due to a failed payment — Clienter does not delete any data. Instead, records that exceed the lower plan\'s limits are placed in read-only mode. You can still view, search, and export these records, but you cannot edit them or create new ones beyond the plan limit.',
-        callout: { type: 'info', text: 'Example: You have 20 clients on Pro. After downgrading to Free (3 clients), all 20 clients remain visible. You can open and view any of them, but only 3 are editable. The most recently active clients are kept editable.' }
+        content: 'When a paid plan ends, whether you cancelled or a payment failed, your account moves to Free and nothing is deleted. After a short grace period, clients, projects, leads, and team members above the Free limits become read-only. You can still view, export, and delete those records, but you cannot edit them or add new ones while you are over the limit.',
+        callout: { type: 'info', text: 'Your oldest records are the ones that stay editable, up to the Free limit. The newer records above the limit become read-only.' }
       },
       {
         id: 'grace-period-details',
         heading: 'The Grace Period',
         level: 2,
-        content: 'After a downgrade, Clienter gives you a 14-day grace period during which all your records remain fully editable. This gives you time to export data, wrap up active projects, or resubscribe. After the grace period ends, excess records become read-only.',
+        content: 'When your paid plan ends, you get a 7-day grace period during which all your records stay fully editable. Use it to export data, wrap up active projects, or resubscribe. After that, the records above the Free limits become read-only. If you are within the Free limits, nothing changes.',
         steps: [
-          'Day 0: Downgrade takes effect (end of billing cycle or after payment failure retries).',
-          'Days 1–14: Full access to all records. A banner reminds you of the upcoming restriction.',
-          'Day 15: Records exceeding the new plan limits become read-only.'
+          'Your paid plan ends and your account moves to Free.',
+          'Days 1 to 7: full editing on all records. A banner and reminder emails tell you how long is left.',
+          'After day 7: records above the Free limits become read-only.'
         ]
       },
       {
         id: 'read-only-behavior',
         heading: 'How Read-Only Records Work',
         level: 3,
-        content: 'Read-only records are fully visible — you can view client details, project history, invoices, files, and messages. You cannot edit fields, add new files, send messages, or create new invoices for read-only clients. If a client has an active portal session, their portal access continues in view-only mode as well.'
+        content: 'Read-only records are fully visible. You can view, export, and delete them, but you cannot edit them. Deleting records you no longer need brings you back under the Free limits.'
       },
       {
         id: 'restore-access',
         heading: 'Restoring Full Access',
         level: 2,
-        content: 'To regain full editing access to all your records, simply upgrade back to a plan that covers your usage. The upgrade takes effect immediately and all records become editable again — no data recovery step is needed.',
-        callout: { type: 'tip', text: 'If you only need temporary access to close out a project, upgrading for one month and then downgrading again is a practical option.' }
+        content: 'To edit all your records again, subscribe to a plan that covers your usage. It takes effect immediately and every record becomes editable again. You can also delete records you no longer need until you are within the Free limits.',
       }
     ],
     relatedLinks: [
@@ -343,7 +328,7 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
         id: 'before-deleting',
         heading: 'Before You Delete',
         level: 2,
-        content: 'Deleting your account is permanent after the recovery window. Before proceeding, consider whether downgrading to the Free plan would meet your needs — your data stays intact on the Free plan. If you do want to delete, make sure to export any data you need first.',
+        content: 'Deleting your account is permanent after the recovery window. Before proceeding, consider whether moving to the Free plan would meet your needs — your data stays intact on the Free plan. If you do want to delete, make sure to export any data you need first.',
         callout: { type: 'warning', text: 'Account deletion removes all your data — clients, projects, invoices, files, messages, portal configurations, and team members. This cannot be undone after the 30-day recovery window.' }
       },
       {
@@ -363,20 +348,20 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
         id: 'soft-delete-period',
         heading: '30-Day Soft Delete & Recovery',
         level: 2,
-        content: 'After you confirm deletion, your account enters a 30-day soft-delete period. During this time, your account is deactivated — you cannot log in, your client portals go offline, and your team members lose access. However, all data is preserved on our servers. If you change your mind, you can recover your account by contacting support@clienter.co.in with your registered email address. After 30 days, all data is permanently and irreversibly deleted.',
-        callout: { type: 'info', text: 'During the soft-delete period, any active paid subscription is cancelled immediately. No further charges are made.' }
+        content: 'After you confirm deletion, your account enters a 30-day soft-delete period. During this time, your account is closed for you and everyone on your team. However, all data is preserved on our servers. If you change your mind, use the restore link in the confirmation email, or sign in and choose Restore my account. After 30 days, all data is permanently and irreversibly deleted.',
+        callout: { type: 'info', text: 'Deleting your account does not cancel a paid subscription. Cancel it yourself first, otherwise an active UPI or card mandate can keep charging you.' }
       },
       {
         id: 'what-gets-deleted',
         heading: 'What Gets Deleted',
         level: 3,
-        content: 'After the 30-day window: all client records and contact details, all projects and their tasks, all invoices and payment records, all uploaded files and documents, all messages and chat history, client portal configurations and access tokens, team member associations, integration connections (Google, Meta, IndiaMART, webhooks), and your login credentials. Nothing is recoverable after this point.'
+        content: 'After the 30-day window we delete your clients, projects, tasks, invoices, files, messages, client portals, team members, integration connections, and login. This cannot be undone. Everything is deleted or irreversibly anonymized within 90 days, except records we must keep by law, such as billing and tax records.'
       },
       {
         id: 'export-before-delete',
         heading: 'Exporting Your Data First',
         level: 3,
-        content: 'Before deleting, you can export a full copy of your data from Settings → Account → Export Data. This generates a ZIP file containing your clients (CSV), projects (CSV), invoices (PDF), and uploaded files. The export may take a few minutes for large accounts. You will receive an email with a download link when it is ready.'
+        content: 'Before you delete your account, you can ask for a machine-readable copy of your data. Go to Settings, open Account, and choose "Export my data" in the privacy section. Our team handles the request, so wait for your copy before you delete the account.'
       }
     ],
     faqs: [
@@ -413,13 +398,13 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
         id: 'available-integrations',
         heading: 'Available Integrations',
         level: 2,
-        content: '**Google Calendar & Meet** (Pro/Ultra) — Sync meetings, create Google Meet links from Clienter, and see your schedule alongside client timelines. **Meta Lead Ads** (Ultra) — Automatically import leads from your Facebook and Instagram ad campaigns as Clienter clients. **IndiaMART** (Ultra) — Pull buyer enquiries from IndiaMART directly into your Clienter pipeline. **Webhooks** (Pro/Ultra) — Receive leads from any source that can send an HTTP POST — Zapier, Make, custom forms, and more. **Contact Form** (All plans) — Embed a lead capture form on your website that creates clients in Clienter. **Review Badge** (All plans) — Display a trust badge on your website that links to your Clienter review profile.'
+        content: 'Google Calendar & Meet (all plans): put meetings on your calendar and create Google Meet links from Clienter. Meta Lead Ads (Pro and Ultra): bring in leads from your Facebook and Instagram ads. IndiaMART (Pro and Ultra): bring in buyer enquiries. Webhooks (Pro and Ultra): receive leads from Zapier, Make, Pabbly, or any tool that can send a web request. Website contact form (Pro and Ultra): copy every enquiry from the form already on your site. Google Ads lead forms, WhatsApp Business, and Instagram messages can also be connected as lead sources on Pro and Ultra. Review Badge (all plans): show your Clienter rating on your website.'
       },
       {
         id: 'managing-integrations',
         heading: 'Managing Integrations',
         level: 2,
-        content: 'All integrations are managed from Settings → Integrations inside the app. Each integration has its own connect/disconnect flow and configuration options. You can enable or disable an integration without losing its configuration — reconnecting later restores your previous settings.',
+        content: 'Lead sources are managed from Leads → Integrations, by an owner or admin. Google Calendar is under Settings → Integrations. The review badge is in Settings and on your business page. You can pause a lead source and resume it later with its settings kept. Disconnecting removes the connection, but the leads it brought in stay on your board.',
         callout: { type: 'info', text: 'Integration availability depends on your plan. Features marked with a plan badge require that plan or higher.' }
       }
     ],
@@ -436,9 +421,9 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
   'integrations/google': {
     slug: 'integrations/google',
     title: 'Google Calendar & Meet',
-    metaTitle: 'Google Calendar & Meet Integration — Clienter Docs',
-    metaDescription: 'Connect Google Calendar and Google Meet to Clienter — sync meetings, create Meet links, and view your schedule alongside client projects.',
-    planBadge: 'Pro',
+    metaTitle: 'Google Integration: Calendar & Meet Setup',
+    metaDescription: 'Connect Google Calendar and Google Meet to Clienter. Meetings go on your calendar with a Meet link, and your Google events show in Clienter.',
+    planBadge: 'Free',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Integrations', href: '/docs/integrations' },
@@ -449,40 +434,40 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
         id: 'what-it-does',
         heading: 'What This Integration Does',
         level: 2,
-        content: 'The Google integration connects your Google Calendar to Clienter so you can see upcoming meetings alongside your client timelines, schedule meetings with clients directly from Clienter, and auto-generate Google Meet links. Meetings created in Clienter appear on your Google Calendar and vice versa.',
-        planBadge: 'Pro'
+        content: 'Connect Google Calendar and the meetings you create in Clienter are added to your Google Calendar, with a Google Meet link if you want one. Events from your Google Calendar also show up in Clienter, so you can see your whole schedule in one place.',
+        planBadge: 'Free'
       },
       {
         id: 'connect-google',
         heading: 'Connecting Your Google Account',
         level: 2,
-        content: 'Follow these steps to link your Google account to Clienter.',
+        content: 'The workspace owner connects the calendar.',
         steps: [
-          'Go to Settings → Integrations → Google.',
-          'Click "Connect Google Account".',
-          'Sign in with the Google account whose calendar you want to sync.',
-          'Grant the requested permissions — Clienter asks for Calendar read/write access only.',
-          'You will be redirected back to Clienter. A success message confirms the connection.'
+          'Go to Settings → Integrations.',
+          'Find Google Calendar, tick the consent box, and connect.',
+          'Sign in with the Google account whose calendar you want to use.',
+          'Allow access to calendar events.',
+          'You are sent back to Clienter, and the card shows the connected account.'
         ],
-        callout: { type: 'info', text: 'Clienter uses OAuth 2.0 and never stores your Google password. You can revoke access anytime from your Google Account → Security → Third-party apps.' }
+        callout: { type: 'info', text: 'Clienter never sees your Google password. You can remove access at any time from Clienter or from your Google Account.' }
       },
       {
         id: 'scheduling-meetings',
         heading: 'Scheduling Meetings',
         level: 2,
-        content: 'Once connected, you can create meetings from any client\'s profile page. Click "Schedule Meeting", pick a date and time, and optionally toggle "Add Google Meet link". The meeting appears on your Google Calendar and, if the client has a portal, on their portal calendar too. Clients receive an email invite with the Meet link.',
-        callout: { type: 'tip', text: 'You can also schedule meetings from the global Calendar view in the sidebar. Assign the meeting to a client to keep it linked to their profile.' }
+        content: 'Create a meeting from the Meetings page. Pick a client and a project if it belongs to one, choose the date and time, and add the email addresses of the people attending. Leave the Google Meet option on to get a video link. Google emails the invite to everyone you added.',
+        callout: { type: 'tip', text: 'Teammates do not need to connect anything. Add their email to the meeting and Google sends them the invite.' }
       },
       {
         id: 'sync-behavior',
         heading: 'How Sync Works',
         level: 3,
-        content: 'Clienter syncs with Google Calendar every five minutes. New events, edits, and cancellations are reflected in both directions. If you edit a meeting in Google Calendar, the change shows up in Clienter at the next sync. Deleted events are removed from both sides. Only events on your primary calendar are synced — sub-calendars and shared calendars are not included.'
+        content: 'Meetings you create, edit, or cancel in Clienter are updated in Google Calendar. In the other direction, Clienter reads events from your Google Calendar about every 15 minutes and shows them as read-only entries that only you can see. If an event is cancelled in Google, its entry is removed from Clienter. Change a Clienter meeting in Clienter, because edits made to it in Google are not copied back.'
       }
     ],
     faqs: [
-      { q: 'Can I connect multiple Google accounts?', a: 'Currently, one Google account per Clienter user. Multi-account support is planned.' },
-      { q: 'Does this work with Google Workspace accounts?', a: 'Yes. Both personal Gmail and Google Workspace accounts are supported.' }
+      { q: 'Can I connect multiple Google accounts?', a: 'No. The workspace owner connects one Google account.' },
+      { q: 'Can I choose which calendar is used?', a: 'No. Clienter uses the main calendar of the account you connect.' }
     ],
     relatedLinks: [
       { title: 'Integrations Overview', href: '/docs/integrations' },
@@ -495,8 +480,8 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
     slug: 'integrations/meta-ads',
     title: 'Meta Lead Ads Integration',
     metaTitle: 'Meta Lead Ads (Facebook & Instagram) — Clienter Integration',
-    metaDescription: 'Automatically import leads from Facebook and Instagram Lead Ads into Clienter — zero manual entry, instant client creation.',
-    planBadge: 'Ultra',
+    metaDescription: 'Import leads from Facebook and Instagram Lead Ads into your Clienter pipeline automatically. Available on the Pro and Ultra plans.',
+    planBadge: 'Pro',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Integrations', href: '/docs/integrations' },
@@ -507,41 +492,49 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
         id: 'overview',
         heading: 'What Meta Lead Ads Integration Does',
         level: 2,
-        content: 'When someone fills out a lead form on your Facebook or Instagram ad, their details are automatically sent to Clienter and a new client record is created. No manual CSV downloads, no copy-pasting. Leads appear in your Clienter inbox within seconds of submission.',
-        planBadge: 'Ultra'
+        content: 'When someone fills in a lead form on your Facebook or Instagram ad, a new lead appears on your board in Clienter within seconds. No CSV downloads and no copy-pasting. Available on Pro and Ultra.',
+        planBadge: 'Pro'
       },
       {
         id: 'setup',
         heading: 'Setting Up Meta Lead Ads',
         level: 2,
-        content: 'Connect your Meta Business account to start receiving leads.',
+        content: 'An owner or admin of the workspace connects the account.',
         steps: [
-          'Go to Settings → Integrations → Meta Lead Ads.',
-          'Click "Connect Meta Account" and sign in with your Facebook account that manages the ads.',
-          'Select the Facebook Page(s) whose lead forms you want to sync.',
-          'Grant the required permissions (leads_retrieval and pages_manage_ads).',
-          'Choose a default label or pipeline stage for incoming leads.',
-          'Click "Save". New leads from those pages now flow into Clienter automatically.'
+          'Go to Leads → Integrations.',
+          'Pick Meta Lead Ads and continue with Facebook.',
+          'Sign in with the Facebook account that manages your Pages, and allow access to the Pages you want.',
+          'Switch on each Page whose leads you want.',
+          'Choose how far back to import past leads for that Page, or none.',
+          'Under Routing, choose the stage and the person new leads go to. Each form can have its own.',
+          'Send a test lead to check that it works.'
         ],
-        callout: { type: 'warning', text: 'You must be an admin of the Facebook Page to connect it. Page editors and moderators do not have sufficient permissions.' }
+        callout: { type: 'warning', text: 'Your Facebook account needs enough access to the Page to manage its ads. If a Page cannot be switched on, Clienter tells you which access is missing.' }
       },
       {
         id: 'lead-mapping',
         heading: 'Field Mapping',
         level: 2,
-        content: 'Clienter maps standard Meta lead form fields automatically: name, email, phone number, and company. Custom fields from your lead form are stored in the client\'s notes. You can customize field mapping from the integration settings to route specific form fields to specific Clienter client fields.'
+        content: 'Name, email, phone, and company are matched automatically. Answers to your own questions are kept on the lead as extra fields. You can change what goes where on the Fields tab of the connection.'
+      },
+      {
+        id: 'repeat-leads',
+        heading: 'When the Same Person Enquires Again',
+        level: 3,
+        content: 'If a lead with the same email or phone number is already on your board, Clienter can add a note to that lead instead of creating a second one. You can turn this on or off under Routing.'
       },
       {
         id: 'troubleshooting',
         heading: 'Troubleshooting',
         level: 3,
-        content: 'If leads are not appearing, check the following: verify the Facebook Page is connected and shows a green status indicator; confirm your Meta Business account has an active ad campaign with a lead form; check that the lead form is published (draft forms do not send leads); review the integration log at Settings → Integrations → Meta Lead Ads → Activity Log for error details.',
-        callout: { type: 'tip', text: 'Use Meta\'s built-in "Test Lead" tool in Ads Manager to send a test submission and verify the connection works end to end.' }
+        content: 'If leads are not arriving, open the connection in Leads → Integrations. Check that the Page is switched on and that the connection does not ask you to reconnect. The Activity tab lists every lead received and any error, and you can retry the ones that failed. If you added a new Page or form, press Refresh Pages.',
+        callout: { type: 'tip', text: 'Use "Send test lead" to check the connection without spending on an ad.' }
       }
     ],
     faqs: [
-      { q: 'Does this work with Instagram Lead Ads too?', a: 'Yes. Instagram Lead Ads connected to a Facebook Page are included automatically.' },
-      { q: 'Can I import historical leads?', a: 'No. Only new leads submitted after the integration is connected are imported. For historical data, export a CSV from Meta and import it into Clienter manually.' }
+      { q: 'Does this work with Instagram Lead Ads too?', a: 'Yes. Lead forms shown on Instagram belong to your Facebook Page, so they come in the same way.' },
+      { q: 'Can I import historical leads?', a: 'Yes. When you switch a Page on, you can import its leads from up to about the last 90 days.' },
+      { q: 'What happens if my plan ends?', a: 'New leads are held rather than lost. You can release them to your board after you upgrade again.' }
     ],
     relatedLinks: [
       { title: 'IndiaMART Integration', href: '/docs/integrations/indiamart' },
@@ -554,8 +547,8 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
     slug: 'integrations/indiamart',
     title: 'IndiaMART Integration',
     metaTitle: 'IndiaMART Lead Integration — Clienter Docs',
-    metaDescription: 'Automatically import IndiaMART buyer enquiries into Clienter — connect your IndiaMART seller account and receive leads in real time.',
-    planBadge: 'Ultra',
+    metaDescription: 'Import IndiaMART buyer enquiries into your Clienter pipeline automatically by connecting your seller account. Available on the Pro and Ultra plans.',
+    planBadge: 'Pro',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Integrations', href: '/docs/integrations' },
@@ -566,36 +559,36 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
         id: 'overview',
         heading: 'What IndiaMART Integration Does',
         level: 2,
-        content: 'If you receive buyer enquiries on IndiaMART, this integration pipes them directly into Clienter as new client leads. Each enquiry creates a client record with the buyer\'s name, phone, email, city, and product interest. No more checking the IndiaMART dashboard separately.',
-        planBadge: 'Ultra'
+        content: 'Buyer enquiries from IndiaMART arrive on your Clienter board as leads, with the details IndiaMART shares: name, phone, email, city, the product, and the message. Available on Pro and Ultra.',
+        planBadge: 'Pro'
       },
       {
         id: 'setup',
         heading: 'Connecting IndiaMART',
         level: 2,
-        content: 'IndiaMART uses a CRM API key for integration. Follow these steps to connect.',
+        content: 'There are two ways to receive enquiries, and you can use both. The CRM key lets Clienter fetch them on a schedule. The Push URL lets IndiaMART send them the moment they come in.',
         steps: [
-          'Log in to your IndiaMART seller dashboard.',
-          'Go to Lead Manager → CRM Integration and generate your API key (also called the CRM key or GLUSR key).',
-          'Copy the API key.',
-          'In Clienter, go to Settings → Integrations → IndiaMART.',
-          'Paste your API key and click "Connect".',
-          'Clienter validates the key and begins syncing new leads.'
+          'Go to Leads → Integrations.',
+          'Pick IndiaMART under "Add a source".',
+          'Paste your CRM key. You find it at seller.indiamart.com under Lead Manager → CRM API.',
+          'Choose whether to bring in enquiries from the last 24 hours, 3 days, or 7 days.',
+          'Create the connection.',
+          'For instant delivery, copy the Push URL from the Setup tab and paste it in IndiaMART under Lead Manager → Import/Export Leads → Push API.'
         ],
-        callout: { type: 'info', text: 'The IndiaMART API key is specific to your seller account. If you have multiple IndiaMART accounts, connect each one separately.' }
+        callout: { type: 'info', text: 'The CRM key is optional if you use the Push URL. It is stored encrypted. One IndiaMART account can be connected per workspace.' }
       },
       {
         id: 'sync-details',
         heading: 'How Lead Sync Works',
         level: 2,
-        content: 'Clienter polls the IndiaMART API every 10 minutes for new enquiries. Each new buyer enquiry is created as a client record with a "IndiaMART" source label. Duplicate detection is based on phone number — if a buyer has already been added from a previous enquiry, the new enquiry is attached as a note to the existing client rather than creating a duplicate.'
+        content: 'With the Push URL, enquiries arrive as they happen. With the CRM key, Clienter checks for new ones about every 15 minutes, and you can press "Sync now" when you do not want to wait. If the same phone number or email is already on your board, the new enquiry can be added to that lead as a note instead of creating a second one. You control this under Routing, along with the stage and the person new leads go to.'
       },
       {
         id: 'limitations',
         heading: 'Limitations',
         level: 3,
-        content: 'The IndiaMART CRM API provides leads from the last 7 days only. Historical enquiries older than 7 days are not available for import. The API has a rate limit set by IndiaMART, so very high-volume sellers may experience slight delays. Buy-lead responses sent from within Clienter are not synced back to IndiaMART — you still need to respond on IndiaMART separately if required.',
-        callout: { type: 'warning', text: 'If you regenerate your IndiaMART API key, the old key stops working immediately. Update it in Clienter Settings → Integrations → IndiaMART to avoid missing leads.' }
+        content: 'The first import can go back up to 7 days. For anything older, export the enquiries from IndiaMART and import the file into Leads. Replies are not sent back to IndiaMART from Clienter.',
+        callout: { type: 'warning', text: 'If you create a new CRM key in IndiaMART, paste it into the connection in Clienter. If IndiaMART rejects a key, the connection asks you to reconnect.' }
       }
     ],
     relatedLinks: [
@@ -609,7 +602,7 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
     slug: 'integrations/webhook',
     title: 'Webhook Integration',
     metaTitle: 'Webhook Integration for Custom Lead Sources — Clienter Docs',
-    metaDescription: 'Send leads from any source to Clienter using webhooks — connect Zapier, Make, custom forms, or any tool that sends HTTP POST requests.',
+    metaDescription: 'Send leads from Zapier, Make, Pabbly, your own form or any tool that makes web requests into Clienter. Fields, responses, limits and signatures.',
     planBadge: 'Pro',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
@@ -621,40 +614,49 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
         id: 'overview',
         heading: 'What Webhooks Do',
         level: 2,
-        content: 'A webhook gives you a unique URL that accepts HTTP POST requests with lead data in JSON format. When Clienter receives a valid POST to your webhook URL, it creates a new client record automatically. This is the most flexible integration — it works with Zapier, Make (Integromat), n8n, custom scripts, third-party forms, and any platform that supports outgoing webhooks.',
+        content: 'A webhook is a private URL that accepts leads from other tools. Anything that can send a web request can use it: Zapier, Make, Pabbly, a form builder, or your own code. Each valid request creates a lead on your board. Available on Pro and Ultra.',
         planBadge: 'Pro'
       },
       {
         id: 'setup',
         heading: 'Getting Your Webhook URL',
         level: 2,
-        content: 'Each Clienter account gets a unique webhook endpoint.',
+        content: 'An owner or admin of the workspace creates the URL.',
         steps: [
-          'Go to Settings → Integrations → Webhooks.',
-          'Click "Generate Webhook URL". Your unique URL is displayed.',
-          'Copy the URL and paste it into your lead source (Zapier, Make, a custom form handler, etc.).',
-          'Optionally, set a default label or pipeline stage for leads arriving via this webhook.',
-          'Send a test POST to verify the connection.'
+          'Go to Leads → Integrations.',
+          'Pick Webhook under "Add a source".',
+          'Give it a name you will recognise, such as "LinkedIn via Zapier", and create the connection.',
+          'Copy the URL from the Setup tab and paste it into the other tool.',
+          'Under Routing, choose the lead source, the stage, and the person new leads go to.',
+          'Send a test lead, then check the Activity tab.'
         ],
-        callout: { type: 'tip', text: 'You can generate multiple webhook URLs to distinguish leads from different sources — each URL can have its own default label.' }
+        callout: { type: 'tip', text: 'Create one webhook for each source. Each has its own URL, lead source, stage, and owner, so you can see where leads come from.' }
       },
       {
         id: 'payload-format',
-        heading: 'Payload Format',
+        heading: 'What to Send',
         level: 2,
-        content: 'Send a JSON POST with Content-Type: application/json. Required fields: `name` (string). Optional fields: `email` (string), `phone` (string), `company` (string), `source` (string — shown as the lead source label), `notes` (string). Example: `{ "name": "Priya Sharma", "email": "priya@example.com", "phone": "+919876543210", "source": "Webinar Signup" }`. Unknown fields are stored in the client\'s notes for reference.',
-        callout: { type: 'info', text: 'The webhook returns HTTP 200 on success with the created client\'s ID, or HTTP 400 with an error message if validation fails.' }
+        content: 'Send a POST request with JSON or normal form data. Clienter recognises common field names for name, email, phone, company, city, budget, and message. No single field is required, but at least one of these must be there. Anything else is kept on the lead as an extra field, and you can change the matching on the Fields tab. Example: { "name": "Priya Sharma", "email": "priya@example.com", "phone": "+919876543210", "message": "Need a new website" }. You can also send a list of up to 25 leads in one request. The body can be up to 64 KB, and files are ignored.',
+        callout: { type: 'info', text: 'Add an external_id with your own unique id for the lead. If your tool sends the same lead twice, Clienter creates it only once.' }
+      },
+      {
+        id: 'responses',
+        heading: 'Responses',
+        level: 2,
+        content: 'A successful request returns HTTP 200 with { "ok": true, "received": 1 }. Error codes: 401 when the signature is wrong, 404 when the URL is not valid, 413 when the body is too large, 422 when no lead details were found, and 429 when you send too fast. The Activity tab shows what arrived and lets you retry a lead that failed.'
       },
       {
         id: 'security',
         heading: 'Webhook Security',
         level: 3,
-        content: 'Each webhook URL contains a unique token that authenticates requests. Treat it like a password — do not share it publicly. If a webhook URL is compromised, you can regenerate it from the integration settings. The old URL stops working immediately. For additional security, you can restrict incoming requests to specific IP addresses from the webhook settings.'
+        content: 'The URL contains a secret token, so treat it like a password. If it leaks, create a new URL from the Setup tab. The old one stops working right away, so update the tools that use it. For more protection, turn on "Require a signature". Each request must then carry the header X-Clienter-Signature with sha256= followed by the HMAC-SHA256 of the raw body, made with your signing secret.'
       }
     ],
     faqs: [
-      { q: 'Can I receive data other than leads via webhook?', a: 'Currently, webhooks are designed for lead/client creation only. Project and invoice creation via webhook is on the roadmap.' },
-      { q: 'Is there a rate limit?', a: 'Yes. Webhooks accept up to 100 requests per minute per URL. If you exceed this, requests receive HTTP 429 and should be retried after 60 seconds.' }
+      { q: 'Can I receive data other than leads via webhook?', a: 'No. Webhooks create leads only. When a lead says yes, convert it to a client in Clienter.' },
+      { q: 'Is there a rate limit?', a: 'Yes. Each URL accepts up to 120 requests a minute and 2,000 an hour. Above that the request gets HTTP 429, so wait and send it again.' },
+      { q: 'What if the same person is sent twice?', a: 'If the email or phone number is already on your board, Clienter can add a note to that lead instead of creating a second one. You control this under Routing.' },
+      { q: 'Does Clienter send webhooks out?', a: 'No. This webhook only receives leads.' }
     ],
     relatedLinks: [
       { title: 'Contact Form', href: '/docs/integrations/contact-form' },
@@ -666,8 +668,8 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
   'integrations/contact-form': {
     slug: 'integrations/contact-form',
     title: 'Website Contact Form',
-    metaTitle: 'Embeddable Contact Form — Clienter Lead Capture',
-    metaDescription: 'Add a lead capture form to your website that sends submissions directly to Clienter — embeddable HTML snippet, no backend required.',
+    metaTitle: 'Website Contact Form to CRM: Clienter Lead Capture',
+    metaDescription: 'Send every enquiry from your website form to Clienter with one line of code, or share a hosted form link. Setup, what is captured, and spam limits.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Integrations', href: '/docs/integrations' },
@@ -676,37 +678,48 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
     sections: [
       {
         id: 'overview',
-        heading: 'What the Contact Form Does',
+        heading: 'Two Ways to Capture Website Enquiries',
         level: 2,
-        content: 'Clienter provides an embeddable contact form that you can add to any website. When a visitor fills it out, their information is sent to Clienter and a new client record is created in your account. No server-side code needed — just paste the HTML snippet and you are live.'
+        content: 'If your website already has a contact form, connect it with one line of code. Every enquiry is then copied to your leads in Clienter, and your form keeps working as it does now. This is a lead source on Pro and Ultra. If you do not have a form, create a hosted form in Clienter and share its link. That works on every plan.'
       },
       {
         id: 'setup',
-        heading: 'Adding the Form to Your Website',
+        heading: 'Connecting the Form You Already Have',
         level: 2,
-        content: 'Get your embed code and paste it into your website.',
+        content: 'You do not need a new form or a backend.',
         steps: [
-          'Go to Settings → Integrations → Contact Form.',
-          'Customize the form fields — choose which fields to show (name, email, phone, company, message).',
-          'Optionally set a default label for leads arriving through the form.',
-          'Copy the generated HTML embed code.',
-          'Paste the code into your website\'s HTML where you want the form to appear.',
-          'Test by submitting the form on your website and checking your Clienter inbox.'
+          'Go to Leads → Integrations.',
+          'Pick Website contact form under "Add a source" and create the connection.',
+          'Copy the line of code from the Setup tab. If you use an AI website builder, copy the ready-made prompt instead.',
+          'Paste the code just before the closing body tag of your site.',
+          'Under Routing, choose the stage and the person new leads go to.',
+          'Fill in the form on your site once and check that the lead appears.'
         ],
-        callout: { type: 'tip', text: 'The form works on any website — WordPress, Wix, Squarespace, static HTML, React, or any other platform that allows custom HTML.' }
+        callout: { type: 'tip', text: 'It works on any site where you can add a script tag, including WordPress, Webflow, and hand-coded sites.' }
+      },
+      {
+        id: 'what-is-captured',
+        heading: 'What Is Captured',
+        level: 2,
+        content: 'The code watches for forms on your page. When someone submits a form with an email or phone number filled in, a copy of the answers goes to Clienter. Passwords, card numbers, and files are never sent, and forms with a password field are skipped. The code does not change how your form looks.'
       },
       {
         id: 'customization',
-        heading: 'Styling the Form',
+        heading: 'Choosing Which Forms Are Captured',
+        level: 3,
+        content: 'To capture one form only, add data-form with its selector to the script tag, for example data-form="#contact". To leave a form out, add the attribute data-clienter-ignore to that form. If your site sends the form with its own JavaScript, call window.clienterCaptureLead with the name, email, phone, and message.'
+      },
+      {
+        id: 'hosted-form',
+        heading: 'Using a Hosted Form Link Instead',
         level: 2,
-        content: 'The embed code uses minimal default styling that adapts to most websites. You can override the CSS by targeting the `.clienter-form` class and its child elements. The form also supports a `data-theme="dark"` attribute if your website has a dark background. For advanced control, use the webhook integration instead and build your own form UI.'
+        content: 'On the Leads page, choose "Collect form". You get a link to a form hosted by Clienter that you can put behind a button, in your bio, or in a WhatsApp message. It asks for name, phone, email, and message. You can add company, location, budget, and your own questions, change the thank-you message, and choose the stage and owner for new leads. You can pause the form at any time.'
       },
       {
         id: 'spam-protection',
         heading: 'Spam Protection',
         level: 3,
-        content: 'The embedded form includes a hidden honeypot field and rate limiting to block bot submissions. Submissions from the same IP address are limited to 5 per hour. If you receive spam despite these measures, you can enable email verification — the visitor receives a confirmation email and the lead is only created after they click the link.',
-        callout: { type: 'info', text: 'Email verification adds friction but dramatically reduces spam. Enable it from Settings → Integrations → Contact Form → Spam Protection.' }
+        content: 'Both options limit how many times one visitor can submit in a short time. Hosted forms also ask for a CAPTCHA when a form becomes unusually busy. If the code for your website form is misused, generate a new one from the Setup tab. The old code stops working, so replace it on your site.'
       }
     ],
     relatedLinks: [
@@ -720,7 +733,7 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
     slug: 'integrations/review-badge',
     title: 'Embeddable Review Badge',
     metaTitle: 'Review Badge for Your Website — Clienter Docs',
-    metaDescription: 'Display a trust badge on your website showing your Clienter review rating — embeddable, auto-updating, and available on all plans.',
+    metaDescription: 'Show your Clienter star rating and review count on your website. Copy one snippet, paste it in, and it stays up to date. Available on all plans.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Integrations', href: '/docs/integrations' },
@@ -731,34 +744,34 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
         id: 'overview',
         heading: 'What the Review Badge Is',
         level: 2,
-        content: 'The review badge is a small, embeddable widget that displays your average client review rating and total review count on your website. It updates automatically as clients leave new reviews through the Clienter Client Portal. It serves as social proof — visitors see real feedback from your clients right on your site.'
+        content: 'The review badge is a small block for your website that shows your average star rating and how many reviews you have on Clienter. It links to your public Clienter page, where visitors can read the reviews. It is available on every plan.'
       },
       {
         id: 'setup',
         heading: 'Adding the Badge to Your Website',
         level: 2,
-        content: 'Get the badge code and embed it on your site.',
+        content: 'Copy the code once and paste it where the badge should appear.',
         steps: [
-          'Go to Settings → Integrations → Review Badge.',
-          'Choose a badge style — compact (star rating only), standard (stars + review count), or detailed (stars + count + latest review snippet).',
-          'Choose light or dark theme to match your website.',
-          'Copy the embed code.',
-          'Paste it into your website HTML where you want the badge to appear.'
-        ]
+          'Go to Settings → Organization, or to the Visibility & share tab of your business page.',
+          'Find the reviews badge card.',
+          'Copy the code.',
+          'Paste it into your website\'s HTML where you want the badge.'
+        ],
+        callout: { type: 'info', text: 'There is one badge design, with a white background. It has no style or colour settings.' }
       },
       {
         id: 'how-it-works',
         heading: 'How It Updates',
         level: 2,
-        content: 'The badge loads dynamically from Clienter\'s servers each time a visitor views your page. It always shows the latest rating and review count. There is no caching delay — new reviews are reflected within minutes. The badge makes a single lightweight API call and has no impact on your website\'s page speed.',
-        callout: { type: 'info', text: 'The badge only shows reviews from clients who have submitted reviews through the Client Portal. It does not pull reviews from Google, Facebook, or other platforms.' }
+        content: 'The badge loads your current rating each time someone opens your page. A new review can take an hour or so to show, because the numbers are cached for speed. You never need to change the code.',
+        callout: { type: 'info', text: 'The badge only counts reviews left on Clienter. It does not include reviews from Google, Facebook, or other sites.' }
       },
       {
         id: 'collecting-reviews',
         heading: 'Getting Reviews from Clients',
         level: 3,
-        content: 'To build up your badge rating, ask clients to leave reviews through their portal. You can send a review request from any client\'s profile page using the "Request Review" button. Clients receive an email with a direct link to the review form. Reviews include a 1–5 star rating and an optional written comment.',
-        callout: { type: 'tip', text: 'The best time to request a review is right after delivering a milestone or completing a project — clients are most likely to respond when work is fresh.' }
+        content: 'Clients leave reviews from their client portal. Mark the project as Completed, open its Reviews card, and copy the link or send it by WhatsApp. A review is a rating from 1 to 5 stars with an optional comment.',
+        callout: { type: 'tip', text: 'Ask soon after handover, while the work is fresh in the client\'s mind.' }
       }
     ],
     relatedLinks: [
@@ -772,8 +785,8 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
 
   'portal': {
     slug: 'portal',
-    title: 'Client Portal',
-    metaTitle: 'Client Portal — Clienter Docs',
+    title: 'Client portal overview',
+    metaTitle: 'Client Portal Overview: What Clients See',
     metaDescription: 'Give your clients a professional portal to view projects, invoices, files, messages, and more — included with every Clienter plan.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
@@ -784,7 +797,7 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
         id: 'what-is-portal',
         heading: 'What Is the Client Portal?',
         level: 2,
-        content: 'The Client Portal is a dedicated, branded space where your clients can log in to view their projects, invoices, files, messages, tasks, and deliverables. It replaces endless email threads and "can you send me that file again" messages with a single link your client can bookmark. Every Clienter plan includes portal access — Free allows 1 portal client, while Pro and Ultra offer unlimited portal clients.'
+        content: 'The Client Portal is a dedicated, branded space where your clients can log in to view their projects, invoices, files, messages, tasks, and deliverables. It replaces endless email threads and "can you send me that file again" messages with a single link your client can bookmark. Every Clienter plan includes portal access. The number of clients you can invite depends on your plan.'
       },
       {
         id: 'why-use-portal',
@@ -796,7 +809,7 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
         id: 'portal-plans',
         heading: 'Portal Access by Plan',
         level: 2,
-        content: '**Free** — 1 client with portal access. **Pro** — Unlimited clients with portal access. **Ultra** — Unlimited clients with portal access plus custom domain support (e.g., portal.youragency.com instead of the default Clienter URL).',
+        content: 'The portal is on every plan. Higher plans let you invite more clients, and the current numbers are on the pricing page. Pro and Ultra remove the "Powered by Clienter" line from the portal. Ultra adds white-label branding and your own domain (for example, portal.youragency.com instead of the default Clienter URL).',
         callout: { type: 'info', text: 'Portal access is per client, not per project. Once a client has portal access, they can see all projects, invoices, and files associated with their account.' }
       }
     ],
@@ -812,7 +825,7 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
   'portal/overview': {
     slug: 'portal/overview',
     title: 'What Your Clients See',
-    metaTitle: 'Client Portal Overview — What Clients See in Clienter',
+    metaTitle: 'Inside the Client Portal Dashboard | Clienter Docs',
     metaDescription: 'A walkthrough of what your clients see when they log into their Clienter portal — projects, invoices, files, messages, and deliverables.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
@@ -843,7 +856,7 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
         id: 'branding',
         heading: 'Branding & Customization',
         level: 3,
-        content: 'The portal displays your business name and logo. On Ultra, you can also use a custom domain so the portal URL matches your brand. Colors and layout follow a clean, neutral design that works well with any brand identity.'
+        content: 'The portal displays your business name. On Ultra, you can white-label it with your logo and brand color, and use a custom domain so the portal URL matches your brand. Colors and layout follow a clean, neutral design that works well with any brand identity.'
       }
     ],
     relatedLinks: [
@@ -889,16 +902,16 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
         id: 'custom-domain',
         heading: 'Custom Domain Setup',
         level: 2,
-        content: 'Ultra plan users can serve the client portal from a custom domain like portal.youragency.com.',
+        content: 'Ultra includes serving the client portal from your own domain, such as portal.youragency.com, at no extra cost. Our team sets it up with you.',
         steps: [
-          'Go to Settings → Portal → Custom Domain.',
-          'Enter your desired subdomain (e.g., portal.youragency.com).',
-          'Add the CNAME record shown to your DNS provider.',
-          'Click "Verify DNS". Clienter checks the record and provisions an SSL certificate.',
-          'Once verified, all portal links use your custom domain.'
+          'Open the custom domain card in your Brand settings.',
+          'Message us from the card with the domain you want to use.',
+          'Add the DNS record we send you at your DNS provider.',
+          'We check the record and attach the domain.',
+          'Once it is live, your portal links use your custom domain.'
         ],
         planBadge: 'Ultra',
-        callout: { type: 'info', text: 'DNS propagation can take up to 48 hours. If verification fails, wait and try again. The CNAME must point to portal.clienter.co.in.' }
+        callout: { type: 'info', text: 'DNS changes can take up to 48 hours to spread.' }
       },
       {
         id: 'resend-invitation',
@@ -935,7 +948,7 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
         id: 'invoices',
         heading: 'Invoices',
         level: 2,
-        content: 'Published invoices appear in the portal with amount, due date, and payment status (paid, pending, overdue). Clients can download invoices as PDF. If you have enabled online payment collection, clients can pay invoices directly from the portal.'
+        content: 'Published invoices appear in the portal with amount, due date, and payment status. Clients can download invoices as PDF. Clients pay you directly, and Clienter records the payment. A client can also tell you they have paid and attach proof from the portal.'
       },
       {
         id: 'files-documents',
@@ -966,14 +979,14 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
         id: 'reviews',
         heading: 'Reviews',
         level: 3,
-        content: 'Clients can leave a review from their portal — a 1–5 star rating and an optional comment. Reviews feed into your review badge and public profile. You can send a review request from the client\'s profile to prompt them.'
+        content: 'Clients can leave a review from their portal: a rating from 1 to 5 stars and an optional comment. One-off projects can be reviewed once they are completed, and retainers at any time. Reviews appear on your business page and in your review badge. To ask for one, open the project\'s Reviews card and send the client the link.'
       },
       {
         id: 'secrets',
         heading: 'Secrets',
         level: 3,
-        content: 'The Secrets section is an encrypted vault for sharing sensitive information like passwords, API keys, server credentials, and license keys. Both you and the client can add secrets. Secrets are encrypted at rest and shown only after clicking "Reveal". They are never included in email notifications or exports.',
-        callout: { type: 'warning', text: 'Secrets are stored encrypted, but we recommend rotating credentials after a project ends. Do not use the secrets vault for payment card numbers or banking credentials.' }
+        content: 'The Secrets section is an encrypted vault for sharing sensitive information like passwords, API keys, server credentials, and license keys. Both you and the client can add secrets. Secrets are encrypted in the browser before they are sent, so Clienter stores only the encrypted version.',
+        callout: { type: 'warning', text: 'We recommend rotating credentials after a project ends. Do not use the secrets vault for payment card numbers or banking credentials.' }
       }
     ],
     relatedLinks: [
@@ -1051,7 +1064,7 @@ export const BILLING_INTEGRATIONS_PORTAL_DOCS: Record<string, DocPage> = {
         id: 'notification-types',
         heading: 'What Triggers a Notification',
         level: 2,
-        content: 'Clients receive notifications for: new messages from you or your team, new invoices published to the portal, project status changes (e.g., moved to "completed"), new files or documents shared, deliverables ready for review, task assignments and due date reminders, and review requests. Each notification type can be enabled or disabled by the client from their portal settings.'
+        content: 'Clients receive notifications for: new messages from you or your team, new invoices published to the portal, project status changes (e.g., moved to "completed"), new files or documents shared, deliverables ready for review, and task assignments and due date reminders. Each notification type can be enabled or disabled by the client from their portal settings.'
       },
       {
         id: 'email-notifications',

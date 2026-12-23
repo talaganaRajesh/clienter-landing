@@ -5,7 +5,7 @@ export const POST: BlogPost = {
   title: 'How to Price a Website Project (Without Guessing)',
   metaTitle: 'How to Price a Website Project',
   description:
-    'A practical method for quoting website builds — hourly vs fixed vs value pricing, how to build a quote from scope, what to charge in India and abroad, and the clauses that protect the price.',
+    'How to quote a website build: hourly, fixed or value pricing, building a quote from scope, rates in India and abroad, and clauses that protect the price.',
   date: '2026-11-22',
   author: 'Talagana Rajesh',
   category: 'Web & software projects',
@@ -85,5 +85,6 @@ export const POST: BlogPost = {
     { href: '/blog/how-to-prevent-scope-creep', label: 'How to prevent scope creep', desc: 'Protecting a fixed price after it’s agreed.' },
     { href: '/blog/website-project-milestone-payments', label: 'Milestone payments', desc: 'Structuring payments so cash tracks delivery.' },
     { href: '/features/invoicing', label: 'Invoicing', desc: 'Deposits, balances and GST-ready invoices.' },
+    { href: '/tools/project-cost-calculator', label: 'Project cost calculator', desc: 'Estimate cost and margin before you quote.' },
   ],
 }

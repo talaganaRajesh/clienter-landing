@@ -5,7 +5,7 @@ export const CLIENTER_VS_QUICKBOOKS: ComparePageConfig = {
   path: '/compare/clienter-vs-quickbooks',
   competitor: 'QuickBooks',
   competitorCategory: 'accounting software',
-  metaTitle: 'Clienter vs QuickBooks for Freelancers (India, 2026)',
+  metaTitle: 'Clienter vs QuickBooks for Freelancers (India)',
   metaDescription:
     'Clienter vs QuickBooks compared — client management and GST invoicing vs full accounting. See which an Indian freelancer or agency actually needs.',
   keywords: ['clienter vs quickbooks', 'quickbooks alternative india', 'quickbooks vs clienter'],
@@ -66,7 +66,7 @@ export const CLIENTER_VS_QUICKBOOKS: ComparePageConfig = {
     heading: 'Pricing and the India question',
     body: [
       'Because QuickBooks stopped serving new Indian customers in 2023, price is almost beside the point for someone in India starting fresh — availability is the bigger issue. Verify the current status directly with Intuit before relying on it.',
-      'Clienter is available to new Indian users today, starting free (up to 3 clients and 5 projects, full pipeline, invoicing, and meetings), with Pro at $19/month (₹399 in India) and Ultra at $39/month (₹799 in India). For full accounting, pair Clienter with a GST accounting tool like Zoho Books or your CA — Clienter handles the client, project, and invoicing side.',
+      'Clienter is available to new Indian users today, starting free (the full pipeline, invoicing, and meetings included), with Pro at $19/month (₹399 in India) and Ultra at $39/month (₹799 in India). For full accounting, pair Clienter with a GST accounting tool like Zoho Books or your CA — Clienter handles the client, project, and invoicing side.',
     ],
   },
   chooseClienter: {

@@ -39,8 +39,9 @@ export const CLIENTER_VS_HONEYBOOK: ComparePageConfig = {
   intro: {
     heading: 'A booking-led creative suite vs a whole-agency workspace',
     body: [
-      'HoneyBook is a client-flow platform for creatives and service businesses — photographers, event planners, designers, coaches. Its strength is the front half of the relationship: a branded enquiry form, a beautiful proposal, a contract with e-signature, a deposit taken on the spot, and automations that carry someone from first enquiry to a booked, paid job without you touching it. It is mature, well-designed and has a large, loyal base.',
-      'Clienter covers the same ground and then keeps going past the booking. Leads on a pipeline, AI-assisted quotations, e-signed contracts, projects on Kanban boards with budgets and assignees, a branded client portal, invoices in about 30 currencies with payment tracking and reminders, team payouts and payroll, and a cash forecast. The centre of gravity is different: HoneyBook is organised around winning the job, Clienter around running a book of clients and a small team.',
+      'Clienter is client management software for people who build websites and software; HoneyBook is a client-flow suite for creatives and service businesses. Clienter has a Free plan and starts paid at $19 a month, or ₹399 in India. HoneyBook listed plans from $36 a month on 4 October 2026.',
+      'HoneyBook’s users are photographers, event planners, designers and coaches. Its strength is the front half of the relationship: a branded enquiry form, a beautiful proposal, a contract with e-signature, a deposit taken on the spot, and automations that carry someone from first enquiry to a booked, paid job without you touching it. It is mature, well-designed and has a large, loyal base.',
+      'Clienter covers the same ground and then keeps going past the booking. Leads on a pipeline, AI-assisted quotations, e-signed contracts, projects on Kanban boards with budgets and assignees, a branded client portal, invoices in 38 currencies with payment tracking, invoice reminders on Pro and Ultra, team payouts, payroll on Ultra, and a cash forecast. The centre of gravity is different: HoneyBook is organised around winning the job, Clienter around running a book of clients and a small team.',
       'The honest framing. If you are a solo creative in the US or Canada and what you want is the most polished possible path from enquiry to signed-and-paid, HoneyBook does that better than we do. If you run several clients at once, have people working with you, need to see who owes you what, or are billing from outside the US, Clienter is the better shape — and there is a free plan to test that claim with.',
     ],
   },
@@ -81,7 +82,7 @@ export const CLIENTER_VS_HONEYBOOK: ComparePageConfig = {
     },
     {
       feature: 'Automations',
-      clienter: 'Lighter — reminders, retainer auto-invoicing',
+      clienter: 'Lighter — invoice reminders and retainer auto-invoicing on Pro and Ultra',
       other: 'Strong and mature',
     },
     {
@@ -96,9 +97,9 @@ export const CLIENTER_VS_HONEYBOOK: ComparePageConfig = {
     },
   ],
   clienterPros: [
-    'Free forever plan with the whole product in it, no card',
+    'Free forever plan with the core tools in it, no card',
     'One flat price rather than a per-seat bill as your team grows',
-    'Invoices in about 30 currencies, a different one per client, plus GST-compliant invoices for India',
+    'Invoices in 38 currencies, a different one per client, plus GST-compliant invoices for India',
     'Projects, team assignments, payouts and payroll — the half of the job that comes after the booking',
     'A branded client portal on every plan, and your own domain on Ultra',
   ],
@@ -124,7 +125,7 @@ export const CLIENTER_VS_HONEYBOOK: ComparePageConfig = {
     heading: 'Pricing: tiered USD subscription vs one flat price in two currencies',
     body: [
       'HoneyBook’s own pricing page, read on 4 October 2026, listed three plans billed in US dollars: Starter at $36 a month, Essentials at $59 and Premium at $129, each cheaper paid annually ($29, $49 and $109). There is a free trial but no free-forever plan. Promotional rates were also showing on that page when we read it, so treat those figures as list prices and check the page yourself — it is linked below.',
-      'Clienter is $19 a month for Pro and $39 for Ultra, billed in USD through PayPal, or ₹399 and ₹799 a month billed in INR through Razorpay if you are in India. Free is free forever and includes the whole product for up to 3 clients and 5 projects. Pro covers 20 clients, 40 projects and 5 team members at one flat price — the price does not move when you add the fifth person.',
+      'Clienter is $19 a month for Pro and $39 for Ultra, billed in USD through PayPal, or ₹399 and ₹799 a month billed in INR through Razorpay if you are in India. Free is free forever and includes the core tools. Paid plans raise the limits and add automation. Pro includes five team members at one flat price, so it does not move when you add the fifth person.',
       'The honest summary. Cost is not the only axis here. HoneyBook’s price buys payment processing built into the proposal, which is genuinely valuable if you are in the US or Canada. If you cannot use that, you are paying US-market prices for the parts you can use. Clienter is cheaper, flat, and covers the project-and-team half that HoneyBook leaves lighter — but you collect the money yourself.',
     ],
   },
@@ -136,7 +137,7 @@ export const CLIENTER_VS_HONEYBOOK: ComparePageConfig = {
       'Bill in a currency other than US dollars, or in several currencies',
       'Need GST-compliant invoices for Indian clients',
       'Want to pay your team from the same place you invoice clients',
-      'Want to try the whole product free, for as long as you like, before paying',
+      'Want to use the core tools free, for as long as you like, before paying',
     ],
   },
   chooseOther: {

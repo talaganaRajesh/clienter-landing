@@ -5,7 +5,7 @@ export const POST: BlogPost = {
   title: 'How to Manage Multiple Website Projects at Once',
   metaTitle: 'How to Manage Multiple Website Projects',
   description:
-    'A working system for running four or five client websites in parallel — capacity planning, a single status view, handling the stalled project, batching, and what to do when everything is due the same week.',
+    'Run four or five client websites in parallel: capacity planning, one status view, handling stalled projects, batching and deadline collisions.',
   date: '2026-11-22',
   author: 'Talagana Rajesh',
   category: 'Web & software projects',

@@ -11,7 +11,7 @@ import { Band, Title, Card } from '@/components/landing/lp'
 import { JsonLd } from '@/components/marketing/JsonLd'
 import { breadcrumbSchema } from '@/lib/structured-data'
 import { DocsSearch } from '@/components/docs/DocsSearch'
-import { buildSearchIndex } from '@/lib/docs/content'
+import { buildSearchIndex, getHelpArticle } from '@/lib/docs/content'
 import { HELP_CATEGORIES } from '@/lib/docs/sections'
 
 export const metadata: Metadata = buildMetadata({
@@ -53,9 +53,8 @@ export default function HelpPage() {
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {HELP_CATEGORIES.map((cat) => {
               const Icon = CATEGORY_ICONS[cat.icon] ?? FileText
-              const href = cat.articles.length > 0 ? `/help/${cat.articles[0]}` : '/contact'
               return (
-                <Link key={cat.slug} href={href} className="group block h-full">
+                <div key={cat.slug} id={cat.slug} className="h-full scroll-mt-28">
                   <Card className="h-full p-6" dots={false}>
                     <div className="flex h-10 w-10 items-center justify-center rounded-xl lp-tile">
                       <Icon className="h-5 w-5" />
@@ -66,13 +65,30 @@ export default function HelpPage() {
                     <p className="mt-1 text-sm text-lp-copy leading-relaxed">
                       {cat.description}
                     </p>
-                    {cat.articles.length > 0 && (
-                      <p className="mt-3 text-xs font-semibold text-lp-brand">
-                        {cat.articles.length} article{cat.articles.length !== 1 ? 's' : ''}
-                      </p>
-                    )}
+                    <ul className="mt-4 space-y-2">
+                      {cat.articles.map((slug) => (
+                        <li key={slug}>
+                          <Link
+                            href={`/help/${slug}`}
+                            className="text-sm font-medium text-lp-brand hover:text-lp-brandDeep"
+                          >
+                            {getHelpArticle(slug)?.title ?? slug}
+                          </Link>
+                        </li>
+                      ))}
+                      {cat.articles.length === 0 && (
+                        <li>
+                          <Link
+                            href="/help/contact"
+                            className="text-sm font-medium text-lp-brand hover:text-lp-brandDeep"
+                          >
+                            {cat.title}
+                          </Link>
+                        </li>
+                      )}
+                    </ul>
                   </Card>
-                </Link>
+                </div>
               )
             })}
           </div>

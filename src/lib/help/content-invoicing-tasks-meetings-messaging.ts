@@ -9,7 +9,7 @@ export const HELP_INVOICING_TASKS_MEETINGS_MESSAGING: Record<string, HelpArticle
     category: 'Invoicing & Payments',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Invoicing & Payments', href: '/help/invoicing' },
+      { label: 'Invoicing & Payments', href: '/help#invoicing' },
       { label: 'How do I create and send an invoice?', href: '/help/invoicing/create' }
     ],
     answer: 'You can create and send a professional invoice to any client in under a minute. Clienter automatically pulls in your business details, calculates totals, and lets you send the invoice via email — all from one screen.',
@@ -21,7 +21,7 @@ export const HELP_INVOICING_TASKS_MEETINGS_MESSAGING: Record<string, HelpArticle
       'If applicable, set a tax rate (GST, VAT, or custom) and any discount.',
       'Choose a due date. Clienter defaults to Net 15, but you can pick any date.',
       'Review the invoice preview to make sure everything looks right.',
-      'Click **Send Invoice**. Your client receives the invoice by email with a link to view and pay online.'
+      'Click **Send Invoice**. Your client receives the invoice by email with a link to view the invoice. They pay you directly, and you record the payment.'
     ],
     sections: [
       {
@@ -53,7 +53,7 @@ export const HELP_INVOICING_TASKS_MEETINGS_MESSAGING: Record<string, HelpArticle
       { title: 'How do I bill clients in a different currency?', href: '/help/invoicing/currency' }
     ],
     relatedDocs: [
-      { title: 'Invoicing overview', href: '/docs/features/invoicing' },
+      { title: 'Invoicing overview', href: '/docs/invoicing' },
       { title: 'Getting started with Clienter', href: '/docs/getting-started' }
     ]
   },
@@ -66,7 +66,7 @@ export const HELP_INVOICING_TASKS_MEETINGS_MESSAGING: Record<string, HelpArticle
     category: 'Invoicing & Payments',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Invoicing & Payments', href: '/help/invoicing' },
+      { label: 'Invoicing & Payments', href: '/help#invoicing' },
       { label: 'How do I record a payment?', href: '/help/invoicing/record-payment' }
     ],
     answer: 'When a client pays you, record the payment against the invoice to keep your books up to date. Clienter supports full payments, partial payments, and multiple payment methods.',
@@ -108,8 +108,8 @@ export const HELP_INVOICING_TASKS_MEETINGS_MESSAGING: Record<string, HelpArticle
       { title: 'How do payment reminders work?', href: '/help/invoicing/reminders' }
     ],
     relatedDocs: [
-      { title: 'Invoicing overview', href: '/docs/features/invoicing' },
-      { title: 'Managing clients', href: '/docs/features/clients' }
+      { title: 'Invoicing overview', href: '/docs/invoicing' },
+      { title: 'Managing clients', href: '/docs/clients' }
     ]
   },
 
@@ -117,50 +117,39 @@ export const HELP_INVOICING_TASKS_MEETINGS_MESSAGING: Record<string, HelpArticle
     slug: 'invoicing/reminders',
     title: 'How do payment reminders work?',
     metaTitle: 'Invoice Payment Reminders | Clienter Help',
-    metaDescription: 'Understand how Clienter sends automatic and manual payment reminders to clients with overdue or upcoming invoices.',
+    metaDescription: 'How payment reminders work in Clienter: one automatic email on the invoice due date, plus manual reminders you can send. On Pro and Ultra.',
     category: 'Invoicing & Payments',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Invoicing & Payments', href: '/help/invoicing' },
+      { label: 'Invoicing & Payments', href: '/help#invoicing' },
       { label: 'How do payment reminders work?', href: '/help/invoicing/reminders' }
     ],
-    answer: 'Clienter can send payment reminders to clients automatically when an invoice is approaching its due date or is overdue. You can also send a manual reminder at any time with one click.',
+    answer: 'On the Pro and Ultra plans, Clienter emails your client one automatic reminder on the day an unpaid invoice is due. You can also send a manual reminder from the invoice.',
     steps: [
-      'Go to **Settings → Invoice Defaults** to configure automatic reminders.',
-      'Enable **Auto Reminders** and choose when they fire — for example, 3 days before the due date, on the due date, and 7 days after.',
-      'Save your settings. Reminders apply to all new invoices going forward.',
+      'Add a due date when you create the invoice.',
+      'On the due date, Clienter emails the client if the invoice is still unpaid.',
       'To send a manual reminder for any invoice, open the invoice and click **Send Reminder**.'
     ],
     sections: [
       {
         id: 'auto-schedule',
-        heading: 'Automatic reminder schedule',
+        heading: 'Automatic reminder',
         level: 2,
-        content: 'You can set up to three automatic reminders per invoice: one before the due date, one on the due date, and one after. Each reminder sends a professional email to the client with the invoice details and a link to view and pay.'
+        content: 'The automatic reminder is sent once per invoice, on its due date, with the invoice PDF attached. It is available on Pro and Ultra.'
       },
       {
         id: 'manual-reminders',
         heading: 'Manual reminders',
         level: 2,
-        content: 'Open any unpaid invoice and click **Send Reminder** to fire off an email immediately. This is useful if a client hasn\'t responded to automatic reminders and you want to follow up directly.',
-        callout: {
-          type: 'tip',
-          text: 'Manual reminders include a personalized note field — use it to add context like "Hi Sarah, just following up on this invoice" to keep things friendly.'
-        }
+        content: 'Open any unpaid invoice and click **Send Reminder** to email the client right away. This is useful if the due date has passed and you want to follow up. Manual reminders for the same invoice must be at least 6 hours apart, and they need Pro or Ultra.'
       },
-      {
-        id: 'reminder-history',
-        heading: 'Tracking sent reminders',
-        level: 3,
-        content: 'Every reminder (automatic or manual) is logged in the invoice\'s activity timeline. You can see exactly when each reminder was sent so you never accidentally double-remind a client.'
-      }
     ],
     relatedLinks: [
       { title: 'How do I create and send an invoice?', href: '/help/invoicing/create' },
       { title: 'How does auto-invoicing work for retainers?', href: '/help/invoicing/auto-invoice' }
     ],
     relatedDocs: [
-      { title: 'Invoicing overview', href: '/docs/features/invoicing' }
+      { title: 'Invoicing overview', href: '/docs/invoicing' }
     ]
   },
 
@@ -172,31 +161,30 @@ export const HELP_INVOICING_TASKS_MEETINGS_MESSAGING: Record<string, HelpArticle
     category: 'Invoicing & Payments',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Invoicing & Payments', href: '/help/invoicing' },
+      { label: 'Invoicing & Payments', href: '/help#invoicing' },
       { label: 'How does auto-invoicing work for retainers?', href: '/help/invoicing/auto-invoice' }
     ],
-    answer: 'Auto-invoicing lets you set up recurring invoices for retainer clients. Clienter automatically creates and sends a new invoice at the start of each billing cycle — weekly, monthly, or on a custom schedule. This feature is available on Pro and Ultra plans.',
+    answer: 'Auto-invoicing bills your retainer clients for you. Clienter generates the retainer\'s invoice on its billing day each month and emails it to the client. This feature is available on Pro and Ultra plans.',
     steps: [
-      'Open the client you want to set up a retainer for.',
-      'Go to the **Invoices** tab and click **Set Up Recurring Invoice**.',
-      'Define the line items, amount, and tax for the recurring invoice.',
-      'Choose the billing frequency: weekly, bi-weekly, monthly, quarterly, or custom.',
-      'Set the start date and optionally an end date (leave blank for ongoing retainers).',
-      'Enable **Auto-Send** if you want the invoice emailed to the client automatically. If disabled, the invoice is created as a draft for your review.',
-      'Click **Save**. Clienter handles the rest.'
+      'Open the retainer project.',
+      'Find the **Auto-invoice** card and click **Set up auto-invoice**.',
+      'Check your business details and the client\'s billing details, including the email address.',
+      'Add the line items, amounts, and tax.',
+      'Set how many days after issue the invoice is due.',
+      'Click **Save & enable**.'
     ],
     sections: [
       {
         id: 'how-it-works',
         heading: 'How the cycle works',
         level: 2,
-        content: 'On each billing date, Clienter generates a new invoice with the line items and amounts you defined. If Auto-Send is on, the client receives it by email right away. If Auto-Send is off, the invoice appears in your Invoices list as a draft so you can review or adjust it before sending.'
+        content: 'On the billing day each month, Clienter generates a new invoice from the details you saved and emails it to the client. The invoice is not marked paid, so record the payment yourself when it arrives.'
       },
       {
         id: 'editing-recurring',
         heading: 'Editing or pausing a recurring invoice',
         level: 2,
-        content: 'Open the client profile, go to the Invoices tab, and click the recurring invoice schedule. From there you can edit the amount, change the frequency, pause the schedule, or cancel it entirely. Changes apply to the next billing cycle — already-sent invoices are not affected.',
+        content: 'Open the retainer project and find the Auto-invoice card. Click Edit setup to change the details, or Turn off to stop new invoices. Changes apply to the next invoice, and invoices already sent are not affected. Pausing or ending the retainer also stops auto-invoices.',
         callout: {
           type: 'info',
           text: 'Auto-invoicing is available on Pro and Ultra plans. Free plan users can upgrade at any time from Settings → Billing.'
@@ -208,8 +196,8 @@ export const HELP_INVOICING_TASKS_MEETINGS_MESSAGING: Record<string, HelpArticle
       { title: 'How do payment reminders work?', href: '/help/invoicing/reminders' }
     ],
     relatedDocs: [
-      { title: 'Invoicing overview', href: '/docs/features/invoicing' },
-      { title: 'Pricing & plans', href: '/docs/pricing' }
+      { title: 'Invoicing overview', href: '/docs/invoicing' },
+      { title: 'Pricing & plans', href: '/pricing' }
     ]
   },
 
@@ -221,7 +209,7 @@ export const HELP_INVOICING_TASKS_MEETINGS_MESSAGING: Record<string, HelpArticle
     category: 'Invoicing & Payments',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Invoicing & Payments', href: '/help/invoicing' },
+      { label: 'Invoicing & Payments', href: '/help#invoicing' },
       { label: 'How do I bill clients in a different currency?', href: '/help/invoicing/currency' }
     ],
     answer: 'Clienter supports multi-currency invoicing so you can bill international clients in their local currency. Set a default currency per client, or choose a different currency each time you create an invoice.',
@@ -254,8 +242,8 @@ export const HELP_INVOICING_TASKS_MEETINGS_MESSAGING: Record<string, HelpArticle
       { title: 'How do I record a payment?', href: '/help/invoicing/record-payment' }
     ],
     relatedDocs: [
-      { title: 'Invoicing overview', href: '/docs/features/invoicing' },
-      { title: 'International billing', href: '/docs/features/international-billing' }
+      { title: 'Invoicing overview', href: '/docs/invoicing' },
+      { title: 'International billing', href: '/docs/invoicing/currency' }
     ]
   },
 
@@ -263,38 +251,35 @@ export const HELP_INVOICING_TASKS_MEETINGS_MESSAGING: Record<string, HelpArticle
     slug: 'tasks/create-board',
     title: 'How do I create a task board?',
     metaTitle: 'Create a Task Board | Clienter Help',
-    metaDescription: 'Learn how to create Kanban-style task boards in Clienter to organize your project work and track deliverables.',
+    metaDescription: 'Learn how to create a task board in Clienter, set up its stages, and add your first tasks.',
     category: 'Tasks',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Tasks', href: '/help/tasks' },
+      { label: 'Tasks', href: '/help#tasks' },
       { label: 'How do I create a task board?', href: '/help/tasks/create-board' }
     ],
-    answer: 'Task boards in Clienter give you a Kanban-style view to organize work for any project or client. Create columns for each stage of your workflow and drag tasks between them as work progresses.',
+    answer: 'Open **Tasks** and click **New board**. Projects do not need this step, because each one gets its own board the first time you open its Tasks tab. Workspace owners and admins can create boards.',
     steps: [
       'Go to **Tasks** in the sidebar.',
-      'Click **New Board**.',
-      'Name the board — for example, "Acme Corp Website Redesign" or "Monthly Social Media".',
-      'Optionally link the board to a specific client or project.',
-      'Clienter creates a default board with columns like To Do, In Progress, and Done. You can rename, add, or remove columns to fit your workflow.',
-      'Click **Add Task** in any column to start adding work items.'
+      'Click **New board**.',
+      'Enter a name, and a description if you want one.',
+      'Pick a color and choose who can see the board.',
+      'Create the board. It starts with Backlog, To do, In progress, In review, and Done.',
+      'Click **New task** to add your first task.'
     ],
     sections: [
       {
         id: 'columns',
-        heading: 'Customizing columns',
+        heading: 'Changing the stages',
         level: 2,
-        content: 'Click the column header to rename it. Use the **+** icon to add new columns, or drag columns to reorder them. Common setups include "Backlog → In Progress → Review → Done" or "Brief → Design → Revisions → Approved". There\'s no limit on the number of columns.'
+        content: 'Open **Board setup** and go to **Stages**. You can add, rename, color, reorder, and delete stages. A board can have up to 12.'
       },
       {
         id: 'task-details',
         heading: 'Task details',
         level: 2,
-        content: 'Click any task card to open its detail view. You can add a description, set a due date, assign a priority label, attach files, and leave comments. Tasks also support checklists for breaking down sub-steps within a single task.',
-        callout: {
-          type: 'tip',
-          text: 'Use priority labels (Urgent, High, Medium, Low) to quickly spot what needs attention when scanning the board.'
-        }
+        content: 'Click a task to open it. You can add a description, priority, assignees, dates, labels, files, and comments. The description can include a checklist.',
+        callout: { type: 'tip', text: 'Set the priority to Urgent, High, Medium, or Low, then filter the board by it.' }
       }
     ],
     relatedLinks: [
@@ -302,7 +287,7 @@ export const HELP_INVOICING_TASKS_MEETINGS_MESSAGING: Record<string, HelpArticle
       { title: 'How do I set up recurring tasks?', href: '/help/tasks/recurring' }
     ],
     relatedDocs: [
-      { title: 'Tasks overview', href: '/docs/features/tasks' },
+      { title: 'Tasks overview', href: '/docs/tasks' },
       { title: 'Getting started with Clienter', href: '/docs/getting-started' }
     ]
   },
@@ -311,38 +296,35 @@ export const HELP_INVOICING_TASKS_MEETINGS_MESSAGING: Record<string, HelpArticle
     slug: 'tasks/share-client',
     title: 'How do I share a board with a client?',
     metaTitle: 'Share Task Boards with Clients | Clienter Help',
-    metaDescription: 'Learn how to share a Clienter task board with your client so they can see progress, leave comments, and stay in the loop.',
+    metaDescription: 'Learn how to share a Clienter task board with your client so they can follow progress in their portal.',
     category: 'Tasks',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Tasks', href: '/help/tasks' },
+      { label: 'Tasks', href: '/help#tasks' },
       { label: 'How do I share a board with a client?', href: '/help/tasks/share-client' }
     ],
-    answer: 'You can share any task board with a client so they can view progress, comment on tasks, and stay updated — without needing to send status update emails back and forth.',
+    answer: 'Open the board, click **Add people**, and choose the client. They can then follow the board in their client portal, under Tasks. The client needs portal access first.',
     steps: [
-      'Open the task board you want to share.',
-      'Click the **Share** button in the top-right corner.',
-      'Toggle **Client Access** on.',
-      'Choose the permission level: **View Only** (client can see tasks but not edit) or **Comment** (client can also leave comments on tasks).',
-      'Copy the invite link and send it to your client, or enter their email to send an invitation directly.',
-      'Your client receives access and can view the board from their Clienter dashboard or the shared link.'
+      'Open the board you want to share.',
+      'Click **Add people**.',
+      'Choose the client. A project board can only be shared with the client of that project.',
+      'Pick what they can do: view, comment, or edit.',
+      'Turn comments and files on or off for them.',
+      'Copy the portal link to the board if you want to send it to them.'
     ],
     sections: [
       {
         id: 'permissions',
         heading: 'Client permission levels',
         level: 2,
-        content: 'With **View Only**, clients can see all tasks, statuses, and due dates but cannot make changes. With **Comment**, they can additionally leave comments on individual tasks — useful for feedback rounds and approvals. Clients never see your internal notes or other boards unless you explicitly share them.'
+        content: '**Can view** lets the client see the board and its tasks. **Can comment** also lets them write comments. **Can edit** also lets them add tasks, edit them, and move them. Clients never see estimates, the trash, or recurring rules.'
       },
       {
         id: 'revoking',
         heading: 'Revoking access',
         level: 2,
-        content: 'To remove a client\'s access, go back to the Share settings and toggle Client Access off, or remove their email from the shared list. Access is revoked immediately.',
-        callout: {
-          type: 'info',
-          text: 'Shared boards show your professional brand. Make sure your board names and task descriptions are client-appropriate before sharing.'
-        }
+        content: 'Open **Board setup**, go to **People**, and remove the client from the board. You can also change their access level there.',
+        callout: { type: 'info', text: 'The client sees every task on a shared board. Keep private work on a different board.' }
       }
     ],
     relatedLinks: [
@@ -350,8 +332,8 @@ export const HELP_INVOICING_TASKS_MEETINGS_MESSAGING: Record<string, HelpArticle
       { title: 'Can my clients message me?', href: '/help/messaging/client-chat' }
     ],
     relatedDocs: [
-      { title: 'Tasks overview', href: '/docs/features/tasks' },
-      { title: 'Client portal', href: '/docs/features/client-portal' }
+      { title: 'Tasks overview', href: '/docs/tasks' },
+      { title: 'Sharing boards with clients', href: '/docs/tasks/sharing' }
     ]
   },
 
@@ -359,38 +341,34 @@ export const HELP_INVOICING_TASKS_MEETINGS_MESSAGING: Record<string, HelpArticle
     slug: 'tasks/recurring',
     title: 'How do I set up recurring tasks?',
     metaTitle: 'Recurring Tasks | Clienter Help',
-    metaDescription: 'Automate repetitive work by setting up recurring tasks in Clienter that create themselves on a schedule you define.',
+    metaDescription: 'Set up tasks in Clienter that repeat daily, on weekdays, weekly, or monthly, and learn how to pause or change them.',
     category: 'Tasks',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Tasks', href: '/help/tasks' },
+      { label: 'Tasks', href: '/help#tasks' },
       { label: 'How do I set up recurring tasks?', href: '/help/tasks/recurring' }
     ],
-    answer: 'Recurring tasks automatically create a new task on a schedule you set — daily, weekly, monthly, or custom. They are ideal for repetitive work like weekly reports, monthly check-ins, or regular content publishing.',
+    answer: 'Recurring tasks add a new card to a board on a schedule: daily, every weekday, weekly, or monthly. Use them for work that repeats, such as monthly reports or site backups.',
     steps: [
-      'Open a task board and click **Add Task** in the desired column.',
-      'Fill in the task name, description, and any other details.',
-      'Click the **Repeat** icon (or toggle **Recurring** in the task detail view).',
-      'Choose the frequency: daily, weekly (pick the day), monthly (pick the date), or custom interval.',
-      'Set an optional end date or leave it open-ended.',
-      'Save the task. Clienter creates a new copy of this task at each interval, placed in the same column.'
+      'Open the board and click the recurring tasks button, then **New recurring task**.',
+      'Enter the title and any details, such as assignee, priority, and labels.',
+      'Choose how often it repeats.',
+      'Set the start date, and an end date if you need one.',
+      'Choose when each task is due.',
+      'Save it.'
     ],
     sections: [
       {
         id: 'how-it-works',
         heading: 'How recurring tasks behave',
         level: 2,
-        content: 'Each recurrence creates an independent task card. Completing or moving one does not affect future occurrences. The new task inherits the name, description, priority, and checklist of the original — but starts fresh (unchecked, in the original column).'
+        content: 'Each repeat creates a separate task in the stage you chose. Moving or finishing one does not change the others. You can also have tasks created some days early.'
       },
       {
         id: 'editing',
         heading: 'Editing or stopping a recurring task',
         level: 2,
-        content: 'Open any instance of the recurring task and click the Repeat icon. From there you can change the frequency, update the template details (applied to future recurrences), or stop the recurrence entirely. Already-created tasks remain on the board.',
-        callout: {
-          type: 'tip',
-          text: 'Combine recurring tasks with payment reminders for retainer clients — a monthly "Send invoice" task keeps you on schedule.'
-        }
+        content: 'Open the recurring tasks list on the board. You can pause, resume, edit, or delete a recurring task there. Changes apply to future tasks only, and tasks that already exist stay on the board.'
       }
     ],
     relatedLinks: [
@@ -398,7 +376,7 @@ export const HELP_INVOICING_TASKS_MEETINGS_MESSAGING: Record<string, HelpArticle
       { title: 'How does auto-invoicing work for retainers?', href: '/help/invoicing/auto-invoice' }
     ],
     relatedDocs: [
-      { title: 'Tasks overview', href: '/docs/features/tasks' }
+      { title: 'Tasks overview', href: '/docs/tasks' }
     ]
   },
 
@@ -406,39 +384,41 @@ export const HELP_INVOICING_TASKS_MEETINGS_MESSAGING: Record<string, HelpArticle
     slug: 'meetings/schedule',
     title: 'How do I schedule a meeting?',
     metaTitle: 'Schedule Meetings | Clienter Help',
-    metaDescription: 'Learn how to schedule client meetings in Clienter, set the date, time, and video link, and send calendar invitations.',
+    metaDescription: 'Learn how to schedule a meeting in Clienter, add attendees and a video link, and change or cancel it later.',
     category: 'Meetings',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Meetings', href: '/help/meetings' },
+      { label: 'Meetings', href: '/help#meetings' },
       { label: 'How do I schedule a meeting?', href: '/help/meetings/schedule' }
     ],
-    answer: 'Schedule meetings with clients directly from Clienter. Set the date and time, add a video call link, and send an invitation — everything stays linked to the client record so you have a full history.',
+    answer: 'Open **Meetings** and schedule a new meeting. You can link it to a client and a project, invite people, and add a video call link.',
     steps: [
-      'Go to **Meetings** in the sidebar.',
-      'Click **Schedule Meeting**.',
-      'Select the client (or add attendee emails manually).',
-      'Set the date, start time, and duration.',
-      'Add a title and optional agenda or notes.',
-      'Paste a video call link (Google Meet, Zoom, etc.) or leave blank for an in-person meeting.',
-      'Click **Send Invite**. Attendees receive a calendar invitation by email.'
+      'Go to **Meetings** in the sidebar and choose to schedule a new meeting.',
+      'Enter a title.',
+      'Choose the client and project if the meeting is about one.',
+      'Set the date, time, and duration.',
+      'Add attendees by email, or pick people from your team.',
+      'Add a Google Meet link if Google Calendar is connected, or paste a link from another service.',
+      'Save the meeting.'
     ],
     sections: [
       {
         id: 'from-client',
-        heading: 'Scheduling from a client profile',
+        heading: 'Scheduling from a client',
         level: 2,
-        content: 'You can also schedule a meeting from within a client\'s profile. Go to the client, click the **Meetings** tab, and click **Schedule Meeting**. The client is pre-selected as an attendee, saving you a step.'
+        content: 'Open the client, go to the **Meetings** tab, and click **Schedule Meeting**. The client is already chosen for you.'
+      },
+      {
+        id: 'invites',
+        heading: 'Who gets an invite',
+        level: 2,
+        content: 'If the workspace owner has connected Google Calendar, Google emails the attendees an invite. If not, Clienter does not send invite emails, so share the meeting link yourself.'
       },
       {
         id: 'rescheduling',
         heading: 'Rescheduling or cancelling',
         level: 2,
-        content: 'Open the meeting from the Meetings list and click **Edit** to change the date or time, or **Cancel** to cancel it. Attendees receive an updated or cancellation email automatically.',
-        callout: {
-          type: 'tip',
-          text: 'Add an agenda to every meeting invite — it sets expectations and keeps the meeting focused.'
-        }
+        content: 'Open the meeting to edit or cancel it. If the meeting is in Google Calendar, Google emails the change to the attendees.'
       }
     ],
     relatedLinks: [
@@ -446,7 +426,7 @@ export const HELP_INVOICING_TASKS_MEETINGS_MESSAGING: Record<string, HelpArticle
       { title: 'How do meeting reminders work?', href: '/help/meetings/reminders' }
     ],
     relatedDocs: [
-      { title: 'Meetings overview', href: '/docs/features/meetings' },
+      { title: 'Meetings overview', href: '/docs/meetings' },
       { title: 'Getting started with Clienter', href: '/docs/getting-started' }
     ]
   },
@@ -455,37 +435,33 @@ export const HELP_INVOICING_TASKS_MEETINGS_MESSAGING: Record<string, HelpArticle
     slug: 'meetings/google',
     title: 'How do I connect Google Calendar?',
     metaTitle: 'Connect Google Calendar | Clienter Help',
-    metaDescription: 'Sync your Google Calendar with Clienter to see all meetings in one place and avoid double-booking. Available on Pro and Ultra plans.',
+    metaDescription: 'Sync your Google Calendar with Clienter to see all meetings in one place and avoid double-booking. Available on every plan, including Free.',
     category: 'Meetings',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Meetings', href: '/help/meetings' },
+      { label: 'Meetings', href: '/help#meetings' },
       { label: 'How do I connect Google Calendar?', href: '/help/meetings/google' }
     ],
-    answer: 'Connect your Google Calendar to Clienter so meetings sync both ways — events you create in Clienter appear on your Google Calendar, and your Google Calendar events show in Clienter. This helps you avoid double-booking and keeps everything in one view. Available on Pro and Ultra plans.',
+    answer: 'Connect Google Calendar from Settings → Integrations. Meetings you create in Clienter are then added to your Google Calendar, and your Google events show in Clienter, which helps you avoid double-booking. Available on every plan.',
     steps: [
-      'Go to **Settings → Integrations**.',
-      'Find **Google Calendar** and click **Connect**.',
-      'Sign in with your Google account and grant Clienter permission to read and write calendar events.',
-      'Choose which Google calendars to sync (you can select multiple).',
-      'Click **Save**. Your existing Google Calendar events appear in the Clienter Meetings view within a few moments.'
+      'Go to Settings → Integrations. You need to be the workspace owner.',
+      'Find Google Calendar, tick the consent box, and connect.',
+      'Sign in with your Google account and allow access to calendar events.',
+      'You are sent back to Clienter. Your Google Calendar events appear in the Meetings view shortly after.'
     ],
     sections: [
       {
         id: 'two-way-sync',
-        heading: 'Two-way sync',
+        heading: 'What syncs',
         level: 2,
-        content: 'Once connected, meetings created in Clienter automatically appear on your Google Calendar, and events added to Google Calendar show up in Clienter. Edits and cancellations sync both ways too.'
+        content: 'Meetings created, edited, or cancelled in Clienter are updated in Google Calendar. Events from Google Calendar are read about every 15 minutes and shown in Clienter as read-only entries that only you can see. Edits made in Google to a Clienter meeting are not copied back.'
       },
       {
         id: 'disconnecting',
         heading: 'Disconnecting Google Calendar',
         level: 2,
-        content: 'Go to Settings → Integrations and click **Disconnect** next to Google Calendar. Existing meetings remain in both systems, but future changes will no longer sync.',
-        callout: {
-          type: 'info',
-          text: 'Google Calendar integration is available on Pro and Ultra plans. Upgrade from Settings → Billing to enable it.'
-        }
+        content: 'Go to Settings → Integrations and disconnect Google Calendar. Existing meetings stay in your calendar, but new ones no longer sync.',
+        callout: { type: 'info', text: 'Google Calendar integration is available on every plan, including Free.' }
       }
     ],
     relatedLinks: [
@@ -493,8 +469,8 @@ export const HELP_INVOICING_TASKS_MEETINGS_MESSAGING: Record<string, HelpArticle
       { title: 'How do meeting reminders work?', href: '/help/meetings/reminders' }
     ],
     relatedDocs: [
-      { title: 'Meetings overview', href: '/docs/features/meetings' },
-      { title: 'Integrations', href: '/docs/features/integrations' }
+      { title: 'Meetings overview', href: '/docs/meetings' },
+      { title: 'Integrations', href: '/docs/integrations' }
     ]
   },
 
@@ -502,34 +478,34 @@ export const HELP_INVOICING_TASKS_MEETINGS_MESSAGING: Record<string, HelpArticle
     slug: 'meetings/reminders',
     title: 'How do meeting reminders work?',
     metaTitle: 'Meeting Reminders | Clienter Help',
-    metaDescription: 'Learn how Clienter sends automatic reminders before scheduled meetings so you and your clients never miss a call.',
+    metaDescription: 'Learn how Clienter reminds you before scheduled meetings, what the default timing is, and how to change it for a single meeting.',
     category: 'Meetings',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Meetings', href: '/help/meetings' },
+      { label: 'Meetings', href: '/help#meetings' },
       { label: 'How do meeting reminders work?', href: '/help/meetings/reminders' }
     ],
-    answer: 'Clienter sends automatic email reminders before your scheduled meetings so you and your clients are always prepared. Reminders go out to all attendees at the times you configure.',
+    answer: 'Clienter reminds you before each meeting with an in-app notification, and a push notification if you have push turned on. The default is 15 minutes before, and you can change it.',
     steps: [
-      'Go to **Settings → Meetings**.',
-      'Under **Reminders**, choose when reminders should be sent — for example, 24 hours before and 30 minutes before.',
-      'Save your settings. Reminders apply to all future meetings automatically.'
+      'Go to **Settings**.',
+      'Choose your default meeting reminder time and save.',
+      'To use a different time for one meeting, change **Reminder** when you create or edit it.'
     ],
     sections: [
       {
         id: 'default-reminders',
         heading: 'Default reminder timing',
         level: 2,
-        content: 'By default, Clienter sends a reminder 24 hours before and 30 minutes before each meeting. You can change these intervals or add a third reminder in Settings → Meetings.'
+        content: 'By default, the reminder goes out 15 minutes before each meeting. You can change the default in Settings, and new meetings will use it.'
       },
       {
         id: 'per-meeting',
         heading: 'Customizing reminders for a specific meeting',
         level: 2,
-        content: 'When scheduling or editing a meeting, expand the **Reminders** section to override the defaults for that particular meeting. This is helpful for important meetings where you want an extra early reminder.',
+        content: 'When creating or editing a meeting, pick its reminder time: 5, 10, 15, or 30 minutes, 1 hour, or 1 day before.',
         callout: {
           type: 'tip',
-          text: 'Reminders are sent to all attendees, including clients. It is a simple way to reduce no-shows.'
+          text: 'A meeting with a client also shows in their client portal, under Meetings.'
         }
       }
     ],
@@ -538,7 +514,7 @@ export const HELP_INVOICING_TASKS_MEETINGS_MESSAGING: Record<string, HelpArticle
       { title: 'How do I connect Google Calendar?', href: '/help/meetings/google' }
     ],
     relatedDocs: [
-      { title: 'Meetings overview', href: '/docs/features/meetings' }
+      { title: 'Meetings overview', href: '/docs/meetings' }
     ]
   },
 
@@ -546,37 +522,33 @@ export const HELP_INVOICING_TASKS_MEETINGS_MESSAGING: Record<string, HelpArticle
     slug: 'messaging/start',
     title: 'How do I start a conversation?',
     metaTitle: 'Start a Conversation | Clienter Help',
-    metaDescription: 'Learn how to send messages to clients and team members directly within Clienter using the built-in messaging feature.',
+    metaDescription: 'Learn how to message clients and team members in Clienter, and how to send files in a chat.',
     category: 'Messaging',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Messaging', href: '/help/messaging' },
+      { label: 'Messaging', href: '/help#messaging' },
       { label: 'How do I start a conversation?', href: '/help/messaging/start' }
     ],
-    answer: 'Clienter has built-in messaging so you can communicate with clients and team members without switching to email or another chat app. Start a conversation in a few clicks.',
+    answer: 'Open **Messages**, click the new chat button, and choose a teammate or client. A client needs portal access before you can message them.',
     steps: [
       'Go to **Messages** in the sidebar.',
-      'Click **New Conversation**.',
-      'Select a client or team member from the list, or type their name to search.',
-      'Type your message and hit **Send**.',
-      'The conversation appears in your Messages list. Both parties receive notifications for new messages.'
+      'Click the new chat button.',
+      'Search for a teammate or client and choose them.',
+      'Type your message and send it.'
     ],
     sections: [
       {
         id: 'from-client-profile',
-        heading: 'Starting from a client profile',
+        heading: 'Starting from a client',
         level: 2,
-        content: 'You can also start a conversation from a client\'s profile page. Click the **Message** button on their profile, and Clienter opens a new conversation with that client pre-selected.'
+        content: 'Open the client and click **Message**. This opens your conversation with them.'
       },
       {
         id: 'attachments',
-        heading: 'Sending files and attachments',
+        heading: 'Sending files',
         level: 2,
-        content: 'Click the attachment icon in the message input to share files — documents, images, PDFs, and more. Files are stored in the conversation and accessible to both parties at any time.',
-        callout: {
-          type: 'tip',
-          text: 'Pin important messages in a conversation by hovering over them and clicking the pin icon. Pinned messages appear at the top for easy reference.'
-        }
+        content: 'Click the attach button in the message box, or drag files into the chat. You can send up to 10 files at once. To find them later, click the name of the chat and open **Media & files**.',
+        callout: { type: 'tip', text: 'Open the menu on a message to pin it. The pinned message shows at the top of the chat.' }
       }
     ],
     relatedLinks: [
@@ -584,7 +556,7 @@ export const HELP_INVOICING_TASKS_MEETINGS_MESSAGING: Record<string, HelpArticle
       { title: 'Can my clients message me?', href: '/help/messaging/client-chat' }
     ],
     relatedDocs: [
-      { title: 'Messaging overview', href: '/docs/features/messaging' },
+      { title: 'Messaging overview', href: '/docs/messaging' },
       { title: 'Getting started with Clienter', href: '/docs/getting-started' }
     ]
   },
@@ -593,37 +565,35 @@ export const HELP_INVOICING_TASKS_MEETINGS_MESSAGING: Record<string, HelpArticle
     slug: 'messaging/groups',
     title: 'How do group chats work?',
     metaTitle: 'Group Chats | Clienter Help',
-    metaDescription: 'Learn how to create group conversations in Clienter to collaborate with multiple clients or team members in one thread.',
+    metaDescription: 'Learn how to create a group chat in Clienter with your team and a client, and how to manage who is in it.',
     category: 'Messaging',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Messaging', href: '/help/messaging' },
+      { label: 'Messaging', href: '/help#messaging' },
       { label: 'How do group chats work?', href: '/help/messaging/groups' }
     ],
-    answer: 'Group chats let you bring multiple people into one conversation — useful for project teams, client stakeholders, or cross-functional collaboration.',
+    answer: 'A group chat brings your teammates, and one client if you want, into a single conversation. The number of groups depends on your plan.',
     steps: [
-      'Go to **Messages** in the sidebar.',
-      'Click **New Conversation**.',
-      'Select multiple participants — you can mix clients and team members.',
-      'Give the group a name (e.g., "Acme Website Project" or "Q4 Campaign Team").',
-      'Type your first message and hit **Send**. All participants are notified and can reply in the thread.'
+      'Go to **Messages** and click the new chat button.',
+      'Open the group tab.',
+      'Choose a project if you want its team and client filled in for you.',
+      'Give the group a name.',
+      'Pick the team members, and a client if they should join.',
+      'Click **Create group**.'
     ],
     sections: [
       {
         id: 'managing-members',
         heading: 'Adding or removing members',
         level: 2,
-        content: 'Open the group chat and click the group name or the members icon at the top. From there you can add new participants or remove existing ones. Removed members lose access to the conversation history.'
+        content: 'Click the name of the group to open its details. Group admins and the workspace owner can add or remove people. Anyone can leave the group.'
       },
       {
         id: 'notifications',
         heading: 'Group notifications',
         level: 2,
-        content: 'By default, all group members receive notifications for every message. If a group gets busy, any member can mute notifications for that specific conversation from the group settings without leaving it.',
-        callout: {
-          type: 'info',
-          text: 'Group chats are great for project kickoffs — add the client and all team members so everyone starts on the same page.'
-        }
+        content: 'You can mute a group for 8 hours, for a week, or always, without leaving it. You are still notified when someone mentions you.',
+        callout: { type: 'info', text: 'A client sees only the messages sent after they joined the group.' }
       }
     ],
     relatedLinks: [
@@ -631,7 +601,7 @@ export const HELP_INVOICING_TASKS_MEETINGS_MESSAGING: Record<string, HelpArticle
       { title: 'Can my clients message me?', href: '/help/messaging/client-chat' }
     ],
     relatedDocs: [
-      { title: 'Messaging overview', href: '/docs/features/messaging' }
+      { title: 'Messaging overview', href: '/docs/messaging' }
     ]
   },
 
@@ -639,36 +609,32 @@ export const HELP_INVOICING_TASKS_MEETINGS_MESSAGING: Record<string, HelpArticle
     slug: 'messaging/client-chat',
     title: 'Can my clients message me?',
     metaTitle: 'Client Messaging | Clienter Help',
-    metaDescription: 'Learn how clients can message you directly through Clienter and how to manage client communication in one place.',
+    metaDescription: 'Clients with portal access can message you in Clienter. Learn how to turn it on and what they can see.',
     category: 'Messaging',
     breadcrumbs: [
       { label: 'Help', href: '/help' },
-      { label: 'Messaging', href: '/help/messaging' },
+      { label: 'Messaging', href: '/help#messaging' },
       { label: 'Can my clients message me?', href: '/help/messaging/client-chat' }
     ],
-    answer: 'Yes — clients can message you directly through Clienter. When you invite a client to Clienter or share a board or invoice with them, they get access to the messaging feature and can start conversations with you at any time.',
+    answer: 'Yes. A client who has portal access can message you from the **Messages** page of their client portal. You reply from Messages in Clienter.',
     steps: [
-      'Make sure the client has been invited to Clienter (this happens automatically when you share a board, send an invoice, or send a meeting invite).',
-      'The client logs in at app.clienter.co.in and can see the **Messages** section in their dashboard.',
-      'They can start a new conversation with you or reply to an existing thread.',
-      'You receive a notification whenever the client sends a message.'
+      'Open the client and go to the **Client Portal** tab.',
+      'Turn on portal access and send the client their login.',
+      'The client signs in to the portal and opens **Messages**.',
+      'You are notified when they write to you.'
     ],
     sections: [
       {
         id: 'client-experience',
         heading: 'What clients see',
         level: 2,
-        content: 'Clients have a simplified dashboard focused on their projects. They see their conversations with you, shared task boards, invoices, and meetings — nothing else. They cannot see your other clients, your internal boards, or any data not explicitly shared with them.'
+        content: 'Clients see only their own portal, with their conversations, projects, invoices, meetings, and any boards you share. They cannot see your other clients or your team chats.'
       },
       {
         id: 'managing-access',
-        heading: 'Managing client messaging',
+        heading: 'Turning it off',
         level: 2,
-        content: 'You can disable messaging for a specific client from their profile settings if you prefer to communicate through email or another channel. When disabled, the client no longer sees the Messages section in their dashboard.',
-        callout: {
-          type: 'tip',
-          text: 'Keeping client communication inside Clienter means everything is searchable and tied to the client record — no more digging through email threads.'
-        }
+        content: 'Messaging is part of portal access and has no separate switch. If you turn off the portal for a client, they can no longer open their messages.'
       }
     ],
     relatedLinks: [
@@ -676,8 +642,8 @@ export const HELP_INVOICING_TASKS_MEETINGS_MESSAGING: Record<string, HelpArticle
       { title: 'How do I share a board with a client?', href: '/help/tasks/share-client' }
     ],
     relatedDocs: [
-      { title: 'Messaging overview', href: '/docs/features/messaging' },
-      { title: 'Client portal', href: '/docs/features/client-portal' }
+      { title: 'Messaging overview', href: '/docs/messaging' },
+      { title: 'Client portal messaging', href: '/docs/messaging/portal-chat' }
     ]
   }
 }

@@ -6,7 +6,7 @@ import { CtaSection } from '@/components/marketing/CtaSection'
 import { Band, Title, Card } from '@/components/landing/lp'
 import { Reveal } from '@/components/landing/Reveal'
 import { JsonLd } from '@/components/marketing/JsonLd'
-import { breadcrumbSchema, faqSchema } from '@/lib/structured-data'
+import { breadcrumbSchema, definedTermSchema } from '@/lib/structured-data'
 import type { GlossaryTermConfig } from '@/lib/content/glossary/_type'
 
 /** Renders one `/glossary/<slug>` term page from its config. */
@@ -17,7 +17,7 @@ export function GlossaryTermPage({ config }: { config: GlossaryTermConfig }) {
     <PageShell>
       <JsonLd
         data={[
-          faqSchema([{ q: `What is ${term}?`, a: definition }]),
+          definedTermSchema({ term, definition, path }),
           breadcrumbSchema([
             { name: 'Home', path: '/' },
             { name: 'Glossary', path: '/glossary' },

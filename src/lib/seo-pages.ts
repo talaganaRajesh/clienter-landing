@@ -24,6 +24,7 @@ import {
   Layers,
   type LucideIcon,
 } from 'lucide-react'
+import { priceSentence } from '@/lib/pricing'
 
 /**
  * Content configs for the keyword-targeted SEO landing pages. Each page owns a
@@ -66,9 +67,9 @@ export type SeoLandingConfig = {
 // ── /client-management-software ──────────────────────────────────────────────
 const CLIENT_MANAGEMENT: SeoLandingConfig = {
   path: '/client-management-software',
-  metaTitle: 'Client Management CRM Software for Freelancers & Agencies',
+  metaTitle: 'Client Management Software for Web Agencies',
   metaDescription:
-    'Manage clients, projects, invoices and payments in one CRM. Clienter gives agencies and freelancers one place to run every client relationship — start free.',
+    'Client management software for web and software agencies: leads, signed scopes, project boards, invoices and a client portal. Free plan, no card needed.',
   keywords: [
     'client management software',
     'CRM for freelancers',
@@ -78,29 +79,28 @@ const CLIENT_MANAGEMENT: SeoLandingConfig = {
     'client portal',
     'freelancer CRM',
     'agency management software',
-    'business CRM India',
     'client tracking software',
     'client management software free',
   ],
-  ogTitle: 'Clienter — Client Management CRM Software',
+  ogTitle: 'Client management software for web agencies',
   ogDescription:
-    'Manage clients, projects, invoices, payments, meetings, and teams from one beautiful workspace. Built for Indian freelancers and agencies.',
+    'Manage clients, projects, invoices, payments, meetings, and teams from one workspace. Built for web and software agencies.',
   breadcrumbLabel: 'Client Management Software',
   eyebrow: 'Client management software',
-  h1: 'Client management CRM software for freelancers &',
+  h1: 'Client management software for web & software',
   h1Highlight: 'agencies',
   subheading:
-    'Run your freelance business without the chaos. Manage clients, projects, invoices, payments, and teams from one powerful CRM platform — free to start.',
+    `Every client, build, scope and invoice on one record, from first enquiry to the maintenance retainer. Free plan available. Paid plans start at ${priceSentence('Pro')}.`,
   intro: {
     heading: 'What is client management software?',
     body: [
       'Client management software is a single system that stores everything about every client — their contact details, projects, invoices, payments, documents, and conversation history — so nothing lives in a WhatsApp thread or a forgotten spreadsheet tab. Instead of stitching together five apps, you open one and see exactly where each relationship stands.',
-      'Clienter is client management software built specifically for Indian freelancers and small agencies. Every client gets one tidy profile with their full history attached: the projects you’ve run, the invoices you’ve raised, the payments you’ve collected, and the meetings you’ve had. When a client emails asking “where are we at?”, the answer is one click away.',
+      `Clienter is client management software for freelancers and agencies who build and maintain websites and software. Each client has one record holding their quotes, signed scope, projects, invoices, payments and meetings, so “where are we at?” takes one click to answer. It has a Free plan, and Pro costs ${priceSentence('Pro')}.`,
       'Because it’s a proper CRM and not just a contact list, Clienter also tracks the work before it becomes a client — a visual lead pipeline — and the money after — invoices, expenses, and profit — so the whole lifecycle of a client lives in one place.',
     ],
   },
   benefits: {
-    heading: 'Why freelancers switch to Clienter',
+    heading: 'Why web studios switch to Clienter',
     sub: 'One organized workspace replaces the scattered stack you run your business on today.',
     items: [
       {
@@ -132,9 +132,9 @@ const CLIENT_MANAGEMENT: SeoLandingConfig = {
       { icon: Users, title: 'Client profiles', desc: 'Contacts, company, notes, files, and full history in one view.' },
       { icon: KanbanSquare, title: 'Lead pipeline', desc: 'Track prospects on a Kanban board and convert them to clients in a click.' },
       { icon: Briefcase, title: 'Project tracking', desc: 'Per-client projects with Kanban boards, deadlines, and budgets.' },
-      { icon: FileText, title: 'GST-ready invoices', desc: 'Branded, tax-ready invoices with one-click PDF export.' },
+      { icon: FileText, title: 'Branded invoices', desc: 'Invoices in 38 currencies with your own tax rates and PDF export.' },
       { icon: Wallet, title: 'Payments & expenses', desc: 'Record what clients pay and what projects cost — see net profit.' },
-      { icon: LayoutDashboard, title: 'White-label portal', desc: 'A branded login where clients view work and download invoices.' },
+      { icon: LayoutDashboard, title: 'Client portal', desc: 'A login under your name and logo where clients view work and download invoices.' },
     ],
   },
   compare: {
@@ -149,7 +149,7 @@ const CLIENT_MANAGEMENT: SeoLandingConfig = {
     ],
     calm: [
       'Every client in one profile with their full history attached',
-      'Professional GST-ready invoices in under a minute',
+      'Professional branded invoices in under a minute',
       'Payments, dues, and profit tracked automatically',
       'One searchable timeline per client, always up to date',
       'A single workspace built for client-services work',
@@ -159,15 +159,23 @@ const CLIENT_MANAGEMENT: SeoLandingConfig = {
   faqs: [
     {
       q: 'What is client management software?',
-      a: 'Client management software is a tool that keeps everything about your clients — contacts, projects, invoices, payments, documents, and communication history — in one organized system instead of scattered across spreadsheets, chats, and email. Clienter is client management software (a CRM) built for freelancers and agencies, so you can run every client relationship from one place.',
+      a: 'Client management software is a tool that keeps everything about your clients — contacts, projects, invoices, payments, documents, and communication history — in one organized system instead of scattered across spreadsheets, chats, and email. Clienter is client management software (a CRM) built for freelancers and agencies who make websites and software, so you can run every client relationship from one place.',
     },
     {
       q: 'Is there free client management software?',
-      a: 'Yes. Clienter has a Free plan that is free forever — no credit card required. It includes up to 3 clients, 5 projects and a teammate, the leads & CRM pipeline, the client portal for one client, Google Calendar sync, invoicing, meetings, and basic analytics — enough to run your first clients properly. You only upgrade when you outgrow those limits.',
+      a: 'Yes. Clienter has a Free plan that is free forever — no credit card required. The core tools are on every plan, including Free: the lead pipeline, quotes, contracts, projects, invoicing, meetings and a client portal. Paid plans raise the limits and add automation. The pricing page lists the exact limits.',
     },
     {
-      q: 'What is the best client management software for freelancers in India?',
-      a: 'The best fit for most Indian freelancers is software built for their workflow — invoices in ₹ with GST, UPI-friendly payments, and pricing that makes sense in rupees. Clienter is built exactly for this: it combines client management, projects, GST-ready invoicing, and a CRM pipeline in one app, starting free and with Pro at $19/month (₹399 in India).',
+      q: 'What should a web agency look for in client management software?',
+      a: 'One record per client, project stages that match a website build, sign-off on scope, invoices tied to milestones, a place for clients to see progress, and a plan for maintenance work after launch.',
+    },
+    {
+      q: 'What is the difference between a CRM and client management software?',
+      a: 'A CRM is mostly about winning work: leads, stages and follow-ups. Client management software covers what happens after the client says yes: scope, projects, files, invoices and ongoing maintenance. Clienter does both, so a won lead becomes a client record without being typed in twice.',
+    },
+    {
+      q: 'How do I move my clients into Clienter?',
+      a: 'Start with the clients you are working with now. Add each one with their contact details, create their live project, then raise the next invoice from there. Clients are added one at a time today, so most studios bring over active work first and leave finished clients in their old records.',
     },
     {
       q: 'What is a client management system?',
@@ -179,9 +187,11 @@ const CLIENT_MANAGEMENT: SeoLandingConfig = {
     },
   ],
   related: [
+    { href: '/crm-for-web-development-agency', label: 'Running a web development agency?', desc: 'The CRM page written for build teams.' },
+    { href: '/for/agencies', label: 'Agency management software', desc: 'How a small studio runs on Clienter.' },
     { href: '/crm-for-freelancers', label: 'CRM for Freelancers', desc: 'A sales & client CRM sized for solo freelancers.' },
     { href: '/features', label: 'All features', desc: 'Every tool Clienter gives you, in detail.' },
-    { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from ₹399/month.' },
+    { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from $19/month (₹399 in India).' },
     { href: '/invoice', label: 'Free invoice generator', desc: 'Make a professional invoice in seconds.' },
   ],
   ctaTitle: 'Bring every client into one calm workspace',
@@ -191,14 +201,13 @@ const CLIENT_MANAGEMENT: SeoLandingConfig = {
 // ── /crm-for-freelancers ─────────────────────────────────────────────────────
 const CRM_FOR_FREELANCERS: SeoLandingConfig = {
   path: '/crm-for-freelancers',
-  metaTitle: 'CRM for Freelancers — Simple Client CRM, Free to Start',
+  metaTitle: 'CRM for Freelancers: Simple Client CRM, Free to Start',
   metaDescription:
-    'A CRM built for freelancers, not enterprises. Track leads, manage clients, send invoices, and get paid — all in one simple workspace. Free plan, no credit card.',
+    'A CRM built for freelancers, not enterprises. Track leads, manage clients, send invoices and see what is owed, in one simple workspace. Free plan, no card.',
   keywords: [
     'CRM for freelancers',
     'freelancer CRM',
     'best CRM software for freelancers',
-    'best CRM software for freelancers in India',
     'freelance client management',
     'client management system for freelancers',
     'freelance software management',
@@ -212,7 +221,7 @@ const CRM_FOR_FREELANCERS: SeoLandingConfig = {
   h1: 'The CRM built for freelancers, not',
   h1Highlight: 'enterprises',
   subheading:
-    'Most CRMs are bloated tools designed for big sales teams. Clienter is a simple, affordable CRM that tracks your leads, manages your clients, and helps you get paid — without the enterprise overwhelm.',
+    'Most CRMs are bloated tools designed for big sales teams. Clienter is a simple, affordable CRM that tracks your leads, manages your clients, and helps you get paid — without the enterprise overwhelm. Free plan available.',
   intro: {
     heading: 'What is a CRM for freelancers?',
     body: [
@@ -271,7 +280,7 @@ const CRM_FOR_FREELANCERS: SeoLandingConfig = {
     ],
     calm: [
       'Sign up and add your first lead in five minutes',
-      'Free to start; Pro at a freelancer-friendly ₹399/month',
+      'Free to start; Pro at $19/month (₹399 in India)',
       'Just the pipeline, clients, invoices, and reviews you use',
       'Projects, invoices, and files built into the same CRM',
       'Designed from scratch for freelancers and small agencies',
@@ -280,8 +289,8 @@ const CRM_FOR_FREELANCERS: SeoLandingConfig = {
   faqHeading: 'Freelancer CRM FAQs',
   faqs: [
     {
-      q: 'What is the best CRM software for freelancers in India?',
-      a: 'The best CRM for an Indian freelancer is one that speaks your workflow: leads and clients in one place, invoices in ₹ with GST, UPI-friendly billing, and pricing in rupees. Clienter is built for exactly that — a simple CRM plus invoicing and projects, free to start and Pro at $19/month (₹399 in India).',
+      q: 'What is the best CRM software for freelancers?',
+      a: 'For a freelancer who builds websites or software, the best CRM is one that carries on after the deal is won: leads and clients in one place, then the project, the invoice and the payment record. Clienter is built for that. It is free to start, and Pro is $19/month (₹399 in India). If you bill in India, invoices are GST-compliant.',
     },
     {
       q: 'Do I really need a CRM as a solo freelancer?',
@@ -289,17 +298,17 @@ const CRM_FOR_FREELANCERS: SeoLandingConfig = {
     },
     {
       q: 'Is there a free CRM for freelancers?',
-      a: 'Yes. Clienter’s Free plan is free forever with no credit card — it includes the full leads & CRM pipeline (up to 20 active leads), up to 3 clients and 5 projects, invoicing, and basic analytics. It’s a genuinely usable freelance CRM, not a limited trial.',
+      a: 'Yes. Clienter’s Free plan is free forever with no credit card — it includes the lead pipeline, client records, projects, invoicing, and basic analytics. It’s a genuinely usable freelance CRM, not a limited trial. Paid plans raise the limits and add automation.',
     },
     {
       q: 'How is Clienter different from a normal CRM?',
-      a: 'A normal CRM stops at tracking leads and contacts. Clienter combines that pipeline with everything freelancers do after the sale — projects, GST invoices, a client portal, meetings, and verified reviews — so you run your whole business in one tool instead of a CRM plus five others.',
+      a: 'A normal CRM stops at tracking leads and contacts. Clienter combines that pipeline with everything freelancers do after the sale — projects, invoices, a client portal, meetings, and verified reviews — so you run your whole business in one tool instead of a CRM plus five others.',
     },
   ],
   related: [
     { href: '/client-management-software', label: 'Client Management Software', desc: 'Manage every client in one profile.' },
     { href: '/project-management-crm', label: 'Project Management CRM', desc: 'Run the delivery side of client work.' },
-    { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from ₹399/month.' },
+    { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from $19/month (₹399 in India).' },
     { href: '/features', label: 'All features', desc: 'The full toolkit in detail.' },
   ],
   ctaTitle: 'Get a CRM that actually fits a freelancer',
@@ -309,12 +318,13 @@ const CRM_FOR_FREELANCERS: SeoLandingConfig = {
 // ── /project-management-crm ──────────────────────────────────────────────────
 const PROJECT_MANAGEMENT_CRM: SeoLandingConfig = {
   path: '/project-management-crm',
-  metaTitle: 'Project Management CRM for Agencies & Freelancers',
+  metaTitle: 'Project Management CRM with Invoicing',
   metaDescription:
-    'A project management CRM that connects clients to their projects. Kanban boards, deadlines, budgets, tasks, and invoices in one agency workspace. Free to start.',
+    'Agency project management with invoicing built in: client project boards, budgets, tasks, milestone invoices and payment tracking. Free plan available.',
   keywords: [
     'project management CRM',
     'agency CRM',
+    'agency project management software with invoicing',
     'project tracking software',
     'project management software for freelancers',
     'project and clients management software',
@@ -322,21 +332,21 @@ const PROJECT_MANAGEMENT_CRM: SeoLandingConfig = {
     'project management tools for freelancers',
     'agency management software',
   ],
-  ogTitle: 'Project Management CRM — Clienter',
+  ogTitle: 'Project management CRM with invoicing',
   ogDescription:
     'Connect every project to its client. Kanban boards, budgets, tasks, and invoices in one agency workspace. Start free.',
   breadcrumbLabel: 'Project Management CRM',
   eyebrow: 'Project management CRM',
-  h1: 'The project management CRM for client-based',
-  h1Highlight: 'work',
+  h1: 'The project management CRM for agency work, with',
+  h1Highlight: 'invoicing',
   subheading:
-    'Generic project tools forget who the work is for. Clienter ties every project to its client, budget, and invoice — so you see delivery and the relationship together, on one board.',
+    `Generic project tools forget who the work is for. Clienter ties every project to its client, budget, and invoice. Free plan available. Paid plans start at ${priceSentence('Pro')}.`,
   intro: {
     heading: 'What is a project management CRM?',
     body: [
       'A project management CRM combines two things freelancers and agencies usually keep in separate apps: the client relationship (the CRM side) and the actual delivery of the work (the project management side). Instead of a Trello board here and a client list there, every project is attached to the client it belongs to, with its budget, tasks, files, and invoices in the same place.',
       'That connection matters for client-services work. When a project slips, you know exactly which client to call. When you raise an invoice, it’s already linked to the project and payment record. When you look at profit, it rolls up per client and per project automatically — no reconciling spreadsheets at month-end.',
-      'Clienter is a project management CRM built for Indian freelancers and agencies. You run projects on clean Kanban boards, assign your team, track budgets and deadlines, and keep clients in the loop through a branded portal — all without leaving the tool that also holds their contact details and invoices.',
+      'Clienter is agency project management software with invoicing, for people who build and maintain websites and software for clients. You run projects on clean Kanban boards, assign your team, track budgets and deadlines, and keep clients in the loop through a branded portal — all without leaving the tool that also holds their contact details and invoices.',
     ],
   },
   benefits: {
@@ -361,7 +371,7 @@ const PROJECT_MANAGEMENT_CRM: SeoLandingConfig = {
       {
         icon: LayoutDashboard,
         title: 'Clients stay in the loop',
-        desc: 'A white-label portal lets clients follow progress and download invoices — cutting your status-update emails to zero.',
+        desc: 'A portal under your name and logo lets clients follow progress and download invoices, so fewer of them email to ask.',
       },
     ],
   },
@@ -403,7 +413,7 @@ const PROJECT_MANAGEMENT_CRM: SeoLandingConfig = {
     },
     {
       q: 'What is the best project management software for freelancers?',
-      a: 'For client-services freelancers, the best project management software is one that also handles clients and invoices. Clienter does exactly this as a project management CRM — free to start, with Pro (up to 40 projects and 5 team members) at $19/month (₹399 in India).',
+      a: 'For client-services freelancers, the best project management software is one that also handles clients and invoices. Clienter does exactly this as a project management CRM — free to start, with Pro at $19/month (₹399 in India) when you need higher limits.',
     },
     {
       q: 'How do I manage freelance projects and clients together?',
@@ -411,7 +421,15 @@ const PROJECT_MANAGEMENT_CRM: SeoLandingConfig = {
     },
     {
       q: 'Can I add my team to projects?',
-      a: 'Yes. Free includes one teammate, and on Pro you can add up to 5 team members, assign them to specific projects and tasks with role-based access, and track what you owe each of them. Ultra removes the limit so you can run a full agency.',
+      a: 'Yes. You can invite teammates, assign them to specific projects and tasks with role-based access, and track what you owe each of them. Paid plans raise how many people you can add. The pricing page has the exact numbers.',
+    },
+    {
+      q: 'How does a milestone become an invoice?',
+      a: 'You finish a stage, raise the invoice from the same project, and send it. Your client pays you directly by bank transfer or however you already collect, and you record the payment in Clienter. The project, the client and the dashboard all update from that one entry.',
+    },
+    {
+      q: 'What does Clienter not do?',
+      a: 'There is no time tracking, and it does not process client payments. If you bill hourly from tracked time, keep a time tracker alongside it. Clienter works best for fixed-price builds, milestone billing and retainers.',
     },
   ],
   related: [
@@ -427,9 +445,9 @@ const PROJECT_MANAGEMENT_CRM: SeoLandingConfig = {
 // ── /business-management-software ────────────────────────────────────────────
 const BUSINESS_MANAGEMENT: SeoLandingConfig = {
   path: '/business-management-software',
-  metaTitle: 'Business Management Software for Freelancers & Agencies',
+  metaTitle: 'Business Management Software for Web Studios',
   metaDescription:
-    'All-in-one business management software for freelancers and agencies: clients, projects, invoices, payments, team, and a client portal in one place. Free to start.',
+    'Run a web or software studio from one workspace: clients, website projects, invoices, payment tracking, team and client portal. Free plan, no card needed.',
   keywords: [
     'business management software',
     'business management free software',
@@ -440,7 +458,7 @@ const BUSINESS_MANAGEMENT: SeoLandingConfig = {
     'all-in-one business software',
     'invoice management software',
   ],
-  ogTitle: 'Business Management Software — Clienter',
+  ogTitle: 'Business management software for web studios',
   ogDescription:
     'Run your whole freelance business in one place: clients, projects, invoices, payments, team, and a client portal. Start free.',
   breadcrumbLabel: 'Business Management Software',
@@ -448,12 +466,12 @@ const BUSINESS_MANAGEMENT: SeoLandingConfig = {
   h1: 'Business management software for freelancers &',
   h1Highlight: 'agencies',
   subheading:
-    'The operating system for your freelance business. Clients, projects, invoices, payments, team, and a white-label client portal — everything you need to run and grow, in one place.',
+    `Clients, website projects, invoices, payment tracking, team, and a branded client portal in one place. Free plan available. Paid plans start at ${priceSentence('Pro')}.`,
   intro: {
     heading: 'What is business management software?',
     body: [
       'Business management software brings the core operations of a business — clients, projects, sales, finances, and team — into one connected system, instead of spreading them across spreadsheets, chat apps, and half a dozen point tools. For a freelancer or small agency, it’s the difference between running your business and just reacting to it.',
-      'Clienter is all-in-one business management software for Indian freelancers and agencies. It covers the whole operation: a CRM pipeline to win work, client and project management to deliver it, GST-ready invoicing and payment tracking to get paid, a white-label client portal to look professional, and team management to scale — with a live profit view tying the money together.',
+      'Clienter is business management software for freelancers and agencies who build and maintain websites and software. It covers the whole operation: a CRM pipeline to win work, client and project management to deliver it, invoicing and payment tracking to get paid, a client portal under your name and logo, and team management to scale, with a live profit view tying the money together.',
       'Because it’s one system rather than many, the pieces talk to each other automatically. A won lead becomes a client, a client’s project produces an invoice, an invoice becomes a payment, and a completed project collects a verified review — all without exporting, importing, or re-typing anything.',
     ],
   },
@@ -489,9 +507,9 @@ const BUSINESS_MANAGEMENT: SeoLandingConfig = {
     items: [
       { icon: KanbanSquare, title: 'CRM & leads', desc: 'A sales pipeline to turn conversations into clients.' },
       { icon: Users, title: 'Clients & projects', desc: 'Profiles, project boards, files, and history in one place.' },
-      { icon: FileText, title: 'Invoices & quotes', desc: 'GST-ready invoices, quotations, and PDF export.' },
+      { icon: FileText, title: 'Invoices & quotes', desc: 'Branded invoices, quotations, and PDF export.' },
       { icon: Wallet, title: 'Payments & expenses', desc: 'Track dues and costs, with a live profitability view.' },
-      { icon: LayoutDashboard, title: 'Client portal', desc: 'A white-label login for clients to view work and pay.' },
+      { icon: LayoutDashboard, title: 'Client portal', desc: 'A branded login where clients follow work and see invoices.' },
       { icon: UserPlus, title: 'Team management', desc: 'Role-based access, task assignment, and payouts.' },
     ],
   },
@@ -517,7 +535,7 @@ const BUSINESS_MANAGEMENT: SeoLandingConfig = {
   faqs: [
     {
       q: 'Is there free business management software?',
-      a: 'Yes. Clienter offers free business management software on its Free plan — free forever, no credit card. It covers clients, projects, the CRM pipeline, invoicing, meetings, and basic analytics, enough to run a solo freelance business. Paid plans (Pro from $19/month (₹399 in India)) lift the limits and add the client portal and team management.',
+      a: 'Yes. Clienter offers free business management software on its Free plan — free forever, no credit card. It covers clients, projects, the CRM pipeline, invoicing, meetings, and basic analytics, enough to run a solo freelance business. Paid plans raise the limits and add automation, with Pro from $19/month (₹399 in India).',
     },
     {
       q: 'How can freelancers track payments and expenses?',
@@ -536,7 +554,7 @@ const BUSINESS_MANAGEMENT: SeoLandingConfig = {
     { href: '/client-management-software', label: 'Client Management Software', desc: 'The client-relationship core.' },
     { href: '/project-management-crm', label: 'Project Management CRM', desc: 'The delivery side of the business.' },
     { href: '/crm-for-freelancers', label: 'CRM for Freelancers', desc: 'Win the work before it starts.' },
-    { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from ₹399/month.' },
+    { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from $19/month (₹399 in India).' },
   ],
   ctaTitle: 'Run your whole business in one place',
   ctaSubtitle: 'Create your free account and bring clients, projects, invoices, and your team together today.',

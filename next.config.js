@@ -21,13 +21,19 @@ const isDev = process.env.NODE_ENV !== 'production'
 const APP_ORIGIN = (process.env.CLIENTER_APP_ORIGIN || 'https://app.clienter.co.in').replace(/\/$/, '')
 const HCAPTCHA = 'https://hcaptcha.com https://*.hcaptcha.com'
 
+// Google Analytics 4, loaded only by ConsentManager after an explicit opt-in.
+// Without these two entries the browser blocks the tag, so even visitors who
+// accepted were never counted. Hosts are Google's documented GA4 CSP list.
+const GA_SCRIPT = 'https://www.googletagmanager.com'
+const GA_CONNECT = 'https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com'
+
 const CSP = [
   "default-src 'self'",
-  `script-src 'self' 'unsafe-inline' ${APP_ORIGIN} ${HCAPTCHA}${isDev ? " 'unsafe-eval'" : ''}`,
+  `script-src 'self' 'unsafe-inline' ${APP_ORIGIN} ${HCAPTCHA} ${GA_SCRIPT}${isDev ? " 'unsafe-eval'" : ''}`,
   `style-src 'self' 'unsafe-inline' ${APP_ORIGIN} ${HCAPTCHA}`,
   `font-src 'self' ${APP_ORIGIN}`,
   "img-src 'self' data: https:",
-  `connect-src 'self' https://api.web3forms.com ${APP_ORIGIN} ${HCAPTCHA}${isDev ? ' ws: http://localhost:*' : ''}`,
+  `connect-src 'self' https://api.web3forms.com ${APP_ORIGIN} ${HCAPTCHA} ${GA_CONNECT}${isDev ? ' ws: http://localhost:*' : ''}`,
   `frame-src ${HCAPTCHA}`,
   "frame-ancestors 'none'",
   "base-uri 'self'",
@@ -158,7 +164,7 @@ const nextConfig = {
       // Static public assets (logos, photos, fonts): long-lived, immutable so
       // repeat visits and crawlers are served from Vercel's edge cache.
       {
-        source: '/:all*(svg|jpg|jpeg|png|gif|ico|webp|avif|woff|woff2)',
+        source: '/:all*(svg|jpg|jpeg|png|gif|webp|avif|woff|woff2)',
         headers: [
           { key: 'Cache-Control', value: 'public, max-age=31536000, immutable' },
         ],

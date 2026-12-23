@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { BlogPostLayout } from '@/components/marketing/BlogPostLayout'
 import { buildArticleMetadata } from '@/lib/seo/metadata'
+import { SITE_URL } from '@/lib/site'
 import { ALL_BLOG_POSTS, BLOG_BY_SLUG, readingMinutes, relatedPosts } from '@/lib/content/blog'
 
 // ALL_BLOG_POSTS, not BLOG_POSTS: a draft's page has to be buildable so it can be
@@ -23,6 +24,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
     publishedTime: post.date,
     modifiedTime: post.updated ?? post.date,
     authors: [post.author],
+    image: `${SITE_URL}/blog/${post.slug}/opengraph-image`,
     // A draft is readable at its URL and invisible to search. It is also absent
     // from the sitemap (lib/seo/routes.ts) and from every index and feed.
     noindex: post.draft,

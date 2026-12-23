@@ -90,7 +90,7 @@ export const POST: BlogPost = {
 
     { type: 'h2', text: 'Do you need a tool to run this?', id: 'do-you-need-a-tool' },
     { type: 'p', text: 'You can run all of this on spreadsheets, shared folders, and discipline, and plenty of young agencies do. But the moment you pass a handful of clients and more than a couple of people, the glue work — keeping the profile, the tasks, the invoices, and the client’s view in sync by hand — starts eating the hours you meant to spend on the work. A purpose-built tool is worth it when it keeps those things connected for you.' },
-    { type: 'p', text: 'Clienter is one option built for exactly this: clients, projects, team tasks, a client portal, and GST-ready invoicing tied together, so onboarding, ownership, approvals, and billing happen in one place instead of across six apps. Every feature is free to use — only the usage limits scale as you grow — so you can get your agency organised before the chaos arrives, which is the whole point. Start free and set up one account the proper way to see if it fits.' },
+    { type: 'p', text: 'Clienter is one option built for exactly this: clients, projects, team tasks, a client portal, and GST-ready invoicing tied together, so onboarding, ownership, approvals, and billing happen in one place instead of across six apps. The core tools are on every plan, including Free; paid plans raise the limits and add automation, so you can get your agency organised before the chaos arrives, which is the whole point. Start free and set up one account the proper way to see if it fits.' },
   ],
   faqs: [
     { q: 'How many clients can a small agency handle well?', a: 'It depends far more on how much coordination each account needs than on a raw number. The ceiling is almost never the hours of work — it is whether your team can keep every client’s state visible without relying on memory. A three-person team with a clear owner per account and one source of truth comfortably runs more clients than a larger team improvising out of scattered chats. If you are already dropping handoffs at five clients, the fix is the system, not fewer clients.' },
@@ -103,5 +103,6 @@ export const POST: BlogPost = {
     { href: '/features/client-portal', label: 'Client Portal', desc: 'Give every client a window into their own account.' },
     { href: '/features/team-management', label: 'Team Management', desc: 'Assign work with a clear owner per account.' },
     { href: '/for/web-design-agencies', label: 'For Web Design Agencies', desc: 'Run your whole agency in one place.' },
+    { href: '/client-management-software', label: 'Client management software', desc: 'Every client, project and invoice on one record.' },
   ],
 }

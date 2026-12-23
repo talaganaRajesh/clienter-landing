@@ -33,7 +33,7 @@ export const GETTING_STARTED_DOCS: Record<string, DocPage> = {
         ],
         callout: {
           type: 'tip',
-          text: 'The Free plan gives you 3 clients, 5 projects, and 1 teammate — no credit card required. You can upgrade anytime as your business grows.'
+          text: 'The Free plan covers a small number of clients and projects with no credit card required. You can upgrade anytime as your business grows.'
         }
       },
       {
@@ -46,7 +46,7 @@ export const GETTING_STARTED_DOCS: Record<string, DocPage> = {
         id: 'plans-overview',
         heading: 'Choose the Right Plan',
         level: 2,
-        content: 'Clienter offers three plans to match where you are in your freelancing or agency journey. The **Free** plan (₹0) includes 3 clients, 5 projects, and 1 teammate — perfect for getting started. The **Pro** plan (₹399/mo or $19/mo) expands to 20 clients, 40 projects, and 5 teammates. The **Ultra** plan (₹799/mo or $39/mo) unlocks expanded limits across the board for growing agencies.',
+        content: 'Clienter offers three plans to match where you are in your freelancing or agency journey. The **Free** plan (₹0) covers your first clients and projects. The **Pro** plan (₹399/mo or $19/mo) raises the limits and adds lead integrations, invoice reminders, and retainer auto-invoicing. The **Ultra** plan (₹799/mo or $39/mo) has the highest limits, plus payroll and white-label branding. The pricing page lists the exact limits.',
         callout: {
           type: 'info',
           text: 'All plans include invoicing, project tracking, and client management. You can start free and upgrade when you need more capacity.'
@@ -60,8 +60,8 @@ export const GETTING_STARTED_DOCS: Record<string, DocPage> = {
       }
     ],
     faqs: [
-      { q: 'Is Clienter free to use?', a: 'Yes. The Free plan costs ₹0 and includes 3 clients, 5 projects, and 1 teammate. No credit card is required to sign up.' },
-      { q: 'Can I upgrade or downgrade my plan later?', a: 'Absolutely. You can change your plan at any time from your account settings. Upgrades take effect immediately, and downgrades apply at the end of your current billing cycle.' },
+      { q: 'Is Clienter free to use?', a: 'Yes. The Free plan costs ₹0 and has no time limit. No credit card is required to sign up.' },
+      { q: 'Can I upgrade or downgrade my plan later?', a: 'You can upgrade at any time and the new plan starts immediately. If you cancel, you keep your plan until the end of the paid period, then your account moves to Free.' },
       { q: 'Does Clienter have a mobile app?', a: 'Clienter is a Progressive Web App (PWA). You can install it directly from your browser on Android or iOS — no app store download needed.' }
     ],
     relatedLinks: [
@@ -130,7 +130,7 @@ export const GETTING_STARTED_DOCS: Record<string, DocPage> = {
         id: 'free-plan-limits',
         heading: 'What the Free Plan Includes',
         level: 2,
-        content: 'Your new account starts on the Free plan at no cost. You get up to 3 clients, 5 projects, and 1 teammate. No credit card is required — there are no trials or hidden fees. When you need more capacity, you can upgrade to Pro (₹399/mo or $19/mo) or Ultra (₹799/mo or $39/mo) from your account settings.',
+        content: 'Your new account starts on the Free plan at no cost. No credit card is required, and there are no trials or hidden fees. The Free plan has limits on clients, projects, and teammates. When you need more capacity, you can upgrade to Pro (₹399/mo or $19/mo) or Ultra (₹799/mo or $39/mo) from your billing settings. The pricing page lists the current limits.',
         planBadge: 'Free'
       }
     ],
@@ -149,7 +149,7 @@ export const GETTING_STARTED_DOCS: Record<string, DocPage> = {
   'getting-started/setup': {
     slug: 'getting-started/setup',
     title: 'Setting Up Your Organization',
-    metaTitle: 'Set Up Your Organization in Clienter — Name, Logo, Currency & More',
+    metaTitle: 'Set Up Your Organization: Name, Logo, Currency',
     metaDescription: 'Configure your Clienter organization with your business name, logo, preferred currency, timezone, and bank details for professional invoices.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
@@ -295,11 +295,11 @@ export const GETTING_STARTED_DOCS: Record<string, DocPage> = {
         id: 'client-limits',
         heading: 'Client Limits by Plan',
         level: 2,
-        content: 'The Free plan allows up to 3 clients. If you are managing more than 3 clients, upgrade to the Pro plan (₹399/mo or $19/mo) for up to 20 clients, or Ultra (₹799/mo or $39/mo) for expanded limits.',
+        content: 'Each plan includes a set number of clients. If you reach the limit, upgrade to Pro or Ultra to add more. See the pricing page for the current limits on each plan.',
         planBadge: 'Free',
         callout: {
           type: 'info',
-          text: 'Archived clients do not count toward your plan limit. If you finish working with a client, archive them to free up a slot.'
+          text: 'Deleting a client frees up a slot, but it also permanently deletes their projects and the invoices on them. Upgrade instead if you need that history.'
         }
       },
       {
@@ -311,8 +311,8 @@ export const GETTING_STARTED_DOCS: Record<string, DocPage> = {
     ],
     faqs: [
       { q: 'Can I import clients from a spreadsheet?', a: 'Bulk import is not available yet, but we are working on it. For now, clients need to be added one at a time.' },
-      { q: 'Can a client see my Clienter dashboard?', a: 'No. Clients only see the invoices and documents you send them via email. They do not have access to your Clienter account.' },
-      { q: 'What happens if I delete a client?', a: 'Deleting a client removes their profile, but invoices and projects linked to them are preserved for your records. Consider archiving instead of deleting.' }
+      { q: 'Can a client see my Clienter dashboard?', a: 'No. Clients only see what you send them by email or share in their client portal. They do not have access to your Clienter account.' },
+      { q: 'What happens if I delete a client?', a: 'Deleting a client permanently deletes their projects, the invoices and payments on those projects, meetings, files, and portal access. It cannot be undone, so export anything you need first.' }
     ],
     relatedLinks: [
       { title: 'Create Your First Project', href: '/docs/getting-started/first-project' },
@@ -324,7 +324,7 @@ export const GETTING_STARTED_DOCS: Record<string, DocPage> = {
   'getting-started/first-project': {
     slug: 'getting-started/first-project',
     title: 'Creating Your First Project',
-    metaTitle: 'Create Your First Project in Clienter — Project Management Guide',
+    metaTitle: 'How to Create Your First Project',
     metaDescription: 'Create and manage projects in Clienter. Link projects to clients, set deadlines, track progress, and keep your freelance work organized.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
@@ -387,14 +387,14 @@ export const GETTING_STARTED_DOCS: Record<string, DocPage> = {
         id: 'project-limits',
         heading: 'Project Limits by Plan',
         level: 2,
-        content: 'The Free plan allows up to 5 projects. Pro (₹399/mo or $19/mo) increases this to 40 projects, and Ultra (₹799/mo or $39/mo) expands the limit further. Completed projects can be archived to free up slots on your current plan.',
+        content: 'Each plan includes a set number of projects, and Pro and Ultra raise it. Every project that is not in the trash counts, including completed ones. See the pricing page for the current limits on each plan.',
         planBadge: 'Free'
       }
     ],
     faqs: [
       { q: 'Can I assign a project to multiple clients?', a: 'Each project belongs to one client. If two clients are involved, create separate projects for each and reference them in your notes.' },
       { q: 'Can I move a project to a different client?', a: 'Yes. Edit the project and change the assigned client. Linked invoices remain unchanged.' },
-      { q: 'Do completed projects count toward my limit?', a: 'Active projects count toward your plan limit. Archive completed projects to free up slots.' }
+      { q: 'Do completed projects count toward my limit?', a: 'Yes. Every project counts until you move it to the trash.' }
     ],
     relatedLinks: [
       { title: 'Send Your First Invoice', href: '/docs/getting-started/first-invoice' },
@@ -545,7 +545,7 @@ export const GETTING_STARTED_DOCS: Record<string, DocPage> = {
         id: 'team-limits',
         heading: 'Team Member Limits by Plan',
         level: 2,
-        content: 'The Free plan includes 1 teammate (in addition to you, the owner). The Pro plan (₹399/mo or $19/mo) allows up to 5 teammates, and Ultra (₹799/mo or $39/mo) expands this further. If you need more seats, upgrading your plan is the fastest path.',
+        content: 'Each plan includes a set number of teammates in addition to you, the owner. Pro and Ultra raise the number. See the pricing page for the current limits on each plan.',
         planBadge: 'Free'
       },
       {
@@ -562,7 +562,7 @@ export const GETTING_STARTED_DOCS: Record<string, DocPage> = {
     faqs: [
       { q: 'Do team members need their own Clienter account?', a: 'Yes. When they accept your invitation, they will create their own Clienter account (or link an existing one) to join your workspace.' },
       { q: 'Can a person be part of multiple workspaces?', a: 'Yes. A single Clienter account can belong to multiple workspaces, making it easy for freelancers who collaborate with different teams.' },
-      { q: 'Does the owner count toward the teammate limit?', a: 'No. The owner is separate. For example, the Free plan allows 1 teammate plus the owner, so 2 people total can access the workspace.' }
+      { q: 'Does the owner count toward the teammate limit?', a: 'No. The owner is separate, so your plan\'s teammate limit covers only the people you invite.' }
     ],
     relatedLinks: [
       { title: 'Getting Started Overview', href: '/docs/getting-started' },

@@ -7,7 +7,7 @@ export const TEAM_DASHBOARD_SETTINGS_DOCS: Record<string, DocPage> = {
     slug: 'team',
     title: 'Team Management',
     metaTitle: 'Team Management — Clienter Docs',
-    metaDescription: 'Learn how to build, manage, and pay your team inside Clienter. Invite teammates, assign roles, configure payroll, and track project-based payouts from one workspace.',
+    metaDescription: 'Build, manage, and pay your team in Clienter. Invite teammates, assign roles, run payroll, and track project payouts from one workspace.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Team', href: '/docs/team' },
@@ -18,7 +18,7 @@ export const TEAM_DASHBOARD_SETTINGS_DOCS: Record<string, DocPage> = {
         heading: 'Team Management overview',
         level: 2,
         content: 'Clienter gives agencies and freelancers a single workspace to collaborate with their team. Add contractors, full-time staff, or part-time collaborators — each person gets their own portal with access only to what they need. Team management is available on every plan, with member limits that scale as you grow.',
-        callout: { type: 'info', text: 'Free plans include 1 team member. Pro supports up to 5, and Ultra expands your limit further.' },
+        callout: { type: 'info', text: 'The number of teammates you can invite depends on your plan. See the pricing page for the current limits on each plan.' },
       },
       {
         id: 'what-you-can-do',
@@ -180,7 +180,7 @@ export const TEAM_DASHBOARD_SETTINGS_DOCS: Record<string, DocPage> = {
     slug: 'team/teammate-portal',
     title: 'Teammate Portal',
     metaTitle: 'Teammate Portal — Clienter Docs',
-    metaDescription: 'Explore the Teammate Portal in Clienter. Learn how team members access their dashboard, tasks, projects, messages, payments, and files from a dedicated workspace.',
+    metaDescription: 'See what your team members get when they sign in to Clienter: their dashboard, tasks, projects, messages, payments, and files.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Team', href: '/docs/team' },
@@ -197,14 +197,14 @@ export const TEAM_DASHBOARD_SETTINGS_DOCS: Record<string, DocPage> = {
         id: 'portal-dashboard',
         heading: 'Portal dashboard',
         level: 2,
-        content: 'The portal dashboard gives each teammate a snapshot of their current workload. It displays tasks assigned to them sorted by due date, projects they are part of with progress indicators, recent messages and notifications, and upcoming deadlines. The dashboard updates in real time as tasks are completed or reassigned.',
-        callout: { type: 'tip', text: 'Team members can customize which widgets appear on their portal dashboard by clicking the Customize button in the top-right corner.' },
+        content: 'The dashboard shows a teammate their assigned tasks, their projects, and their earnings. If you give them access to leads or meetings, those appear too.',
+        callout: { type: 'tip', text: 'What a team member sees depends on the permissions you give them.' },
       },
       {
         id: 'portal-tasks-projects',
         heading: 'Tasks and projects',
         level: 2,
-        content: 'From the portal, teammates can view all tasks assigned to them across every project they are part of. They can update task statuses, log time if time tracking is enabled, add comments, and upload deliverables. Project views show the same board or list layout the Owner sees, but filtered to content the member has permission to access.',
+        content: 'Teammates open the boards of the projects they are on, and any other boards they have been added to. They can update tasks, add comments, and attach files. To see only their own work on a board, they can filter it by assignee.',
       },
       {
         id: 'portal-messages',
@@ -221,7 +221,7 @@ export const TEAM_DASHBOARD_SETTINGS_DOCS: Record<string, DocPage> = {
       },
     ],
     faqs: [
-      { q: 'Can team members customize their portal?', a: 'Yes. They can rearrange dashboard widgets and set notification preferences. They cannot change their own role or permissions.' },
+      { q: 'Can team members customize their portal?', a: 'They can choose which notifications they get. They cannot change their own role or permissions.' },
       { q: 'Do teammates see other team members\' tasks?', a: 'Only if their role includes Team permission. Otherwise, they see only tasks assigned to them.' },
     ],
     relatedLinks: [
@@ -235,7 +235,7 @@ export const TEAM_DASHBOARD_SETTINGS_DOCS: Record<string, DocPage> = {
     slug: 'team/payroll',
     title: 'Team Payroll & Salaries',
     metaTitle: 'Team Payroll & Salaries — Clienter Docs',
-    metaDescription: 'Set up recurring payroll and salary tracking for your team in Clienter. Configure pay schedules, track payment history, and manage compensation on the Ultra plan.',
+    metaDescription: 'Set monthly salaries for your team in Clienter, pick a pay day, get payslips prepared each month, and mark them as paid. Available on the Ultra plan.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Team', href: '/docs/team' },
@@ -247,42 +247,41 @@ export const TEAM_DASHBOARD_SETTINGS_DOCS: Record<string, DocPage> = {
         id: 'payroll-overview',
         heading: 'Payroll overview',
         level: 2,
-        content: 'Clienter\'s payroll feature lets you track recurring compensation for your team members. Set monthly or custom-frequency salaries, record payments, and keep a full history of what has been paid and what is upcoming. Payroll is available exclusively on the Ultra plan.',
+        content: 'Payroll keeps track of the monthly salaries you pay your full-time team. You set each person\'s salary and pay day, Clienter prepares the payslips every month, and you mark them as paid. Payroll is available exclusively on the Ultra plan.',
         planBadge: 'Ultra',
-        callout: { type: 'info', text: 'Payroll in Clienter is a tracking and record-keeping tool. Actual fund transfers happen through your bank or payment provider — Clienter records the transaction for your books.' },
+        callout: { type: 'info', text: 'Clienter does not move money. You pay through your bank as usual, then mark the salary as paid.' }
       },
       {
         id: 'setting-up-salary',
         heading: 'Setting up a salary',
         level: 2,
-        content: 'To configure payroll for a team member, follow these steps.',
+        content: 'The workspace owner sets this up for each person.',
         steps: [
-          'Navigate to Team and select the team member.',
-          'Open the Payroll tab on their profile.',
-          'Click Set Salary.',
-          'Enter the salary amount and select the currency.',
-          'Choose a pay frequency: monthly, bi-weekly, or custom.',
-          'Set the pay day (e.g., 1st of each month).',
-          'Save. The salary now appears in the payroll calendar.',
-        ],
+          'Open Payroll and go to the People tab.',
+          'Choose the team member and set them as full-time.',
+          'Enter the monthly base salary.',
+          'Add allowances or deductions if there are any.',
+          'Pick a pay day from 1 to 31. Short months are handled for you.',
+          'Set the date the salary starts. If it starts mid-month, the first salary is reduced to match.',
+          'Save.'
+        ]
       },
       {
         id: 'recording-payments',
         heading: 'Recording salary payments',
         level: 2,
-        content: 'When you pay a team member, mark the payment as completed in Clienter to keep your records accurate. Go to Team > Payroll, find the upcoming or overdue payment, and click Mark as Paid. You can add a reference number or note (e.g., a bank transaction ID) for your records. Paid entries move to the payment history.',
+        content: 'Payslips are created when the pay day arrives, or earlier if you generate them yourself on the Runs tab. While a payslip is unpaid you can still add a bonus or change an amount. When you have paid the person, click "Mark paid". The payment is recorded as an expense. You can undo it, and the expense is removed. The owner gets a reminder when a salary is due.'
       },
       {
         id: 'payroll-history',
-        heading: 'Payment history and reports',
-        level: 3,
-        content: 'Every salary payment you record is stored in the member\'s payment history. You can filter by date range, export the history as CSV for accounting, and view aggregate totals per month or per team member. This data also feeds into your Dashboard revenue KPIs if payroll expenses are enabled in reporting settings.',
-        callout: { type: 'tip', text: 'Export payroll records at the end of each month to keep your external accounting software in sync.' },
-      },
+        heading: 'Payment history',
+        level: 2,
+        content: 'Open a team member to see their past payslips, what has been paid, and what is still pending. The Runs tab shows the totals for each month.'
+      }
     ],
     faqs: [
-      { q: 'Does Clienter send money to my team members?', a: 'No. Clienter tracks salaries and records payments. You handle actual fund transfers through your bank, PayPal, or other payment method.' },
-      { q: 'Can I set different currencies for different team members?', a: 'Yes. Each team member\'s salary can be set in any currency Clienter supports, regardless of your organization\'s default currency.' },
+      { q: 'Does Clienter send money to my team members?', a: 'No. Clienter tracks salaries and records payments. You make the actual transfer through your bank or another payment method.' },
+      { q: 'Can I pay weekly or by the hour?', a: 'No. Payroll covers monthly salaries. Freelancers are paid per project instead. See project-based payouts.' }
     ],
     relatedLinks: [
       { title: 'Project-based payouts', href: '/docs/team/payouts' },
@@ -295,7 +294,7 @@ export const TEAM_DASHBOARD_SETTINGS_DOCS: Record<string, DocPage> = {
     slug: 'team/payouts',
     title: 'Project-Based & Retainer Payouts',
     metaTitle: 'Project-Based & Retainer Payouts — Clienter Docs',
-    metaDescription: 'Manage project-based payouts and retainer payouts for your team in Clienter. Assign payout amounts per project, track milestones, and record payments to contractors.',
+    metaDescription: 'Manage project and retainer payouts for your team in Clienter. Set an amount per project and record each payment you make.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Team', href: '/docs/team' },
@@ -337,7 +336,7 @@ export const TEAM_DASHBOARD_SETTINGS_DOCS: Record<string, DocPage> = {
       },
     ],
     faqs: [
-      { q: 'What is the difference between payroll and payouts?', a: 'Payroll is for recurring salaries (monthly, bi-weekly). Payouts are one-time payments tied to a specific project, milestone, or retainer period.' },
+      { q: 'What is the difference between payroll and payouts?', a: 'Payroll is for monthly salaries. Payouts are one-time payments tied to a specific project, milestone, or retainer period.' },
       { q: 'Can a team member see their pending payouts?', a: 'Yes. Pending payouts appear in the Payments tab of their Teammate Portal along with expected dates and amounts.' },
     ],
     relatedLinks: [
@@ -413,7 +412,7 @@ export const TEAM_DASHBOARD_SETTINGS_DOCS: Record<string, DocPage> = {
     slug: 'team/limits',
     title: 'Team Member Limits per Plan',
     metaTitle: 'Team Member Limits per Plan — Clienter Docs',
-    metaDescription: 'Understand team member limits on each Clienter plan. Free includes 1 member, Pro supports up to 5, and Ultra offers expanded team capacity for growing agencies.',
+    metaDescription: 'How team member limits work on each Clienter plan: who counts toward the limit, how to check your usage, and how to add more seats.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Team', href: '/docs/team' },
@@ -424,27 +423,27 @@ export const TEAM_DASHBOARD_SETTINGS_DOCS: Record<string, DocPage> = {
         id: 'limits-overview',
         heading: 'Plan-based team limits',
         level: 2,
-        content: 'Each Clienter plan includes a set number of team member slots. The Owner does not count toward this limit — only invited team members do. Here is the breakdown: Free plan allows 1 team member, Pro plan allows up to 5 team members, and Ultra plan provides an expanded limit for larger agencies. These limits include active members only; removed members do not count.',
+        content: 'Each Clienter plan includes a set number of team member slots. The Owner does not count toward this limit — only invited team members do. Pro raises the limit and Ultra has no cap. The pricing page lists the current numbers. These limits include active members only; removed members do not count.',
       },
       {
         id: 'free-plan',
-        heading: 'Free plan — 1 team member',
+        heading: 'Free plan',
         level: 3,
-        content: 'The Free plan is designed for solo freelancers who occasionally collaborate with one other person. You get 1 team member slot, which is enough for a virtual assistant, a part-time designer, or a subcontractor on a single project.',
+        content: 'The Free plan is designed for solo freelancers who occasionally collaborate with someone else, such as a virtual assistant, a part-time designer, or a subcontractor on a single project.',
         planBadge: 'Free',
       },
       {
         id: 'pro-plan',
-        heading: 'Pro plan — up to 5 team members',
+        heading: 'Pro plan',
         level: 3,
-        content: 'The Pro plan is built for small teams and growing freelancers. With 5 team member slots, you can bring on a core team of designers, developers, writers, or account managers. All team features — roles, permissions, the teammate portal, and project-based payouts — are fully available on Pro.',
+        content: 'The Pro plan is built for small teams and growing freelancers. You can bring on a core team of designers, developers, writers, or account managers. All team features — roles, permissions, the teammate portal, and project-based payouts — are fully available on Pro.',
         planBadge: 'Pro',
       },
       {
         id: 'ultra-plan',
-        heading: 'Ultra plan — expanded team',
+        heading: 'Ultra plan',
         level: 3,
-        content: 'The Ultra plan is for agencies that need to scale. It provides an expanded team member limit, along with exclusive features like payroll tracking, white-label branding, and custom domains. If you need more slots than your Ultra plan includes, contact support@clienter.co.in to discuss your requirements.',
+        content: 'The Ultra plan is for agencies that need to scale. There is no cap on team members, and it adds payroll tracking, white-label branding, and a custom domain for the client portal.',
         planBadge: 'Ultra',
         callout: { type: 'tip', text: 'Need more team slots than your current plan allows? Upgrading your plan takes effect immediately and opens up additional slots right away.' },
       },
@@ -472,7 +471,7 @@ export const TEAM_DASHBOARD_SETTINGS_DOCS: Record<string, DocPage> = {
     slug: 'dashboard',
     title: 'Dashboard Overview',
     metaTitle: 'Dashboard Overview — Clienter Docs',
-    metaDescription: 'Your Clienter dashboard is the command center for your business. View revenue KPIs, financial forecasts, setup progress, and important announcements at a glance.',
+    metaDescription: 'Your Clienter dashboard is the command center for your business. See revenue, forecasts, setup progress, and announcements at a glance.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Dashboard', href: '/docs/dashboard' },
@@ -745,7 +744,7 @@ export const TEAM_DASHBOARD_SETTINGS_DOCS: Record<string, DocPage> = {
     slug: 'settings/branding',
     title: 'Organization Name, Logo & Branding',
     metaTitle: 'Org Branding — Clienter Docs',
-    metaDescription: 'Set your organization name, upload your logo, and configure branding in Clienter. Your branding appears on invoices, proposals, contracts, and the client portal.',
+    metaDescription: 'Set your organization name, logo, and branding in Clienter. They appear on invoices, proposals, contracts, and the client portal.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Settings', href: '/docs/settings' },
@@ -796,7 +795,7 @@ export const TEAM_DASHBOARD_SETTINGS_DOCS: Record<string, DocPage> = {
     slug: 'settings/white-label',
     title: 'White-Label Branding',
     metaTitle: 'White-Label Branding — Clienter Docs',
-    metaDescription: 'Remove Clienter branding and fully customize the client portal with your own colors, logo, and theme on the Ultra plan. Make Clienter look like your own platform.',
+    metaDescription: 'Remove Clienter branding and style the client portal with your own colors, logo, and theme on the Ultra plan.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Settings', href: '/docs/settings' },
@@ -868,7 +867,7 @@ export const TEAM_DASHBOARD_SETTINGS_DOCS: Record<string, DocPage> = {
         id: 'custom-domains-overview',
         heading: 'What are custom domains',
         level: 2,
-        content: 'Custom domains let you serve your Clienter client portal from your own domain — for example, portal.youragency.com instead of app.clienter.co.in. This is an add-on feature available on the Ultra plan. Your clients access their portal, invoices, proposals, and contracts through your branded URL.',
+        content: 'Custom domains let you serve your Clienter client portal from your own domain — for example, portal.youragency.com instead of app.clienter.co.in. This is included in the Ultra plan at no extra cost. Your clients access their portal, invoices, proposals, and contracts through your branded URL.',
         planBadge: 'Ultra',
       },
       {
@@ -902,7 +901,7 @@ export const TEAM_DASHBOARD_SETTINGS_DOCS: Record<string, DocPage> = {
     ],
     faqs: [
       { q: 'Can I use a root domain instead of a subdomain?', a: 'We recommend using a subdomain like portal.youragency.com. Root domains (youragency.com) may work with some registrars that support CNAME flattening, but this is not guaranteed.' },
-      { q: 'Is there an extra cost for custom domains?', a: 'Custom domains are an add-on to the Ultra plan. Check the pricing page or contact support@clienter.co.in for current add-on pricing.' },
+      { q: 'Is there an extra cost for custom domains?', a: 'No. A custom domain is included with the Ultra plan at no extra cost. Our team sets it up with you.' },
     ],
     relatedLinks: [
       { title: 'White-label branding', href: '/docs/settings/white-label' },
@@ -1103,7 +1102,7 @@ export const TEAM_DASHBOARD_SETTINGS_DOCS: Record<string, DocPage> = {
     slug: 'settings/files-vault',
     title: 'Organization Files Vault',
     metaTitle: 'Organization Files Vault — Clienter Docs',
-    metaDescription: 'Store private organization documents in Clienter\'s files vault. Upload contracts, templates, brand assets, and internal documents accessible only to authorized team members.',
+    metaDescription: 'Store private organization documents in Clienter\'s files vault, such as contracts, templates, and brand assets.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Settings', href: '/docs/settings' },

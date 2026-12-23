@@ -266,7 +266,15 @@ const COLORS = {
 export function DashboardShowcase() {
   const rootRef = useRef<HTMLDivElement>(null)
   return (
-    <div ref={rootRef} className="relative">
+    // A picture of the app, not controls: headings and buttons inside are plain
+    // divs and spans, and the sample figures are kept out of search snippets.
+    <div
+      ref={rootRef}
+      role="region"
+      aria-label="Clienter dashboard with sample data"
+      data-nosnippet=""
+      className="relative"
+    >
       <TipProvider rootRef={rootRef}>
         <TiltStage>
           <div className="hidden sm:block">
@@ -570,24 +578,24 @@ function DashboardContent() {
       <header className="border-b border-stone-200/70 bg-stone-50/80 px-4 pb-5 pt-6 backdrop-blur sm:px-6">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <h2 className="text-[26px] font-semibold tracking-tight text-ink sm:text-[30px]">
+            <div className="text-[26px] font-semibold tracking-tight text-ink sm:text-[30px]">
               Overview
-            </h2>
+            </div>
             <p className="mt-1 text-[13px] text-ink-muted">Rajesh · Friday, Nov 20</p>
           </div>
           <div className="hidden flex-wrap items-center gap-2 sm:flex">
-            <button className="flex items-center gap-1.5 rounded-lg border border-stone-200/70 bg-white px-2.5 py-1.5 text-[12px] font-medium text-stone-600 shadow-sm">
+            <span className="flex items-center gap-1.5 rounded-lg border border-stone-200/70 bg-white px-2.5 py-1.5 text-[12px] font-medium text-stone-600 shadow-sm">
               <Moon className="h-3.5 w-3.5" />
               Dark mode
-            </button>
-            <button className="flex items-center gap-1.5 rounded-lg border border-stone-200/70 bg-white px-2.5 py-1.5 text-[12px] font-medium text-stone-600 shadow-sm">
+            </span>
+            <span className="flex items-center gap-1.5 rounded-lg border border-stone-200/70 bg-white px-2.5 py-1.5 text-[12px] font-medium text-stone-600 shadow-sm">
               <LineChart className="h-3.5 w-3.5" />
               Forecast
-            </button>
-            <button className="flex items-center gap-1.5 rounded-lg border border-stone-200/70 bg-white px-2.5 py-1.5 text-[12px] font-medium text-stone-600 shadow-sm">
+            </span>
+            <span className="flex items-center gap-1.5 rounded-lg border border-stone-200/70 bg-white px-2.5 py-1.5 text-[12px] font-medium text-stone-600 shadow-sm">
               <SlidersHorizontal className="h-3.5 w-3.5" />
               Customise
-            </button>
+            </span>
           </div>
         </div>
       </header>
@@ -616,11 +624,11 @@ function ThisMonth() {
   return (
     <section>
       <div className="mb-3 flex items-center gap-3">
-        <h3 className="text-[15px] font-semibold tracking-tight text-ink">This month</h3>
-        <button className="flex items-center gap-1.5 rounded-lg border border-stone-200/70 bg-white px-2.5 py-1 text-[12px] font-medium text-stone-600 shadow-sm">
+        <div className="text-[15px] font-semibold tracking-tight text-ink">This month</div>
+        <span className="flex items-center gap-1.5 rounded-lg border border-stone-200/70 bg-white px-2.5 py-1 text-[12px] font-medium text-stone-600 shadow-sm">
           November 2026
           <ChevronDown className="h-3 w-3 text-stone-400" />
-        </button>
+        </span>
       </div>
       <div className="grid grid-cols-2 gap-2.5 sm:gap-3 lg:grid-cols-4">
         {MONTH_CARDS.map((c) => {
@@ -681,7 +689,7 @@ function PanelHeader({
 }) {
   return (
     <div className="flex items-center justify-between gap-3">
-      <h4 className="flex items-center gap-2 text-[12px] font-semibold uppercase tracking-[0.08em] text-stone-500">
+      <div className="flex items-center gap-2 text-[12px] font-semibold uppercase tracking-[0.08em] text-stone-500">
         {Icon && <Icon className="h-[15px] w-[15px]" strokeWidth={1.75} />}
         {label}
         {badge && (
@@ -689,7 +697,7 @@ function PanelHeader({
             {badge}
           </span>
         )}
-      </h4>
+      </div>
       {action && (
         <span className="inline-flex items-center gap-1 text-[12px] font-medium text-stone-500">
           {action}
@@ -794,11 +802,11 @@ function WhatsNext() {
       className="rounded-2xl border border-stone-200/70 bg-white p-4 shadow-soft sm:p-5"
     >
       <div className="flex items-center justify-between">
-        <h4 className="flex items-center gap-2 text-[15px] font-semibold tracking-tight text-ink">
+        <div className="flex items-center gap-2 text-[15px] font-semibold tracking-tight text-ink">
           <ListChecks className="h-[18px] w-[18px] text-orange-500" strokeWidth={1.75} />
           What&apos;s next
           <span className="text-[13px] font-medium text-stone-400">(14)</span>
-        </h4>
+        </div>
         <span className="inline-flex items-center gap-1.5 text-[12px] font-medium text-stone-500">
           <Users className="h-3.5 w-3.5" strokeWidth={1.75} />
           Your move
@@ -849,9 +857,9 @@ function BusinessPulse() {
     >
       <header className="flex items-center justify-between gap-3 border-b border-stone-200/70 px-5 py-3.5">
         <div>
-          <h2 className="text-[12px] font-semibold uppercase tracking-[0.08em] text-stone-500">
+          <div className="text-[12px] font-semibold uppercase tracking-[0.08em] text-stone-500">
             Business pulse
-          </h2>
+          </div>
           <p className="mt-0.5 text-[11px] text-stone-400">All time</p>
         </div>
         <span className="inline-flex items-center gap-1 text-[12px] font-medium text-stone-500">
@@ -983,10 +991,10 @@ function LeadFollowUps() {
       className="overflow-hidden rounded-2xl border border-stone-200/70 bg-white shadow-soft"
     >
       <div className="flex items-center justify-between gap-3 px-5 py-3.5">
-        <h4 className="flex items-center gap-2 text-[15px] font-semibold tracking-tight text-ink">
+        <div className="flex items-center gap-2 text-[15px] font-semibold tracking-tight text-ink">
           <Target className="h-[18px] w-[18px] text-orange-500" strokeWidth={1.75} />
           Lead follow-ups
-        </h4>
+        </div>
         <span className="inline-flex items-center gap-1 text-[12px] font-medium text-orange-600">
           Open leads
           <ArrowRight className="h-3.5 w-3.5" strokeWidth={1.75} />
@@ -995,15 +1003,15 @@ function LeadFollowUps() {
 
       {/* Tabs */}
       <div className="flex gap-1.5 px-5 pb-3">
-        <button className="flex-1 rounded-lg px-3 py-1.5 text-center text-[12px] font-medium text-stone-400">
+        <span className="flex-1 rounded-lg px-3 py-1.5 text-center text-[12px] font-medium text-stone-400">
           Today
-        </button>
-        <button className="flex flex-1 items-center justify-center gap-1.5 rounded-lg bg-white px-3 py-1.5 text-[12px] font-semibold text-ink shadow-sm ring-1 ring-stone-200/70">
+        </span>
+        <span className="flex flex-1 items-center justify-center gap-1.5 rounded-lg bg-white px-3 py-1.5 text-[12px] font-semibold text-ink shadow-sm ring-1 ring-stone-200/70">
           Overdue
           <span className="flex h-4 min-w-[16px] items-center justify-center rounded-full bg-red-50 px-1 text-[10px] font-bold text-red-500">
             22
           </span>
-        </button>
+        </span>
       </div>
 
       <ul className="divide-y divide-stone-100 px-5">
@@ -1047,10 +1055,10 @@ function ClientPortal() {
       className="rounded-2xl border border-stone-200/70 bg-white p-5 shadow-soft"
     >
       <div className="mb-4 flex items-center justify-between gap-3">
-        <h4 className="flex items-center gap-2 text-[15px] font-semibold tracking-tight text-ink">
+        <div className="flex items-center gap-2 text-[15px] font-semibold tracking-tight text-ink">
           <Globe className="h-[18px] w-[18px] text-orange-500" strokeWidth={1.75} />
           Client portal
-        </h4>
+        </div>
         <div className="flex items-center gap-1 rounded-lg bg-stone-100 p-0.5">
           <span className="rounded-md bg-white px-2.5 py-1 text-[11px] font-semibold text-ink shadow-sm">
             Activity
@@ -1137,7 +1145,7 @@ function RevenueTrend() {
     >
       <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h4 className="text-[15px] font-semibold tracking-tight text-ink">Revenue trend</h4>
+          <div className="text-[15px] font-semibold tracking-tight text-ink">Revenue trend</div>
           <p className="mt-0.5 text-[12px] text-stone-400">Received, expenses &amp; new revenue</p>
         </div>
         <div className="flex flex-wrap items-center gap-3">
@@ -1155,11 +1163,11 @@ function RevenueTrend() {
               Expenses
             </span>
           </div>
-          <button className="flex items-center gap-1.5 rounded-lg border border-stone-200/70 bg-white px-2.5 py-1 text-[12px] font-medium text-stone-600 shadow-sm">
+          <span className="flex items-center gap-1.5 rounded-lg border border-stone-200/70 bg-white px-2.5 py-1 text-[12px] font-medium text-stone-600 shadow-sm">
             <Calendar className="h-3 w-3 text-stone-400" />
             June 2026 to November 2026
             <ChevronDown className="h-3 w-3 text-stone-400" />
-          </button>
+          </span>
         </div>
       </div>
 
@@ -1291,29 +1299,29 @@ function MobileDashboard() {
           <p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-stone-400">
             Thursday, December 17
           </p>
-          <h2 className="mt-1 text-[22px] font-semibold tracking-tight text-ink">Hey, Rajesh</h2>
+          <div className="mt-1 text-[22px] font-semibold tracking-tight text-ink">Hey, Rajesh</div>
         </div>
 
         <div className="flex items-center gap-2 px-4 pb-3">
-          <button className="flex items-center gap-1.5 rounded-lg border border-stone-200/70 bg-white px-2.5 py-1.5 text-[11px] font-medium text-stone-600 shadow-sm">
+          <span className="flex items-center gap-1.5 rounded-lg border border-stone-200/70 bg-white px-2.5 py-1.5 text-[11px] font-medium text-stone-600 shadow-sm">
             <Moon className="h-3 w-3" />
             Dark mode
-          </button>
-          <button className="flex items-center justify-center rounded-lg border border-stone-200/70 bg-white p-1.5 shadow-sm">
+          </span>
+          <span className="flex items-center justify-center rounded-lg border border-stone-200/70 bg-white p-1.5 shadow-sm">
             <LineChart className="h-3.5 w-3.5 text-stone-500" />
-          </button>
-          <button className="flex items-center justify-center rounded-lg border border-stone-200/70 bg-white p-1.5 shadow-sm">
+          </span>
+          <span className="flex items-center justify-center rounded-lg border border-stone-200/70 bg-white p-1.5 shadow-sm">
             <SlidersHorizontal className="h-3.5 w-3.5 text-stone-500" />
-          </button>
+          </span>
         </div>
 
         <div className="px-4 pt-2">
           <div className="mb-2.5 flex items-center gap-2.5">
-            <h3 className="text-[11px] font-semibold uppercase tracking-[0.1em] text-stone-400">This month</h3>
-            <button className="flex items-center gap-1.5 rounded-lg border border-stone-200/70 bg-white px-2 py-1 text-[11px] font-medium text-stone-600 shadow-sm">
+            <div className="text-[11px] font-semibold uppercase tracking-[0.1em] text-stone-400">This month</div>
+            <span className="flex items-center gap-1.5 rounded-lg border border-stone-200/70 bg-white px-2 py-1 text-[11px] font-medium text-stone-600 shadow-sm">
               December 2026
               <ChevronDown className="h-3 w-3 text-stone-400" />
-            </button>
+            </span>
           </div>
 
           <div className="grid grid-cols-2 gap-2">
@@ -1361,7 +1369,7 @@ function MobileDashboard() {
         {/* Revenue trend (compact) */}
         <div className="mt-3 px-4 pb-4">
           <div className="rounded-xl border border-stone-200/70 bg-white p-3">
-            <h4 className="text-[13px] font-semibold tracking-tight text-ink">Revenue trend</h4>
+            <div className="text-[13px] font-semibold tracking-tight text-ink">Revenue trend</div>
             <p className="text-[10px] text-stone-400">Received, expenses &amp; new revenue</p>
             <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[9px] text-ink-muted">
               <span className="flex items-center gap-1">

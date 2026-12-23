@@ -9,7 +9,7 @@ export const CONTRACTS: FeaturePageConfig = {
   icon: FileSignature,
   metaTitle: 'Free Contract Management & E-Signatures',
   metaDescription:
-    'How contract management works in Clienter: create a contract, send it for e-signature via a link, and store signed copies against the client — no printing or scanning.',
+    'How contract management works in Clienter: create a contract, send it for e-signature by link, and keep the signed copy against the client. No printing.',
   keywords: [
     'free contract management',
     'e-signature software',
@@ -63,7 +63,7 @@ export const CONTRACTS: FeaturePageConfig = {
   faqs: [
     { q: 'How do clients sign the contract?', a: 'Digitally. You send a shareable signing link, or surface the contract in the client portal they already use, and they sign in their browser from any device — no printing, scanning, or app to install.' },
     { q: 'Where are signed contracts stored?', a: 'Every signed copy is filed automatically against the client it belongs to, so it sits alongside their projects, quotes, and invoices. When you need to check what you agreed, the document is one click away.' },
-    { q: 'Is contract management free?', a: 'Yes — creating contracts and sending them for e-signature is free on every plan, including Free. Limits only ever apply to volume as you scale, never to the features themselves.' },
+    { q: 'Is contract management free?', a: 'Yes — creating contracts and sending them for e-signature is free on every plan, including Free. Paid plans raise the limits and add automation.' },
   ],
   ctaTitle: 'Get your next contract signed today',
   ctaSubtitle: 'Start free and send a contract for e-signature in minutes. No credit card required.',

@@ -5,7 +5,7 @@ export const POST: BlogPost = {
   title: 'How to Get Web Development Clients (Without Bidding on Marketplaces)',
   metaTitle: 'How to Get Web Development Clients',
   description:
-    'Where website and software clients actually come from — niching, referrals, agency subcontracting, local search, productised offers and maintenance plans — plus how to run the pipeline so leads stop going cold.',
+    'Where website and software clients come from: niching, referrals, subcontracting, local search and maintenance plans, plus how to run your pipeline.',
   date: '2026-11-22',
   author: 'Talagana Rajesh',
   category: 'Web & software projects',
@@ -71,5 +71,7 @@ export const POST: BlogPost = {
     { href: '/blog/how-to-get-freelance-clients-in-india', label: 'Getting freelance clients in India', desc: 'Channels specific to the Indian market.' },
     { href: '/blog/how-to-write-a-proposal-that-wins', label: 'Proposals that win', desc: 'Converting the lead once it arrives.' },
     { href: '/for/web-developers', label: 'For Web Developers', desc: 'Pipeline, projects and billing in one place.' },
+    { href: '/crm-for-web-development-agency', label: 'CRM for web development agencies', desc: 'Track website enquiries through to a signed build.' },
+    { href: '/compare/clienter-vs-pipedrive', label: 'Clienter vs Pipedrive', desc: 'A sales pipeline or an all-in-one workspace.' },
   ],
 }

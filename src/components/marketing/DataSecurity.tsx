@@ -17,11 +17,11 @@ import { Marquee } from '@/components/landing/Marquee'
 const GUARANTEES: { icon: LucideIcon; label: string }[] = [
   { icon: ShieldCheck, label: 'Row-level security' },
   { icon: KeyRound, label: 'AES-256 encryption' },
-  { icon: Ban, label: 'No data sharing, ever' },
+  { icon: Ban, label: 'We never sell your data' },
   { icon: Boxes, label: 'Isolated per-account data' },
   { icon: Download, label: 'Export anytime' },
   { icon: Lock, label: 'Encrypted in transit' },
-  { icon: Lock, label: 'Your data is 100% private' },
+  { icon: Lock, label: 'Your data stays yours' },
 ]
 
 function Tick({ icon: Icon, label }: { icon: LucideIcon; label: string }) {
@@ -69,11 +69,11 @@ export function DataSecurity({
                 <Lock className="h-3.5 w-3.5" /> Security and privacy
               </span>
               <h2 className="mt-4 font-display text-2xl font-semibold tracking-[-0.02em] text-lp-heading">
-                Your data is 100% private.
+                Your data stays yours.
               </h2>
               <p className="mt-2 text-sm leading-[1.6] text-lp-copy">
-                Row-level isolation, encrypted tokens, and zero data-sharing, even we can’t read
-                it.{' '}
+                Every account is isolated at the database, and we never sell your data. The
+                secrets vault is end-to-end encrypted, so even we can’t read what you keep in it.{' '}
                 <Link
                   href="/security"
                   className="focus-ember rounded font-semibold text-lp-brand transition-colors hover:text-lp-brandDeep"

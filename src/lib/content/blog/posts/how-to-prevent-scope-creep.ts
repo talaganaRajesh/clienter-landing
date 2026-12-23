@@ -1,7 +1,7 @@
 import type { BlogPost } from '../_type'
 
 /**
- * DRAFT — see `draft` in ../_type.ts. Written 2026-10-04, unpublished.
+ * Written 2026-10-04, published 2026-11-22.
  * Cluster: scope creep (docs/content-plan.md). Middle of funnel.
  */
 export const POST: BlogPost = {
@@ -10,7 +10,7 @@ export const POST: BlogPost = {
   metaTitle: 'How to Prevent Scope Creep on Client Projects',
   description:
     'Scope creep is a documentation problem, not a client problem. How to prevent it with scope, exclusions and change orders — and what to say when it happens.',
-  date: '2026-10-04',
+  date: '2026-11-22',
   author: 'Talagana Rajesh',
   category: 'Agency operations',
   categorySlug: 'agency-operations',
@@ -141,7 +141,7 @@ export const POST: BlogPost = {
     },
     {
       type: 'p',
-      text: 'In Clienter, the quote becomes the signed contract, the project carries a budget you can watch, extra work is recorded against the project rather than in your inbox, and retainers invoice automatically on their billing day. The value is not sophistication — it is that the evidence for an awkward conversation already exists when you need it.',
+      text: 'In Clienter, the quote becomes the signed contract, the project carries a budget you can watch, extra work is recorded against the project rather than in your inbox, and on Pro and Ultra, retainers invoice automatically on their billing day. The value is not sophistication — it is that the evidence for an awkward conversation already exists when you need it.',
     },
   ],
   faqs: [
@@ -191,5 +191,7 @@ export const POST: BlogPost = {
       label: 'Retainers vs project pricing',
       desc: 'Where the creep risk differs.',
     },
+    { href: '/templates/website-change-request-form', label: 'Website change request form', desc: 'Price a change and get a yes before you start.' },
+    { href: '/blog/software-development-statement-of-work', label: 'Statement of work for software', desc: 'Writing the scope for a longer build.' },
   ],
 }

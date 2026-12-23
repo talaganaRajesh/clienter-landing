@@ -1,5 +1,30 @@
 # SEO overhaul — changelog
 
+> **22 December 2026 — claude-seo audit and fix pass.** Eight specialist audits (technical,
+> content, schema, speed, images and links, AI search, search intent, keyword clusters),
+> then fixes. Summary: **`docs/seo-audit-2026-12-22.md`**. Checked by building the site and
+> crawling every page of the local build. Not committed, not pushed, not deployed.
+>
+> | Change | Files | Before → after |
+> |---|---|---|
+> | Broken internal links | `lib/docs/*`, `lib/help/*` and others | 47 dead targets on 87 pages → **0** |
+> | Plan claims match the app ("core tools on every plan", paid automation) | ~100 content files | "every feature on every plan" → gone |
+> | Docs and help corrected against the app code (**about half the sections still unchecked**) | `lib/docs/*`, `lib/help/*` | wrong limits, policies and features → corrected or removed |
+> | Hero clips with `clip-path` instead of moving `top` | `landing/lp/HeroStage.tsx` | scroll CLS (lab) 0.75 → **under 0.01** |
+> | Hero shows before scripts run (`.hero-rise`) | `app/page.tsx`, `globals.css` | LCP (lab, slow phone) 4.7 s → **2.4 s** |
+> | Google Analytics allowed by the security policy | `next.config.js` | blocked → allowed; confirm in GA4 after deploy |
+> | 2 posts, 3 templates | `content/blog/posts/*`, `content/templates.ts` | warranty, silent client, sign-off, change request, handover |
+> | Links into the two niche landing pages | features, audiences, posts | 0 → **9 and 7** in-content links |
+> | At-a-glance table on the alternatives list pages | `AlternativeLanding.tsx`, `alternative/_summary.ts` | none → table under the hero |
+> | Share image per blog post | `app/blog/[slug]/opengraph-image.tsx` | one shared image → title on each |
+> | Real icon set, `/favicon.ico` | `public/`, `layout.tsx`, `manifest.ts` | 404 → 200 |
+> | Sitemap dates per page | `lib/seo/routes.ts` | 399 of 413 on one date → only changed pages carry the new date |
+> | `**bold**` renders as bold in docs and help | `components/docs/InlineText.tsx` | asterisks were visible |
+>
+> **Rules to keep:** never animate `top` or `height` on the hero ground; keep opacity-0
+> reveals out of the first screen; after a content pass, update the lists in `routes.ts`;
+> describe only what the app code supports (`plans.ts` in the app repo decides limits).
+
 > **18 December 2026 — defect-fix pass.** Found by crawling all 413 live URLs and checking
 > real Google SERPs in a browser, not by reading the repo. Full write-up and the strategy
 > that goes with it: **`docs/seo-audit-2026-12.md`**. Build and type-check green; verified

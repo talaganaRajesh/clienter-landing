@@ -6,7 +6,7 @@ export const BONSAI_ALTERNATIVE: AlternativePageConfig = {
   path: '/alternatives/bonsai-alternative',
   competitor: 'Bonsai',
   tagline: 'An India-first, rupee-priced Bonsai alternative for freelancers.',
-  metaTitle: 'Best Bonsai Alternative for Freelancers (India, 2026)',
+  metaTitle: 'Bonsai Alternative for Indian Freelancers',
   metaDescription:
     'Looking for a Bonsai alternative? Clienter gives freelancers clients, projects, GST invoicing, and a portal in ₹ — not USD. See why it fits India better.',
   keywords: [
@@ -29,7 +29,7 @@ export const BONSAI_ALTERNATIVE: AlternativePageConfig = {
     body: [
       'Bonsai earned its reputation for a reason: it bundles proposals, contracts, invoicing, a light CRM, and time tracking into one tidy product with genuinely nice templates. For a US freelancer it’s a strong all-in-one.',
       'The friction shows up outside the US. Bonsai is priced in dollars, its tax and invoicing features are built around US/Western norms rather than Indian GST, and for a freelancer earning in rupees the monthly cost can feel steep once converted. If that’s why you’re here, you don’t need to give up the all-in-one idea — you need one built for your market.',
-      'Clienter is that alternative: the same “run the whole business in one tool” philosophy, but priced per workspace instead of per user, with invoicing in about 30 currencies (GST-compliant for India), team payouts in the same place you invoice clients, and a free plan that lets you start today.',
+      'Clienter is that alternative: the same “run the whole business in one tool” philosophy, but priced per workspace instead of per user, with invoicing in 38 currencies (GST-compliant for India), team payouts in the same place you invoice clients, and a free plan that lets you start today.',
     ],
   },
   whySwitch: {
@@ -85,7 +85,7 @@ export const BONSAI_ALTERNATIVE: AlternativePageConfig = {
     heading: 'Pricing in rupees, not dollars',
     body: [
       'This is the heart of it. Bonsai is a paid, USD-priced product; for an Indian freelancer that converts to a meaningful monthly cost with no free tier to grow into.',
-      'Clienter starts free forever (up to 3 clients and 5 projects, full pipeline, invoicing, and meetings). Pro is $19/month (₹399 in India) and adds the branded client portal for every client and higher limits, while Ultra at $39/month (₹799 in India) removes limits entirely. You can export your data anytime, so switching in — or back out — is never a trap.',
+      'Clienter starts free forever (full pipeline, invoicing, and meetings). Pro is $19/month (₹399 in India) and adds the branded client portal for every client and higher limits, and Ultra at $39/month (₹799 in India) makes clients, projects and team members unlimited. You can export your data anytime, so switching in — or back out — is never a trap.',
     ],
   },
   faqHeading: 'Bonsai alternative FAQs',
@@ -104,6 +104,7 @@ export const BONSAI_ALTERNATIVE: AlternativePageConfig = {
     },
   ],
   related: [
+    { href: '/alternatives/bonsai-alternatives', label: 'Outside India? Compare 5 Bonsai alternatives', desc: 'Five tools with prices and the per-user maths.' },
     { href: '/compare/clienter-vs-bonsai', label: 'Clienter vs Bonsai', desc: 'The full side-by-side comparison.' },
     { href: '/alternatives/honeybook-alternative-india', label: 'HoneyBook alternative', desc: 'Another creative-suite alternative for India.' },
     { href: '/for/freelancers', label: 'For Freelancers', desc: 'How Clienter fits a freelance business.' },

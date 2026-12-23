@@ -7,9 +7,9 @@ export const TEAM_MANAGEMENT: FeaturePageConfig = {
   navLabel: 'Team Management',
   navDescription: 'Add members, set roles & assign them to projects and tasks',
   icon: UsersRound,
-  metaTitle: 'Free Team Management Tool for Small Businesses',
+  metaTitle: 'Team Management for Web & Software Agencies',
   metaDescription:
-    'How team management works in Clienter: add members, set owner, admin or member roles with role-based access, and assign them to projects and tasks in one workspace.',
+    'Add teammates to your web or software agency workspace, set owner, admin or member roles, and assign people to the projects and tasks they own.',
   keywords: [
     'free team management tool',
     'team management software',
@@ -63,7 +63,7 @@ export const TEAM_MANAGEMENT: FeaturePageConfig = {
   faqs: [
     { q: 'What do the roles control?', a: 'Each role sets what a person can see and do. An owner runs the whole workspace, an admin handles the day-to-day, and a member works on what they’re assigned without reaching settings or data meant for the people above them.' },
     { q: 'Can I assign teammates to projects and tasks?', a: 'Yes. Once someone joins your workspace you can put them on any project and assign them tasks, and they’ll see exactly what’s theirs — which ties directly into Project Management and Task Management.' },
-    { q: 'How many people can I add?', a: 'Team management is free on every plan — the features never change. The only thing that scales by plan is how many members you can add, so you’re never charged for the capability itself.' },
+    { q: 'How many people can I add?', a: 'Team management is on every plan, including Free. What changes by plan is how many members you can add, and Ultra is unlimited. The pricing page has the exact numbers.' },
   ],
   ctaTitle: 'Bring your whole team into one workspace',
   ctaSubtitle: 'Start free and invite your first teammate in minutes. No credit card required.',

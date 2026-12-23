@@ -9,7 +9,7 @@ export const MESSAGING: FeaturePageConfig = {
   icon: MessageCircle,
   metaTitle: 'Free Team Chat & Messaging for Agencies',
   metaDescription:
-    'How messaging works in Clienter: real-time direct messages, group chats, and file sharing built into the workspace — so talk sits next to the projects it’s about.',
+    'How messaging works in Clienter: real-time direct messages, group chats, and file sharing in the workspace, so talk sits next to the projects it’s about.',
   keywords: [
     'free team chat',
     'team messaging',

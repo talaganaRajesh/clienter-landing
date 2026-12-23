@@ -12,6 +12,7 @@ import {
   Wallet,
   Layers,
 } from 'lucide-react'
+import { priceSentence } from '@/lib/pricing'
 import type { SeoLandingConfig } from '@/lib/seo-pages'
 
 /**
@@ -24,7 +25,7 @@ export const CRM_FOR_WEB_DEVELOPMENT_AGENCY: SeoLandingConfig = {
   path: '/crm-for-web-development-agency',
   metaTitle: 'CRM for Web Development Agencies & Freelancers',
   metaDescription:
-    'A CRM built for people who build websites — pipeline, website project boards, launch checklists, milestone invoicing, team roles and client portals in one workspace. Start free.',
+    'CRM for web development agencies: lead pipeline, project boards, launch checklists, milestone invoices and client portals. Free plan, no card.',
   keywords: [
     'CRM for web development agency',
     'web agency CRM',
@@ -37,7 +38,7 @@ export const CRM_FOR_WEB_DEVELOPMENT_AGENCY: SeoLandingConfig = {
     'CRM for software agencies',
     'web development client management software',
   ],
-  ogTitle: 'CRM for Web Development Agencies — Clienter',
+  ogTitle: 'CRM for web development agencies',
   ogDescription:
     'Pipeline, website projects, launch checklists, milestone invoices, team roles and client portals — one workspace for agencies that build websites.',
   breadcrumbLabel: 'CRM for Web Development Agencies',
@@ -45,13 +46,14 @@ export const CRM_FOR_WEB_DEVELOPMENT_AGENCY: SeoLandingConfig = {
   h1: 'A CRM that understands website',
   h1Highlight: 'projects',
   subheading:
-    'Most CRMs were built for sales teams and stop at the deal. Clienter keeps going — into the build, the launch checklist, the milestone invoice and the client portal. One workspace for agencies and freelancers who build websites and software for a living.',
+    `Most CRMs were built for sales teams and stop at the deal. Clienter keeps going into the build, the launch checklist, the milestone invoice and the client portal. Free plan available. Paid plans start at ${priceSentence('Pro')}.`,
   intro: {
     heading: 'Why a general CRM doesn’t fit a web agency',
     body: [
+      `Clienter is a CRM for web development agencies and freelance developers. It tracks a lead through quote and contract, then continues into project boards, launch checklists, milestone invoices and a client portal. You can start free, and Pro is ${priceSentence('Pro')}.`,
       'A conventional CRM models a sales process: a contact, a deal, a stage, a close. That is a complete picture for a company selling a product and a third of the picture for an agency that builds websites. The moment a deal is won, your real work begins — scope, design, build, content, QA, launch — and the CRM has nothing to say about any of it. So the project moves to a second tool, the invoices to a third, and the client’s questions to WhatsApp.',
       'A CRM for a web development agency has to carry the whole lifecycle, because in this business the relationship and the delivery are the same thing. The enquiry becomes a scoped proposal, the proposal becomes a project with a launch checklist, the launch becomes a balance invoice, and the invoice becomes a maintenance retainer. Break that chain across four apps and work falls through every join: milestones completed but unbilled, change requests absorbed, retainers never renewed.',
-      'Clienter is built for that chain specifically. It is not a general CRM with a projects tab bolted on — it is a workspace for the people who build and maintain websites and software for clients, where a project always knows its client, its scope, its team and its money.',
+      'Clienter is built for that chain specifically. It is not a general CRM with a projects tab bolted on: a project always knows its client, its scope, its team and its money.',
     ],
   },
   benefits: {
@@ -129,7 +131,11 @@ export const CRM_FOR_WEB_DEVELOPMENT_AGENCY: SeoLandingConfig = {
   faqs: [
     {
       q: 'What is the best CRM for a web development agency?',
-      a: 'The one that does not stop at the deal. A web agency needs the pipeline, the signed scope, the project board with its launch checklist, the milestone invoices and the client portal connected on one record, because almost all of the leakage in this business happens at the joins between those things. Clienter is built for exactly that chain and is free to start with 3 clients and 5 projects.',
+      a: 'The one that does not stop at the deal. A web agency needs the pipeline, the signed scope, the project board with its launch checklist, the milestone invoices and the client portal connected on one record, because almost all of the leakage in this business happens at the joins between those things. Clienter is built for exactly that chain, and there is a free plan to start on.',
+    },
+    {
+      q: 'How do I choose a CRM for a web agency?',
+      a: 'Check five things. Does the pipeline match how you sell? Do project stages match a website build? Do clients get somewhere to see progress? Can you invoice by milestone from the project? And is the price per seat or flat? A per-seat tool gets more expensive with every developer you add, while a flat plan does not until you outgrow it.',
     },
     {
       q: 'How is this different from HubSpot, Zoho or Pipedrive?',
@@ -149,13 +155,15 @@ export const CRM_FOR_WEB_DEVELOPMENT_AGENCY: SeoLandingConfig = {
     },
     {
       q: 'How much does it cost for an agency?',
-      a: 'Free covers 3 clients and 5 projects with every feature enabled. Pro is $19/month (₹399 in India) for 20 clients, 40 projects and 5 team members, and Ultra is $39/month (₹799 in India) for unlimited clients, projects and team members. Nothing is charged per seat, so hiring a developer never changes the bill.',
+      a: 'There is a Free plan. Pro is $19/month (₹399 in India) and Ultra is $39/month (₹799 in India) with unlimited clients, projects and team members. The core tools are on every plan, including Free. Paid plans raise the limits and add automation. Plans are priced per workspace, not per seat.',
     },
   ],
   related: [
     { href: '/for/web-development-agencies', label: 'For Web Development Agencies', desc: 'Written for agencies running parallel builds.' },
     { href: '/for/web-developers', label: 'For Web Developers', desc: 'The freelance version of the same workflow.' },
     { href: '/features/project-management', label: 'Project Management', desc: 'Boards, stages and launch checklists.' },
+    { href: '/compare/clienter-vs-hubspot', label: 'Clienter vs HubSpot', desc: 'A sales CRM next to a build-and-maintain one.' },
+    { href: '/client-portal-for-web-design-clients', label: 'Client portal for website clients', desc: 'What your clients see during a build.' },
     { href: '/blog/project-management-software-for-web-developers', label: 'Choosing your stack', desc: 'An honest comparison for client web work.' },
   ],
   ctaTitle: 'Run the whole build in one place',

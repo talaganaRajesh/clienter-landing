@@ -28,7 +28,7 @@ export const CLIENTER_VS_DUBSADO: ComparePageConfig = {
     heading: 'Deep automation vs same-day simplicity',
     body: [
       'Dubsado is a client-management and CRM platform built for creatives and service pros, and it is especially known for one thing: deep, powerful workflow automation. Its form builder — lead-capture forms, questionnaires, and proposals — is genuinely strong, and you can wire up automations that send contracts, invoices, and emails at each step of a project. Add scheduling, invoicing, and a client portal, and it is a serious, mature tool.',
-      'Clienter is an all-in-one for agencies and established freelancers: a simple lead pipeline, projects with boards and budgets, invoicing and quotations in about 30 currencies, proposals with e-signature, payment and expense tracking with a live profit dashboard, meetings, team management, and a branded client portal — with invoices in about 30 currencies and GST-compliant invoicing for India.',
+      'Clienter is an all-in-one for agencies and established freelancers: a simple lead pipeline, projects with boards and budgets, invoicing and quotations in 38 currencies, proposals with e-signature, payment and expense tracking with a live profit dashboard, meetings, team management, and a branded client portal — with invoices in 38 currencies and GST-compliant invoicing for India.',
       'The honest difference is depth versus fit. Dubsado’s automation and forms go deeper than Clienter’s, and if you want to engineer an intricate, hands-off client workflow, that is its strength — with a learning curve to match. Dubsado is also setup-heavy by design, and GST-compliant invoicing is not listed on its pricing page. If you want something you can run the same day, Clienter fits better.',
     ],
   },
@@ -41,7 +41,7 @@ export const CLIENTER_VS_DUBSADO: ComparePageConfig = {
     { feature: 'Workflow automation', clienter: 'Lighter, simpler', other: 'Deep and powerful' },
     { feature: 'GST-compliant invoicing', clienter: 'Built in', other: 'Not listed on their pricing page' },
     { feature: 'Projects & budgets', clienter: 'Yes — boards, tasks, budgets', other: 'Lighter project view' },
-    { feature: 'Payments', clienter: 'Invoices in ~30 currencies; UPI details on Indian invoices', other: 'USD-oriented' },
+    { feature: 'Payments', clienter: 'Invoices in 38 currencies; UPI details on Indian invoices', other: 'USD-oriented' },
     { feature: 'Branded client portal', clienter: 'Built in (1 client on Free, all on Pro & Ultra)', other: 'Yes — client portal' },
     { feature: 'Learning curve', clienter: 'Set up in an afternoon', other: 'Steeper — powerful but complex' },
     { feature: 'Free plan', clienter: 'Yes — free forever, no card', other: 'No free plan; free trial offered' },
@@ -52,11 +52,11 @@ export const CLIENTER_VS_DUBSADO: ComparePageConfig = {
     },
   ],
   clienterPros: [
-    'Invoices and quotations in about 30 currencies, with GST-compliant invoicing for India',
+    'Invoices and quotations in 38 currencies, with GST-compliant invoicing for India',
     'All-in-one: leads, projects with budgets, invoicing, payments, and a portal',
-    'Free-forever plan to start (3 clients, 5 projects), no credit card needed',
+    'Free-forever plan to start, no credit card needed',
     'Genuinely simple — set up and usable the same day, no automation-building required',
-    'Billing in about 30 currencies with a live profit dashboard',
+    'Billing in 38 currencies with a live profit dashboard',
   ],
   clienterCons: [
     'Workflow automation and forms are lighter than Dubsado’s',
@@ -79,8 +79,8 @@ export const CLIENTER_VS_DUBSADO: ComparePageConfig = {
     heading: 'Pricing: paying for depth vs paying for fit',
     body: [
       'Dubsado is priced in US dollars as a subscription, typically billed monthly or annually, with a limited free trial rather than a free-forever plan — so check its current pricing on its own site. What you are paying for is depth: a powerful automation and forms engine. If you will genuinely use that depth, it can be worth it; if you will not, you are paying for complexity you may not need.',
-      'Clienter is billed in USD through PayPal, or in INR through Razorpay if you are in India, and the price is flat for the workspace rather than per user. Free is $0 forever and covers up to 3 clients and 5 projects with the full pipeline, invoicing, quotations and meetings. Pro is $19/month (₹399 in India) for up to 20 clients, 40 projects, 5 team members, and the branded client portal for every client. Ultra is $39/month (₹799 in India) for unlimited everything.',
-      'The honest summary: if you want to build an intricate, automated client workflow and you bill in dollars, Dubsado earns its price. If you want GST invoicing, rupee pricing, and something you can run today, Clienter’s free plan and ₹399 price are the easier call.',
+      'Clienter is billed in USD through PayPal, or in INR through Razorpay if you are in India, and the price is flat for the workspace rather than per user. Free is $0 forever and includes the full pipeline, invoicing, quotations and meetings. Pro is $19/month (₹399 in India) with higher limits and the branded client portal for every client. Ultra is $39/month (₹799 in India) with unlimited clients, projects and team members.',
+      'The honest summary: if you want to build an intricate, automated client workflow and you bill in dollars, Dubsado earns its price. If you want flat pricing, a team on one plan, and something you can run today, Clienter’s free plan and ₹399 price are the easier call.',
     ],
   },
   chooseClienter: {
@@ -106,14 +106,14 @@ export const CLIENTER_VS_DUBSADO: ComparePageConfig = {
     heading: 'Moving from Dubsado to Clienter',
     body: [
       'Moving from Dubsado to Clienter is usually simpler than the move into Dubsado was. Export your clients, projects, and invoices, then recreate your active clients and open work in Clienter, and save your go-to proposal and invoice as templates once. You will not need to rebuild elaborate automations — Clienter is designed to be useful without them, so most freelancers are set up in an afternoon.',
-      'What you gain is a tool you can run the same day, a flat price, invoicing in about 30 currencies and a free plan to start on. What you give up is Dubsado’s automation depth, which is real — weigh it honestly. And you can export your Clienter data whenever you want, so you are never locked in.',
+      'What you gain is a tool you can run the same day, a flat price, invoicing in 38 currencies and a free plan to start on. What you give up is Dubsado’s automation depth, which is real — weigh it honestly. And you can export your Clienter data whenever you want, so you are never locked in.',
     ],
   },
   faqHeading: 'Clienter vs Dubsado FAQs',
   faqs: [
     {
       q: 'Is Clienter a good Dubsado alternative?',
-      a: 'Dubsado is a powerful, US-focused suite known for deep automation, while Clienter is built around a small team and invoices in about 30 currencies, with GST-compliant invoicing for India — and is far simpler to set up. You trade some workflow depth for a same-day setup, a free plan and a flat price.',
+      a: 'Dubsado is a powerful, US-focused suite known for deep automation, while Clienter is built around a small team and invoices in 38 currencies, with GST-compliant invoicing for India — and is far simpler to set up. You trade some workflow depth for a same-day setup, a free plan and a flat price.',
     },
     {
       q: 'Is Dubsado’s automation better than Clienter’s?',

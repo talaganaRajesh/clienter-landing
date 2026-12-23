@@ -14,7 +14,7 @@ export const SEO_AGENCIES: AudiencePageConfig = {
   audience: 'SEO agencies',
   metaTitle: 'CRM for SEO Agencies: Manage Clients, Retainers & Work',
   metaDescription:
-    'A CRM for SEO agencies to manage every client, retainer, and deliverable in one place — track projects, prove the monthly work, and bill on time. Start free.',
+    'A CRM for SEO agencies: manage every client, retainer and deliverable in one place, show the monthly work, and bill on time. Free plan, no card needed.',
   keywords: [
     'CRM for SEO agencies',
     'SEO agency client management',
@@ -22,7 +22,7 @@ export const SEO_AGENCIES: AudiencePageConfig = {
     'SEO project tracking',
     'SEO agency management software',
   ],
-  ogTitle: 'CRM for SEO Agencies — Clienter',
+  ogTitle: 'CRM for SEO agencies',
   ogDescription:
     'Manage clients, retainers and deliverables, and make the monthly work visible so SEO clients stay through the slow ramp. Start free.',
   breadcrumbLabel: 'For SEO Agencies',
@@ -36,7 +36,7 @@ export const SEO_AGENCIES: AudiencePageConfig = {
     body: [
       'A CRM for SEO agencies has a different job than a CRM for a business that closes and delivers in a week. Your results take three to six months to show up, your retainers have to survive that wait, and your clients need to see that work is happening long before the rankings move. Clienter is built for exactly that gap — the months between signing a client and the graph finally proving you were worth it.',
       'Clienter doesn’t run audits or track keyword positions — you keep your specialist SEO tools for the work itself. What it manages is the client relationship around it: the accounts, the monthly deliverables, the retainer billing, the review calls and the visible progress that keeps a client patient through month four when the rankings are still flat.',
-      'Most SEO agencies lose clients not because the work is bad but because the client couldn’t see it. When deliverables live in a spreadsheet the client never opens and updates happen over scattered emails, patience runs out early. Clienter puts every account, project and deliverable in one workspace — with a branded portal the client can actually log into — so the work is visible the whole way through. It’s built for Indian agencies too: GST-compliant invoices, UPI and bank-transfer tracking, and pricing that fits a growing shop.',
+      'Most SEO agencies lose clients not because the work is bad but because the client couldn’t see it. When deliverables live in a spreadsheet the client never opens and updates happen over scattered emails, patience runs out early. Clienter puts every account, project and deliverable in one workspace — with a branded portal the client can actually log into — so the work is visible the whole way through. It bills in 38 currencies (GST-compliant for India), at a price that fits a growing shop.',
     ],
   },
   pains: {
@@ -87,7 +87,7 @@ export const SEO_AGENCIES: AudiencePageConfig = {
       },
       {
         title: '5. Bill the retainer and keep it renewing',
-        desc: 'Send the recurring GST invoice, track the payment, and see each retainer’s status on your dashboard so renewals are planned, not missed.',
+        desc: 'Send the recurring invoice, track the payment, and see each retainer’s status on your dashboard so renewals are planned, not missed.',
       },
     ],
   },
@@ -100,7 +100,7 @@ export const SEO_AGENCIES: AudiencePageConfig = {
       { icon: Repeat, title: 'Retainer projects', desc: 'Set up recurring retainers so monthly scope, billing and renewal dates are tracked, not remembered.' },
       { icon: Eye, title: 'Branded client portal', desc: 'A branded portal where clients see progress and deliverables — proof of work through the slow months.' },
       { icon: CalendarClock, title: 'Monthly review meetings', desc: 'Google Calendar sync and auto Meet links for the review calls that keep long retainers alive.' },
-      { icon: ReceiptText, title: 'GST invoices & quotations', desc: 'Recurring retainer invoices that raise themselves on the billing day, reuse each client’s details and export to a branded PDF.' },
+      { icon: ReceiptText, title: 'Invoices & quotations', desc: 'On Pro and Ultra, retainer invoices raise themselves on the billing day. All invoices reuse each client’s details and export to a branded PDF.' },
     ],
   },
   compare: {
@@ -124,15 +124,15 @@ export const SEO_AGENCIES: AudiencePageConfig = {
   pricing: {
     heading: 'Priced for a growing SEO shop',
     body: [
-      'The Free plan lets you run your first clients properly — up to 3 clients and 5 projects with the full CRM pipeline, invoicing and meetings, free forever. It’s enough to get one long retainer off spreadsheets and onto a system the client can actually see.',
-      'As you take on more retainers, Pro is $19/month (₹399 in India) — up to 20 clients, 40 projects and 5 team members) and opens the branded client portal to every client — the single biggest lever for keeping SEO clients patient. Ultra at $39/month (₹799 in India) removes the limits for a full agency. No per-seat pricing, no annual lock-in.',
+      'The Free plan lets you run your first clients properly, with the CRM pipeline, projects, invoicing and meetings, free forever. It’s enough to get one long retainer off spreadsheets and onto a system the client can actually see.',
+      'As you take on more retainers, Pro is $19/month (₹399 in India) with higher limits, auto-invoiced retainers and the branded client portal for every client, the single biggest lever for keeping SEO clients patient. Ultra at $39/month (₹799 in India) gives a full agency unlimited clients, projects and team members. No per-seat pricing, no annual lock-in.',
     ],
   },
   faqHeading: 'SEO agency FAQs',
   faqs: [
     {
       q: 'What is the best CRM for SEO agencies?',
-      a: 'The best CRM for SEO agencies is built around long retainers and slow-to-show results — it tracks deliverables and renewals, and makes the monthly work visible to clients who can’t yet see it in the rankings. Clienter does exactly this, with a branded client portal, recurring GST invoicing and pricing from $19/month (₹399 in India).',
+      a: 'The best CRM for SEO agencies is built around long retainers and slow-to-show results — it tracks deliverables and renewals, and makes the monthly work visible to clients who can’t yet see it in the rankings. Clienter does exactly this, with a branded client portal, recurring invoicing and pricing from $19/month (₹399 in India).',
     },
     {
       q: 'Does Clienter do SEO audits or track keyword rankings?',
@@ -151,7 +151,8 @@ export const SEO_AGENCIES: AudiencePageConfig = {
     { href: '/features/project-management', label: 'Project Management', desc: 'Kanban boards, deadlines and owners for every deliverable.' },
     { href: '/features/client-portal', label: 'Client Portal', desc: 'The branded portal that makes your work visible.' },
     { href: '/for/digital-marketing-agencies', label: 'For Digital Marketing Agencies', desc: 'The same workspace for full-service marketing retainers.' },
-    { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from ₹399/month with the portal.' },
+    { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from $19/month (₹399 in India) with the portal.' },
+    { href: '/for/marketing-agencies', label: 'Marketing agency client management', desc: 'The same workspace for wider marketing work.' },
   ],
   ctaTitle: 'Keep every SEO client through the slow months',
   ctaSubtitle: 'Create your free account and put every client, retainer and deliverable where the client can finally see it.',

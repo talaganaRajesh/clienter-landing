@@ -14,7 +14,7 @@ export const MARKETING_AGENCIES: AudiencePageConfig = {
   audience: 'Marketing agencies',
   metaTitle: 'Marketing Agency Management Software, CRM & Billing',
   metaDescription:
-    'Free, all-in-one for marketing agencies — pipeline, client retainers, projects, team, recurring invoicing, and a client portal in one place. Start free.',
+    'Software for marketing agencies: pipeline, client retainers, projects, team, recurring invoicing and a client portal in one place. Free plan, no card.',
   keywords: [
     'marketing agency management software',
     'marketing agency CRM',
@@ -27,7 +27,7 @@ export const MARKETING_AGENCIES: AudiencePageConfig = {
     'marketing agency client management',
     'software for creative marketing agencies',
   ],
-  ogTitle: 'Marketing Agency Management Software — Clienter',
+  ogTitle: 'Marketing agency management software',
   ogDescription:
     'Run every client account, retainer, campaign, and recurring invoice from one free workspace built for marketing agencies. Start free.',
   breadcrumbLabel: 'For Marketing Agencies',
@@ -41,7 +41,7 @@ export const MARKETING_AGENCIES: AudiencePageConfig = {
     body: [
       'Marketing agency management software has to carry the part of the work that isn’t the creative itself — the sales pipeline that brings in the next retainer, the monthly deliverables each client expects, the campaigns running in parallel across the team, and the recurring invoices that have to go out on the same day every month. Your specialists have their own tools for the actual work; what tends to go missing is the layer that keeps clients, deliverables, and billing tied to one account.',
       'For a 2–15 person agency, the friction shows up fast. One retainer is mid-campaign, another is overdue on a report, a prospect is waiting on a proposal, and the person who knows the status of all three is in a meeting. A proper marketing agency CRM keeps every account connected to its retainer scope, its projects, its team, and its invoices — so the answer to ‘where are we with this client this month?’ is one screen instead of a scramble through chat threads and spreadsheets.',
-      'Clienter is that layer, built for Indian marketing agencies — GST invoices in rupees, recurring retainer billing on a schedule, UPI and bank-transfer tracking, role-based access for the team, and a live profit view per client so you can see which retainers actually pay. It runs the agency around the work, rather than adding another board for the team to keep updated.',
+      'Clienter is that layer for marketing agencies: recurring retainer billing on a schedule, invoices in each client’s currency, payment tracking, role-based access for the team, and a live profit view per client so you can see which retainers actually pay. It runs the agency around the work, rather than adding another board for the team to keep updated.',
     ],
   },
   pains: {
@@ -88,7 +88,7 @@ export const MARKETING_AGENCIES: AudiencePageConfig = {
       },
       {
         title: '4. Bill the retainer on schedule',
-        desc: 'Set the monthly retainer as a recurring GST invoice so it goes out on the same date every cycle, with one-off project fees added when extra work lands — revenue tied to the agreement, not chased.',
+        desc: 'Set the monthly retainer as a recurring invoice so that, on Pro and Ultra, it goes out on the same date every cycle, with one-off project fees added when extra work lands — revenue tied to the agreement, not chased.',
       },
       {
         title: '5. Share a portal, watch the margin',
@@ -101,10 +101,10 @@ export const MARKETING_AGENCIES: AudiencePageConfig = {
     sub: 'The features that keep accounts, campaigns, and billing connected across the team.',
     items: [
       { icon: Users, title: 'Client accounts', desc: 'Every client linked to their retainer scope, projects, team, proposals, and invoices in one profile.' },
-      { icon: Repeat, title: 'Retainer billing', desc: 'Recurring GST invoices that go out on each client’s schedule, with one-off project fees added on top.' },
+      { icon: Repeat, title: 'Retainer billing', desc: 'Recurring invoices that go out on each client’s schedule on Pro and Ultra, with one-off project fees added on top.' },
       { icon: CalendarClock, title: 'Campaign timelines', desc: 'Deadlines and deliverables per account so every campaign and report lands when the client expects it.' },
       { icon: FolderKanban, title: 'Projects & team', desc: 'Boards with role-based assignments so you can see who’s on which account across the whole agency.' },
-      { icon: ReceiptText, title: 'Invoicing & payments', desc: 'GST invoices with UPI and bank-transfer tracking, and outstanding balances kept next to each account.' },
+      { icon: ReceiptText, title: 'Invoicing & payments', desc: 'Invoices with payments recorded as they arrive, and outstanding balances kept next to each account.' },
       { icon: BarChart3, title: 'Profit dashboard', desc: 'Live paid, outstanding, and net profit per client — see which retainers actually earn their keep.' },
     ],
   },
@@ -129,8 +129,8 @@ export const MARKETING_AGENCIES: AudiencePageConfig = {
   pricing: {
     heading: 'Agency software priced without per-seat pain',
     body: [
-      'Start free while you bring your accounts across — the Free plan covers up to 3 clients and 5 projects with the full CRM pipeline, proposals, invoicing, and meetings, free forever and no card required. Every feature is included on every plan; only the usage limits scale.',
-      'For a working agency, Pro at $19/month (₹399 in India) covers up to 20 clients, 40 projects, and 5 team members with the branded client portal for every account, while Ultra at $39/month (₹799 in India) lifts every limit — unlimited clients, projects, and team members — for agencies running a full book of retainers. There’s no per-seat enterprise pricing and no annual lock-in, so adding a specialist or taking on another retainer never means a renegotiated contract.',
+      'Start free while you bring your accounts across: the CRM pipeline, proposals, projects, invoicing, and meetings, free forever and no card required. The core tools are on every plan, including Free. Paid plans raise the limits and add automation.',
+      'For a working agency, Pro at $19/month (₹399 in India) has higher limits, auto-invoiced retainers and the branded client portal for every account, while Ultra at $39/month (₹799 in India) gives you unlimited clients, projects, and team members for a full book of retainers. There’s no per-seat enterprise pricing and no annual lock-in.',
     ],
   },
   faqHeading: 'Marketing agency FAQs',
@@ -141,7 +141,7 @@ export const MARKETING_AGENCIES: AudiencePageConfig = {
     },
     {
       q: 'Can Clienter handle recurring retainer billing?',
-      a: 'Yes. Set a client’s monthly retainer as a recurring GST invoice and it goes out on the same date every cycle, with one-off project fees added when extra work lands. Outstanding balances sit next to each account, and payments track against UPI or bank transfer, so revenue follows the agreement instead of being chased by memory.',
+      a: 'Yes, on Pro and Ultra. Set a client’s monthly retainer as a recurring invoice and it goes out on the same date every cycle, with one-off project fees added when extra work lands. Outstanding balances sit next to each account, and payments are recorded as they arrive, so revenue follows the agreement instead of being chased by memory.',
     },
     {
       q: 'How is this different from a digital marketing agency tool?',

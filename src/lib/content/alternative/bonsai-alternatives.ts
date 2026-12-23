@@ -1,5 +1,7 @@
 import { Users, FolderKanban, Wallet, Globe2, Clock, Sparkles } from 'lucide-react'
 import type { AlternativePageConfig } from './_type'
+import { SUMMARY_ROWS } from './_summary'
+import { priceSentence } from '@/lib/pricing'
 import { SOURCES, VERIFIED_2026_10 } from '@/lib/content/sources'
 
 /**
@@ -16,9 +18,9 @@ export const BONSAI_ALTERNATIVES: AlternativePageConfig = {
   path: '/alternatives/bonsai-alternatives',
   competitor: 'Bonsai',
   tagline: 'Five real Bonsai alternatives, with the per-user maths worked out.',
-  metaTitle: 'Best Bonsai Alternatives in 2026 (5 Compared)',
+  metaTitle: 'Bonsai Alternatives for Teams: 5 Compared',
   metaDescription:
-    'Five real Bonsai alternatives compared on price, per-user billing, time tracking and teams. Every price read from the vendor’s own pricing page.',
+    'Bonsai alternatives for small teams: compare five tools on price, per-user billing and projects, including where Bonsai is still the better buy.',
   keywords: [
     'bonsai alternatives',
     'best bonsai alternatives',
@@ -26,7 +28,7 @@ export const BONSAI_ALTERNATIVES: AlternativePageConfig = {
     'tools like bonsai',
     'bonsai competitors',
   ],
-  ogTitle: 'The best Bonsai alternatives in 2026',
+  ogTitle: 'The best Bonsai alternatives',
   ogDescription:
     'Bonsai bills per user. Five alternatives compared on price, teams, time tracking and tax — with prices from their own pages.',
   breadcrumbLabel: 'Bonsai Alternatives',
@@ -34,11 +36,22 @@ export const BONSAI_ALTERNATIVES: AlternativePageConfig = {
   h1: 'The best Bonsai',
   h1Highlight: 'alternatives',
   subheading:
-    'Bonsai is a genuinely good all-in-one for one person. The reason people leave is almost always the same: it bills per user, so the price climbs in a straight line as your team grows. Here are five alternatives, with every price read from the vendor’s own pricing page on 4 October 2026.',
+    `Bonsai is a genuinely good all-in-one for one person. The reason people leave is almost always the same: it bills per user, so the price climbs in a straight line as your team grows. Clienter has a free plan, and paid plans start at ${priceSentence('Pro')} for the whole team. Here are five alternatives, with every price read from the vendor’s own pricing page on 4 October 2026.`,
+  summaryTable: {
+    caption: 'Five Bonsai alternatives at a glance. Prices read on 4 October 2026.',
+    rows: [
+      SUMMARY_ROWS.clienter,
+      SUMMARY_ROWS.honeybook,
+      SUMMARY_ROWS.dubsado,
+      SUMMARY_ROWS.plutio,
+      SUMMARY_ROWS.moxie,
+    ],
+  },
   intro: {
     heading: 'Why people look for a Bonsai alternative',
     body: [
       'Bonsai bundles proposals, contracts with e-signature, invoicing, a client CRM, projects and tasks, time tracking, and bookkeeping and tax tooling into one well-made workspace with an excellent template library. For a solo freelancer it is one of the strongest products in the category, and its Basic tier at $15 a month is a fair price for one person.',
+      'Clienter is a Bonsai alternative for web and software freelancers and agencies. It covers quotes, e-signed contracts, projects, a client portal and invoices. Pricing is per plan rather than per user: Free, or Pro at $19 a month. Bonsai listed $15 to $59 per user monthly on 4 October 2026.',
       'The reason people start looking is structural rather than a complaint about quality. Bonsai is billed per user, per month. Read from their own pricing page on 4 October 2026: Basic $15, Essentials $25, Premium $39, Elite $59, each per user, with lower annual rates ($9, $19, $29, $49). One person on Essentials is $25. Three people are $75. Five are $125. Nothing about the product got worse — the bill simply scales with headcount, and a lot of freelance businesses quietly become two or three people.',
       'The second reason is the absence of a free tier. Bonsai offers a 7-day trial, which is enough to look around but not enough to run a real project through. If your income is uneven, a tool you can sit on for nothing between projects is worth something concrete.',
       'Five alternatives follow, ours first because this is our site, with the cases where each of the others wins stated plainly. Every pricing page is linked at the foot of this page.',
@@ -78,7 +91,7 @@ export const BONSAI_ALTERNATIVES: AlternativePageConfig = {
       {
         icon: Sparkles,
         title: 'Free forever to start',
-        desc: 'The whole product for up to 3 clients and 5 projects, no card and no countdown.',
+        desc: 'The core tools, no card and no countdown.',
       },
       {
         icon: Users,
@@ -92,7 +105,7 @@ export const BONSAI_ALTERNATIVES: AlternativePageConfig = {
       },
       {
         icon: Globe2,
-        title: 'About 30 currencies',
+        title: '38 currencies',
         desc: 'A different currency per client, a custom tax rate per line item, and GST-compliant invoices for India.',
       },
       {
@@ -108,7 +121,7 @@ export const BONSAI_ALTERNATIVES: AlternativePageConfig = {
     items: [
       {
         name: '1. Clienter — best once there is more than one of you',
-        desc: 'Leads, AI-assisted quotes, e-signed contracts, projects with budgets, a branded client portal, invoices in ~30 currencies, team payouts and payroll. Free forever, then $19 or $39 a month flat (₹399 / ₹799 in India), five team members on Pro. Honest gaps: no time tracking, no bookkeeping or tax module, no payment processing — Clienter records what clients owe and they pay you directly. Choose it if the per-user bill is what sent you here.',
+        desc: 'Leads, AI-assisted quotes, e-signed contracts, projects with budgets, a branded client portal, invoices in 38 currencies, team payouts and payroll. Free forever, then $19 or $39 a month flat (₹399 / ₹799 in India), five team members on Pro. Honest gaps: no time tracking, no bookkeeping or tax module, no payment processing — Clienter records what clients owe and they pay you directly. Choose it if the per-user bill is what sent you here.',
       },
       {
         name: '2. HoneyBook — best for the booking experience',
@@ -151,7 +164,7 @@ export const BONSAI_ALTERNATIVES: AlternativePageConfig = {
     body: [
       'This is arithmetic rather than opinion, so do it with your own numbers. Bonsai’s monthly, per-user prices read on 4 October 2026 were $15 Basic, $25 Essentials, $39 Premium and $59 Elite. Clienter is $19 for Pro and $39 for Ultra, flat for the workspace, or ₹399 and ₹799 in India, with a free-forever plan underneath.',
       'One person who needs proposals and invoicing: Bonsai Basic $15 against Clienter Pro $19. Bonsai wins, and we would rather say so than pretend otherwise. Two people: $30 against $19. Three: $75 on Essentials against $19. Five: $125 against $19, and Clienter Pro includes exactly five team members. Beyond five, Clienter Ultra is $39 flat and unlimited.',
-      'What Bonsai’s price buys that Clienter’s does not: time tracking, a bookkeeping module, tax tooling, and a much larger template library. If you bill hourly against tracked time, that is not a nice-to-have, it is the job — and Clienter does not replace it. What Clienter’s price buys that Bonsai’s does not: team assignments, payouts, payroll on Ultra, invoicing in about 30 currencies, GST-compliant invoices for India, and a free tier.',
+      'What Bonsai’s price buys that Clienter’s does not: time tracking, a bookkeeping module, tax tooling, and a much larger template library. If you bill hourly against tracked time, that is not a nice-to-have, it is the job — and Clienter does not replace it. What Clienter’s price buys that Bonsai’s does not: team assignments, payouts, payroll on Ultra, invoicing in 38 currencies, GST-compliant invoices for India, and a free tier.',
       'Both pricing pages are linked at the foot of this page. Prices change; open the links before you pay.',
     ],
   },
@@ -163,7 +176,7 @@ export const BONSAI_ALTERNATIVES: AlternativePageConfig = {
     },
     {
       q: 'Is there a free alternative to Bonsai?',
-      a: 'Of the five on this page, only Clienter has a free-forever plan: the whole product for up to 3 clients and 5 projects, with no card. HoneyBook, Dubsado, Plutio and Moxie all offer trials rather than free tiers — 7 to 14 days on their own pages. If "free" is a hard requirement rather than a preference, that is a short list.',
+      a: 'Of the five on this page, only Clienter has a free-forever plan: the core tools, with no card. HoneyBook, Dubsado, Plutio and Moxie all offer trials rather than free tiers — 7 to 14 days on their own pages. If "free" is a hard requirement rather than a preference, that is a short list.',
     },
     {
       q: 'Does any Bonsai alternative have time tracking?',
@@ -186,8 +199,8 @@ export const BONSAI_ALTERNATIVES: AlternativePageConfig = {
     },
     {
       href: '/alternatives/bonsai-alternative',
-      label: 'Switching from Bonsai',
-      desc: 'What moving across actually involves.',
+      label: 'Bonsai alternative for India',
+      desc: 'INR billing and GST invoices, specifically.',
     },
     {
       href: '/alternatives/honeybook-alternatives',

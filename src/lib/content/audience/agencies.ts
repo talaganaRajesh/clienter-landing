@@ -14,7 +14,7 @@ export const AGENCIES: AudiencePageConfig = {
   audience: 'Agencies',
   metaTitle: 'Agency Management Software — Free Agency CRM & Ops',
   metaDescription:
-    'Free all-in-one agency management software: CRM, projects, invoicing, client portal, and team in one place. Run every client account from one screen. Start free.',
+    'Agency management software for web and software agencies: CRM, projects, invoicing, client portal and team in one place. Free plan, no card needed.',
   keywords: [
     'agency management software',
     'agency CRM',
@@ -27,9 +27,9 @@ export const AGENCIES: AudiencePageConfig = {
     'agency operations software',
     'free agency software',
   ],
-  ogTitle: 'Agency Management Software — Clienter',
+  ogTitle: 'Agency management software',
   ogDescription:
-    'One free platform to run the whole agency: pipeline, projects, team, invoicing, and a client portal for every account. Start free, no card.',
+    'One platform to run the whole agency: pipeline, projects, team, invoicing, and a client portal. Start free, no card.',
   breadcrumbLabel: 'For Agencies',
   eyebrow: 'For agencies',
   h1: 'Agency management software that runs every client account from',
@@ -41,7 +41,7 @@ export const AGENCIES: AudiencePageConfig = {
     body: [
       'Agency management software is the system that holds everything your agency promises and delivers. Not the creative work or the code itself, but the layer around it: the leads you’re chasing, the projects in flight, the people assigned to each one, the proposals waiting on a signature, and the invoices that keep the lights on. When those sit in five disconnected apps, running the agency becomes a daily act of reassembly.',
       'The pain is the same whether you build websites, ship software, run ad campaigns, or grow organic traffic. A deal closes in email, the brief lives in a doc, tasks go in one board, billing happens in a spreadsheet, and the client asks for an update you have to go dig up. An agency CRM worth using connects those pieces, so every client account carries its own projects, team, proposals, and payments in one profile you can open in seconds.',
-      'Clienter is that home base, and it’s free to run your agency on. Full CRM pipeline, project boards, a branded client portal, GST-ready invoicing, and team roles come standard on every plan, with limits that scale as you grow rather than features locked behind a wall. Below, pick the version tuned to your kind of agency, or start free and shape it around how you already work.',
+      'Clienter is that home base, and you can start on it free. The CRM pipeline, project boards, a branded client portal, invoicing, and team roles are on every plan. Paid plans raise the limits and add automation. Below, pick the version tuned to your kind of agency, or start free and shape it around how you already work.',
     ],
   },
   pains: {
@@ -104,7 +104,7 @@ export const AGENCIES: AudiencePageConfig = {
       { icon: FolderKanban, title: 'Agency project management', desc: 'Boards with milestones, deadlines, and owners to run campaigns, builds, and retainers.' },
       { icon: TrendingUp, title: 'CRM pipeline', desc: 'A visual deal pipeline that keeps new business moving while the team delivers.' },
       { icon: FileSignature, title: 'Proposals & e-sign', desc: 'Scoped proposals clients can approve and sign, so work starts from a clear agreement.' },
-      { icon: ReceiptText, title: 'Invoicing & retainers', desc: 'GST-ready invoices tied to milestones and recurring retainers, with balances tracked.' },
+      { icon: ReceiptText, title: 'Invoicing & retainers', desc: 'Invoices tied to milestones and recurring retainers, with balances tracked.' },
       { icon: LayoutDashboard, title: 'Branded client portal', desc: 'A portal where each client sees progress and billing without a single status email.' },
     ],
   },
@@ -129,8 +129,8 @@ export const AGENCIES: AudiencePageConfig = {
   pricing: {
     heading: 'Free to run your agency, priced to grow with it',
     body: [
-      'Start on the Free plan, forever and without a card. It carries the full CRM pipeline, proposals, project boards, invoicing, and the client portal, with room for up to 3 clients and 5 projects so you can run real accounts while you decide it fits.',
-      'As the roster grows, Pro at $19/month (₹399 in India) opens up to 20 clients, 40 projects, and 5 team members, and Ultra at $39/month (₹799 in India) lifts the limits entirely for agencies juggling many accounts at once. Every feature is in every plan; only the volume scales. Adding a teammate or a new client never unlocks a feature you were missing, and there’s no per-seat enterprise tier waiting to surprise you.',
+      'Start on the Free plan, forever and without a card. It carries the CRM pipeline, proposals, project boards, invoicing, and a client portal for one client, so you can run real accounts while you decide it fits.',
+      'As the roster grows, Pro at $19/month (₹399 in India) raises the limits and opens the portal to every client, and Ultra at $39/month (₹799 in India) makes clients, projects and team members unlimited and adds payroll and white label. The core tools are on every plan, including Free. Paid plans raise the limits and add automation. There’s no per-seat enterprise tier waiting to surprise you.',
     ],
   },
   faqHeading: 'Agency management software FAQs',
@@ -145,7 +145,7 @@ export const AGENCIES: AudiencePageConfig = {
     },
     {
       q: 'Is Clienter free for agencies?',
-      a: 'Yes. Clienter is free forever with no card required, and the Free plan includes the full feature set: CRM pipeline, projects, proposals, invoicing, and the client portal. Only usage limits scale with paid plans, so a growing agency pays for more clients and projects rather than unlocking features it was missing. Pro and Ultra add headroom as the roster expands.',
+      a: 'Yes. Clienter is free forever with no card required, and the Free plan includes the core tools: CRM pipeline, projects, proposals, invoicing, and a client portal for one client. Paid plans raise the limits and add automation, such as auto-invoiced retainers and invoice reminders. Payroll and white label are on Ultra.',
     },
     {
       q: 'Does Clienter work for my type of agency?',

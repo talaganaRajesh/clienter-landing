@@ -9,7 +9,7 @@ export const RETAINER_MANAGEMENT: FeaturePageConfig = {
   icon: Repeat,
   metaTitle: 'Retainer Billing & Auto-Invoicing',
   metaDescription:
-    'How retainer management works in Clienter: set up a recurring retainer and the invoice is generated automatically each cycle, linked to the client and your dashboard.',
+    'Set up retainers for maintenance and care plans. On Pro and Ultra, Clienter raises and emails each invoice on its billing day. See what each plan includes.',
   keywords: [
     'retainer management',
     'recurring billing software',
@@ -53,7 +53,7 @@ export const RETAINER_MANAGEMENT: FeaturePageConfig = {
   capabilitiesHeading: 'What’s included',
   capabilities: [
     'Recurring retainers per client',
-    'Automatic invoice generation each cycle',
+    'Automatic invoices each cycle on Pro and Ultra',
     'Flexible billing cycles',
     'Retainers linked to the client',
     'Recurring revenue on the dashboard',
@@ -61,9 +61,9 @@ export const RETAINER_MANAGEMENT: FeaturePageConfig = {
   ],
   faqHeading: 'Retainer management FAQs',
   faqs: [
-    { q: 'Do retainer invoices go out automatically?', a: 'Yes. Once you set up a retainer with the amount and cycle, Clienter auto-generates the invoice every period on schedule — so monthly billing happens on its own instead of relying on you to remember to raise it.' },
+    { q: 'Do retainer invoices go out automatically?', a: 'Yes, on Pro and Ultra. Once you set up a retainer with the amount and cycle, Clienter auto-generates the invoice every period on schedule — so monthly billing happens on its own instead of relying on you to remember to raise it.' },
     { q: 'Are retainers linked to the client and my revenue?', a: 'Yes. Each retainer is tied to the client it belongs to and feeds the revenue dashboard, so you see recurring income alongside one-off invoices and the client’s full history in one place.' },
-    { q: 'Is retainer management free?', a: 'Yes — setting up recurring retainers and auto-invoicing is free on every plan, including Free. Limits only ever apply to volume as you grow, never to the features themselves.' },
+    { q: 'Is retainer management free?', a: 'You can record retainers on every plan. Automatic retainer invoicing is on Pro and Ultra. On Free you raise the recurring invoices yourself.' },
   ],
   ctaTitle: 'Put your monthly billing on autopilot',
   ctaSubtitle: 'Start free and set up your first recurring retainer in minutes. No credit card required.',

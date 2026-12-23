@@ -48,7 +48,7 @@ export const DOCUMENTS_DOCS: Record<string, DocPage> = {
         heading: 'AI Quote Builder',
         level: 2,
         content:
-          'Short on time? Describe what you need in plain English and the AI Quote Builder generates a complete quotation document — line items, pricing, terms, and layout included. You can edit everything afterwards in the canvas editor. Free plans get 3 AI-generated quotes per month, and Pro plans get 25.',
+          'Short on time? Describe what you need in plain English and the AI Quote Builder generates a complete quotation document — line items, pricing, terms, and layout included. You can edit everything afterwards in the canvas editor. It is on every plan, with a monthly allowance that grows with the plan.',
         planBadge: 'Free',
       },
       {
@@ -100,7 +100,7 @@ export const DOCUMENTS_DOCS: Record<string, DocPage> = {
     title: 'Canvas Editor',
     metaTitle: 'Canvas Editor — Clienter Docs',
     metaDescription:
-      'Learn how to use Clienter\'s free-form A4 canvas editor to build professional documents with drag-and-drop elements, snap-to-grid alignment, and real-time preview.',
+      'Learn how to use Clienter\'s free-form A4 canvas editor to build documents with drag-and-drop elements and snap-to-grid alignment.',
     breadcrumbs: [BASE, DOCS_SECTION, { label: 'Canvas Editor', href: '/docs/documents/canvas-editor' }],
     sections: [
       {
@@ -732,15 +732,10 @@ export const DOCUMENTS_DOCS: Record<string, DocPage> = {
         heading: 'Usage Limits by Plan',
         level: 2,
         content:
-          'The AI Quote Builder is available on all plans with the following monthly limits:',
-        steps: [
-          'Free plan — 3 AI-generated quotes per month.',
-          'Pro plan — 25 AI-generated quotes per month.',
-          'Ultra plan — Unlimited AI-generated quotes.',
-        ],
+          'The AI Quote Builder is available on all plans with a monthly allowance of AI generations. Pro includes more than Free, and Ultra includes the most. See the pricing page for the current limits on each plan.',
         callout: {
           type: 'info',
-          text: 'Limits reset on the 1st of each month. Editing an AI-generated quote after creation does not count as an additional use.',
+          text: 'The allowance starts again on the 1st of every month. Editing a document by hand does not use it.',
         },
       },
       {

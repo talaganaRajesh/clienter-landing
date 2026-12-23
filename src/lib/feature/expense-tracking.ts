@@ -7,9 +7,9 @@ export const EXPENSE_TRACKING: FeaturePageConfig = {
   navLabel: 'Expense Tracking',
   navDescription: 'Log costs, categorise them & see which work is profitable',
   icon: Wallet,
-  metaTitle: 'Free Expense Tracker for Businesses & Freelancers',
+  metaTitle: 'Project Expense Tracker for Web Agencies',
   metaDescription:
-    'Track business expenses in Clienter: log costs, sort them into categories, tie them to projects, and watch profitability — revenue minus expenses — update live.',
+    'Log plugins, hosting, subcontractors and other costs against the website or software project they belong to, and see what each job really earned.',
   keywords: [
     'free expense tracker',
     'expense tracking software',
@@ -27,7 +27,7 @@ export const EXPENSE_TRACKING: FeaturePageConfig = {
     heading: 'What is expense tracking in Clienter?',
     body: [
       'Expense tracking is where you record what the business spends — software, subcontractors, travel, ad spend, equipment — and file each cost under a category. It takes a minute to log an expense, and from then on it counts against your revenue so you can see real profit rather than just the money that came in.',
-      'Because an expense can be tied to a specific project, Clienter can tell you which work actually made money once costs are taken out — the ₹40,000 job that cost ₹25,000 to deliver was never the win it looked like. Every expense you log also feeds the business dashboard, so your profitability number stays current without you touching a spreadsheet.',
+      'Because an expense can be tied to a specific project, Clienter can tell you which work actually made money once costs are taken out — the $4,000 job that cost $2,500 to deliver was never the win it looked like. Every expense you log also feeds the business dashboard, so your profitability number stays current without you touching a spreadsheet.',
     ],
   },
   stepsHeading: 'How to use expense tracking',
@@ -63,7 +63,7 @@ export const EXPENSE_TRACKING: FeaturePageConfig = {
   faqs: [
     { q: 'Can I link an expense to a project?', a: 'Yes. Tying a cost to its project lets Clienter show what that work actually cost to deliver, so you can see which projects are genuinely profitable once expenses are taken out.' },
     { q: 'Does tracking expenses update my profit automatically?', a: 'Yes. Every expense you log counts against your revenue and feeds the business dashboard, so your profitability figure stays current without any manual calculation or separate spreadsheet.' },
-    { q: 'Is the expense tracker free?', a: 'Yes — expense tracking is free on every plan, including Free. Only the volume you log scales with your plan; the feature itself is never locked behind a paywall.' },
+    { q: 'Is the expense tracker free?', a: 'Yes — expense tracking is free on every plan, including Free. Paid plans raise your client, project and team limits.' },
   ],
   ctaTitle: 'Turn guesswork into a profit number',
   ctaSubtitle: 'Start free and log your first expense in under a minute. No credit card required.',

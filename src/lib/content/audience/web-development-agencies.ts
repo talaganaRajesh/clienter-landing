@@ -6,17 +6,18 @@ import {
   ReceiptText,
   RefreshCw,
 } from 'lucide-react'
+import { priceSentence } from '@/lib/pricing'
 import type { AudiencePageConfig } from './_type'
 
 export const WEB_DEVELOPMENT_AGENCIES: AudiencePageConfig = {
   slug: 'web-development-agencies',
   path: '/for/web-development-agencies',
   audience: 'Web development agencies',
-  metaTitle: 'Web Development Agency CRM & Project Software',
+  metaTitle: 'Project Software for Web Development Agencies',
   metaDescription:
-    'The free, all-in-one CRM for web agencies — pipeline, website projects, team, milestone invoicing, and a client portal for every build in one place. Start free.',
+    'Run every website build in one place: pipeline, project boards, launch checklists, team tasks, milestone invoices and a client portal. Free plan to start.',
   keywords: [
-    'web development agency CRM',
+    'project software for web development agencies',
     'project management for web agencies',
     'web agency management software',
     'manage website projects and clients',
@@ -27,7 +28,7 @@ export const WEB_DEVELOPMENT_AGENCIES: AudiencePageConfig = {
     'web agency project tracking',
     'milestone invoicing for web agencies',
   ],
-  ogTitle: 'Web Development Agency CRM & Project Software — Clienter',
+  ogTitle: 'Project software for web development agencies',
   ogDescription:
     'Run every website build in one place — pipeline, projects, team, milestone invoices, and a client portal. Free, all-in-one software for web development agencies.',
   breadcrumbLabel: 'For Web Development Agencies',
@@ -39,9 +40,10 @@ export const WEB_DEVELOPMENT_AGENCIES: AudiencePageConfig = {
   intro: {
     heading: 'The system around your website builds',
     body: [
+      `Clienter is client management software for web development agencies. It holds your pipeline, scope documents, website project boards, launch checklists, team tasks, milestone invoices and client portals. It does not replace your issue tracker or code host. Start free. Pro is ${priceSentence('Pro')}.`,
       'A web development agency runs several website projects at once, each moving through design, build, QA, and launch on its own timeline. The code and the design files have their tools, but the layer around them — which client is waiting on content, which build is ready for QA, which milestone deposit is still unpaid — usually lives in a mess of spreadsheets, chat threads, and someone’s memory. That gap is where launches slip.',
       'The friction grows with the team. A deal gets agreed over email, the project brief sits in a doc, the deposit invoice goes out from an accounting app, and the client asks for a status update that pulls your lead developer off a build to write one. Multiply that across a WordPress site, a Shopify store, a Webflow rebuild, and a custom web app all running in parallel, and your two-to-fifteen-person agency spends more time coordinating the work than doing it.',
-      'Clienter is the system around those builds, made for Indian web agencies — GST invoices and milestone deposits in rupees, UPI and bank-transfer tracking, role-based access for designers and developers, and a client portal that shows progress without anyone writing an update. Every website project links to its client, its team, its launch checklist, and its invoices, so the answer to ‘where’s that site at?’ is one screen.',
+      'Clienter is the system around those builds: milestone deposits and balances invoiced in each client’s currency, role-based access for designers and developers, and a client portal that shows progress without anyone writing an update. Every website project links to its client, its team, its launch checklist, and its invoices, so the answer to ‘where’s that site at?’ is one screen.',
     ],
   },
   pains: {
@@ -88,7 +90,7 @@ export const WEB_DEVELOPMENT_AGENCIES: AudiencePageConfig = {
       },
       {
         title: '4. Launch, then bill the balance',
-        desc: 'Work the checklist to go-live, mark the milestone done, and raise the balance GST invoice — revenue tied to the launch instead of chased a month later.',
+        desc: 'Work the checklist to go-live, mark the milestone done, and raise the balance invoice — revenue tied to the launch instead of chased a month later.',
       },
       {
         title: '5. Move the client onto a retainer',
@@ -104,7 +106,7 @@ export const WEB_DEVELOPMENT_AGENCIES: AudiencePageConfig = {
       { icon: FolderKanban, title: 'Website project boards', desc: 'Boards with design, build, QA, and launch stages to track every site through to go-live.' },
       { icon: ListChecks, title: 'Launch checklists', desc: 'Repeatable go-live steps on each project so redirects, forms, and analytics never get missed.' },
       { icon: UserCog, title: 'Team & roles', desc: 'Role-based access for designers and developers, so everyone sees their work across every build.' },
-      { icon: ReceiptText, title: 'Milestone invoicing', desc: 'GST deposit and balance invoices tied to milestones, with outstanding amounts tracked per project.' },
+      { icon: ReceiptText, title: 'Milestone invoicing', desc: 'Deposit and balance invoices tied to milestones, with outstanding amounts tracked per project.' },
       { icon: RefreshCw, title: 'Maintenance retainers', desc: 'Recurring invoices and tracked fix requests for AMC and care-plan clients after launch.' },
     ],
   },
@@ -127,10 +129,10 @@ export const WEB_DEVELOPMENT_AGENCIES: AudiencePageConfig = {
     ],
   },
   pricing: {
-    heading: 'Everything free, limits that grow with the agency',
+    heading: 'Free to start, with limits that grow with the agency',
     body: [
-      'Start free while you move your first builds in — the Free plan covers up to 3 clients and 5 projects with the full CRM pipeline, proposals, launch checklists, invoicing, and client portal, free forever and no card required. Every feature is included; only the usage limits scale.',
-      'For a working agency, Pro at $19/month (₹399 in India) covers up to 20 clients, 40 projects, and 5 team members with a branded portal for every client, while Ultra at $39/month (₹799 in India) removes the limits — unlimited clients, projects, and team members — for a shop running many sites and retainers at once. Because nothing is paywalled and there’s no per-seat charge, adding a developer or taking on a tenth project never changes what the software costs.',
+      'Start free while you move your first builds in: the CRM pipeline, proposals, launch checklists, invoicing, and a client portal, free forever and no card required. The core tools are on every plan, including Free. Paid plans raise the limits and add automation.',
+      'For a working agency, Pro at $19/month (₹399 in India) has higher limits and a branded portal for every client, while Ultra at $39/month (₹799 in India) gives you unlimited clients, projects, and team members for a shop running many sites and retainers at once. There’s no per-seat charge.',
     ],
   },
   faqHeading: 'Web development agency FAQs',
@@ -145,7 +147,7 @@ export const WEB_DEVELOPMENT_AGENCIES: AudiencePageConfig = {
     },
     {
       q: 'Can I bill website projects in milestones and deposits?',
-      a: 'Yes. Raise a GST deposit invoice when a project is agreed and a balance invoice when the site goes live, so revenue tracks the work instead of landing in one lump. Outstanding amounts sit next to each project, and you can set up recurring retainer invoices for maintenance and AMC clients after launch.',
+      a: 'Yes. Raise a deposit invoice when a project is agreed and a balance invoice when the site goes live, so revenue tracks the work instead of landing in one lump. Outstanding amounts sit next to each project, and you can set up recurring retainer invoices for maintenance and AMC clients after launch.',
     },
     {
       q: 'Does each client get their own portal?',
@@ -157,6 +159,8 @@ export const WEB_DEVELOPMENT_AGENCIES: AudiencePageConfig = {
     { href: '/features/crm-lead-pipeline', label: 'CRM & Lead Pipeline', desc: 'Keep enquiries flowing while the team ships sites.' },
     { href: '/features/retainer-management', label: 'Retainer Management', desc: 'Recurring invoices for maintenance and AMC clients.' },
     { href: '/for/web-design-agencies', label: 'For Web Design Agencies', desc: 'The same workspace, tuned for design studios.' },
+    { href: '/crm-for-web-development-agency', label: 'CRM for web development agencies', desc: 'The pipeline and client record behind your builds.' },
+    { href: '/for/ecommerce-development-agencies', label: 'For ecommerce build agencies', desc: 'Store builds, migrations and growth retainers.' },
   ],
   ctaTitle: 'Run every website build from one place',
   ctaSubtitle: 'Create your free account and bring your pipeline, projects, team, and billing together today.',

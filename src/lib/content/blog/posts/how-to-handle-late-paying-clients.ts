@@ -1,7 +1,7 @@
 import type { BlogPost } from '../_type'
 
 /**
- * DRAFT — see `draft` in ../_type.ts. Written 2026-10-04, unpublished.
+ * Written 2026-10-04, published 2026-11-22.
  * Cluster: invoicing and getting paid (docs/content-plan.md). Middle of funnel.
  *
  * Deliberately does NOT give legal advice on debt recovery, which varies by
@@ -13,7 +13,7 @@ export const POST: BlogPost = {
   metaTitle: 'How to Handle Late-Paying Clients (and Prevent It)',
   description:
     'A calm escalation ladder for late invoices, the terms that prevent lateness in the first place, and what to say at each stage — with templates to adapt.',
-  date: '2026-10-04',
+  date: '2026-11-22',
   author: 'Talagana Rajesh',
   category: 'Freelance business',
   categorySlug: 'freelance-business',
@@ -135,7 +135,7 @@ export const POST: BlogPost = {
     },
     {
       type: 'p',
-      text: 'In Clienter, invoices carry due dates and send reminders on their own, part-payments and proof of payment are recorded against the invoice, every client has a running balance of what they owe, and retainers raise their own invoice on the billing day so nothing is late because you forgot. Clienter does not collect the money — your client pays you directly — but it does make sure the right invoice is in front of the right person at the right time.',
+      text: 'In Clienter, invoices carry due dates, part-payments and proof of payment are recorded against the invoice, and every client has a running balance of what they owe. On Pro and Ultra, invoices also send their own reminders, and retainers raise their own invoice on the billing day so nothing is late because you forgot. Clienter does not collect the money — your client pays you directly — but it does make sure the right invoice is in front of the right person at the right time.',
     },
   ],
   faqs: [
@@ -179,7 +179,9 @@ export const POST: BlogPost = {
     {
       href: '/features/invoicing',
       label: 'Invoicing & payment tracking',
-      desc: 'Reminders that send themselves.',
+      desc: 'See what is due, and automate reminders on paid plans.',
     },
+    { href: '/features/retainer-management', label: 'Retainer management', desc: 'Invoices raised on the billing day, on Pro and Ultra.' },
+    { href: '/blog/client-stopped-responding-mid-project', label: 'When a client stops responding', desc: 'If the whole project goes quiet, not only the invoice.' },
   ],
 }

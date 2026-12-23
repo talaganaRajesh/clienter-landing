@@ -14,6 +14,7 @@ export function FAQAccordion({ items }: { items: { q: string; a: string }[] }) {
           <div key={i} className="px-5">
             <button
               onClick={() => setOpenIndex(isOpen ? null : i)}
+              aria-expanded={isOpen}
               className="flex w-full items-center justify-between py-4 text-left text-sm font-medium text-gray-900"
             >
               {item.q}
@@ -23,9 +24,11 @@ export function FAQAccordion({ items }: { items: { q: string; a: string }[] }) {
                 }`}
               />
             </button>
-            {isOpen && (
-              <div className="pb-4 text-sm leading-relaxed text-gray-600">{item.a}</div>
-            )}
+            {/* Always rendered, hidden when closed: crawlers only see answers
+                that are in the HTML. */}
+            <div hidden={!isOpen} className="pb-4 text-sm leading-relaxed text-gray-600">
+              {item.a}
+            </div>
           </div>
         )
       })}

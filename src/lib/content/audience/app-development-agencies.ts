@@ -14,7 +14,7 @@ export const APP_DEVELOPMENT_AGENCIES: AudiencePageConfig = {
   audience: 'App development agencies',
   metaTitle: 'App Development Agency CRM & Project Software',
   metaDescription:
-    'Run mobile app projects, sprints, change requests and milestone billing in one workspace — with team roles, signed scopes and a client portal. Free to start.',
+    'Run mobile app projects, sprints, change requests and milestone billing in one workspace, with team roles, signed scopes and a client portal. Start free.',
   keywords: [
     'app development agency CRM',
     'mobile app agency management software',
@@ -27,7 +27,7 @@ export const APP_DEVELOPMENT_AGENCIES: AudiencePageConfig = {
     'change request management software',
     'mobile development studio software',
   ],
-  ogTitle: 'App Development Agency CRM & Project Software — Clienter',
+  ogTitle: 'App development agency CRM and project software',
   ogDescription:
     'Mobile app projects, sprints, change requests, milestone invoices and client portals in one workspace built for development studios.',
   breadcrumbLabel: 'For App Development Agencies',
@@ -133,8 +133,8 @@ export const APP_DEVELOPMENT_AGENCIES: AudiencePageConfig = {
   pricing: {
     heading: 'Flat pricing, no per-seat tax on growth',
     body: [
-      'Free gives you 3 clients and 5 projects with everything switched on — pipeline, proposals, phase boards, change logs, invoicing and client portals. No card, no feature gates, free forever.',
-      'A small studio usually runs on Pro at $19/month (₹399 in India): 20 clients, 40 projects, 5 team members, branded portals. A larger shop with several long builds in flight takes Ultra at $39/month (₹799 in India) for unlimited clients, projects and team members. Seats are never billed separately, so growing the team doesn’t grow the invoice.',
+      'Free is free forever with no card, and it includes the pipeline, proposals, phase boards, change logs, invoicing and a client portal for one client. The core tools are on every plan, including Free. Paid plans raise the limits and add automation.',
+      'A small studio usually runs on Pro at $19/month (₹399 in India), with higher limits and a branded portal for every client. A larger shop with several long builds in flight takes Ultra at $39/month (₹799 in India) for unlimited clients, projects and team members. Seats are never billed separately.',
     ],
   },
   faqHeading: 'App development agency FAQs',
@@ -161,6 +161,7 @@ export const APP_DEVELOPMENT_AGENCIES: AudiencePageConfig = {
     { href: '/for/saas-development-agencies', label: 'For SaaS Development Agencies', desc: 'Long builds, retainers and product partnerships.' },
     { href: '/features/project-management', label: 'Project Management', desc: 'Phases, owners, deadlines and checklists.' },
     { href: '/blog/how-to-prevent-scope-creep', label: 'How to Prevent Scope Creep', desc: 'The scoping habits that protect a fixed-price build.' },
+    { href: '/compare/clienter-vs-linear', label: 'Linear vs Clienter for app studios', desc: 'Issue tracking next to client management.' },
   ],
   ctaTitle: 'Put the business layer around your builds',
   ctaSubtitle: 'Create a free account and bring clients, scopes, phases and billing into one place.',

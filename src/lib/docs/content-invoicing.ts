@@ -15,7 +15,7 @@ export const INVOICING_DOCS: Record<string, DocPage> = {
         id: 'overview',
         heading: 'Overview',
         level: 2,
-        content: 'Clienter gives you a complete invoicing system built right into your project workflow. Create invoices linked to active projects or standalone bills, track payment status in real time, and let clients pay through a branded invoice page. No need for a separate invoicing tool — everything from quote to payment lives in one place.',
+        content: 'Clienter gives you a complete invoicing system built right into your project workflow. Create invoices linked to active projects or standalone bills, track payment status in real time, and share a branded invoice that shows how to pay you. Clients pay you directly, and you record the payment when it arrives. No need for a separate invoicing tool: everything from quote to recorded payment lives in one place.',
       },
       {
         id: 'how-invoicing-works',
@@ -27,7 +27,7 @@ export const INVOICING_DOCS: Record<string, DocPage> = {
           'Click "New Invoice" — choose a linked project or create a standalone invoice.',
           'Add line items, taxes, discounts, and notes.',
           'Preview the invoice, then send it to your client.',
-          'Track the status as your client views and pays the invoice.',
+          'Track when your client views the invoice, and record the payment when it arrives.',
         ],
       },
       {
@@ -50,7 +50,7 @@ export const INVOICING_DOCS: Record<string, DocPage> = {
         id: 'key-features',
         heading: 'Key Features',
         level: 2,
-        content: 'Clienter invoicing includes automatic invoice numbering, an in-place sheet editor for fast editing, multi-currency support, tax and discount calculations, payment reminders, a payments ledger for tracking partial and full payments, auto-invoicing for retainer projects, and PDF generation for every invoice.',
+        content: 'Clienter invoicing includes automatic invoice numbering, an in-place sheet editor for fast editing, multi-currency support, tax and discount calculations, a payments ledger for tracking partial and full payments, and PDF generation for every invoice. Payment reminders and retainer auto-invoicing are on the Pro and Ultra plans.',
       },
     ],
     faqs: [
@@ -64,7 +64,7 @@ export const INVOICING_DOCS: Record<string, DocPage> = {
       },
       {
         q: 'Is there a limit on how many invoices I can create?',
-        a: 'Free plan users can create invoices with standard features. Pro and Ultra plans unlock auto-invoicing, advanced reminders, and additional customisation options.',
+        a: 'There is no separate invoice limit on any plan. Pro and Ultra add retainer auto-invoicing and payment reminders.',
       },
     ],
     relatedLinks: [
@@ -168,7 +168,7 @@ export const INVOICING_DOCS: Record<string, DocPage> = {
     slug: 'invoicing/editing',
     title: 'Invoice Sheet Editor',
     metaTitle: 'Invoice Sheet Editor — Clienter Docs',
-    metaDescription: 'Edit invoices in place with Clienter\'s sheet editor. Update line items, add bank details, customise sections, and manage invoice content without leaving the page.',
+    metaDescription: 'Edit invoices in place with Clienter\'s sheet editor. Update line items, add bank details, and customise sections without leaving the page.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Invoicing', href: '/docs/invoicing' },
@@ -250,21 +250,21 @@ export const INVOICING_DOCS: Record<string, DocPage> = {
         id: 'what-is-auto-invoicing',
         heading: 'What Is Auto-Invoicing?',
         level: 2,
-        content: 'Auto-invoicing generates recurring invoices for retainer projects on a schedule you define. Instead of manually creating the same invoice every month, set it up once and Clienter handles the rest — creating the invoice, assigning a number, and optionally notifying your client when each new invoice is ready.',
+        content: 'Auto-invoicing generates the invoice for a retainer project every month. Instead of manually creating the same invoice each time, set it up once and Clienter handles the rest: creating the invoice, assigning a number, and emailing it to your client.',
         planBadge: 'Pro',
       },
       {
         id: 'setting-up',
         heading: 'Setting Up Auto-Invoicing',
         level: 2,
-        content: 'Auto-invoicing is configured at the project level for retainer-type projects. You define the billing cycle, line items, and start date. Clienter then generates a new invoice at the beginning of each cycle.',
+        content: 'Auto-invoicing is configured on each retainer project. You enter your business details, the client\'s billing details, and the line items. Clienter then generates and emails a new invoice on the billing day each month.',
         steps: [
-          'Open a retainer project from your dashboard.',
-          'Go to the Invoices tab and click "Auto-Invoice Settings."',
-          'Select the billing cycle: monthly, bi-monthly, or quarterly.',
-          'Add the recurring line items with descriptions and amounts.',
-          'Set the start date for the first auto-generated invoice.',
-          'Enable auto-invoicing and save.',
+          'Open the retainer project.',
+          'Find the Auto-invoice card and click "Set up auto-invoice."',
+          'Check your business details and the client\'s name and email.',
+          'Add the recurring line items with descriptions, amounts, and tax.',
+          'Set how many days after issue the invoice is due.',
+          'Click "Save & enable."',
         ],
         callout: {
           type: 'info',
@@ -273,9 +273,9 @@ export const INVOICING_DOCS: Record<string, DocPage> = {
       },
       {
         id: 'billing-cycles',
-        heading: 'Billing Cycles',
+        heading: 'Billing Day',
         level: 2,
-        content: 'Choose from monthly, bi-monthly, or quarterly billing cycles. The invoice is generated on the first day of each cycle. For example, a monthly cycle starting January 1 generates invoices on February 1, March 1, and so on. The due date is set based on your default payment terms.',
+        content: 'Auto-invoices run once a month, on the billing day of the retainer. The due date comes from the "Due in" number of days you set during setup.',
       },
       {
         id: 'customising-recurring-items',
@@ -285,19 +285,19 @@ export const INVOICING_DOCS: Record<string, DocPage> = {
       },
       {
         id: 'reviewing-auto-invoices',
-        heading: 'Reviewing Generated Invoices',
+        heading: 'What Happens to Generated Invoices',
         level: 2,
-        content: 'Auto-generated invoices are created in Draft status by default, giving you a chance to review before sending. You can change this to auto-send in the settings if you prefer invoices to go out immediately. Either way, every generated invoice appears in your invoice list and the project\'s Invoices tab.',
+        content: 'Each generated invoice is emailed to the client and appears in your invoice list. It is not marked paid, so record the payment yourself when it arrives.',
         callout: {
           type: 'tip',
-          text: 'Set auto-invoices to Draft initially until you are confident the line items and amounts are correct. Switch to auto-send once your retainer is stable.',
+          text: 'Check the line items, tax, and client email carefully during setup, because invoices go out without a review step.',
         },
       },
       {
         id: 'pausing-stopping',
         heading: 'Pausing or Stopping Auto-Invoicing',
         level: 2,
-        content: 'You can pause auto-invoicing at any time from the project\'s auto-invoice settings. Pausing stops new invoices from being generated but keeps your configuration intact. Resume when ready, and the next invoice picks up from the current cycle. To stop permanently, disable auto-invoicing — you can always set it up again later.',
+        content: 'Turn auto-invoicing off at any time from the Auto-invoice card on the project. Your setup is kept, so you can turn it back on later. Pausing or ending the retainer also stops invoices from being sent.',
       },
     ],
     faqs: [
@@ -321,72 +321,60 @@ export const INVOICING_DOCS: Record<string, DocPage> = {
     slug: 'invoicing/reminders',
     title: 'Payment Reminders',
     metaTitle: 'Payment Reminders — Clienter Docs',
-    metaDescription: 'Send manual or automatic payment reminders to clients for unpaid invoices in Clienter. Configure due-date reminders to reduce late payments.',
+    metaDescription: 'Send payment reminders for unpaid invoices in Clienter: an automatic email on the due date and manual reminders when you need them. On Pro and Ultra.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Invoicing', href: '/docs/invoicing' },
       { label: 'Payment Reminders', href: '/docs/invoicing/reminders' },
     ],
+    planBadge: 'Pro',
     sections: [
       {
         id: 'reminders-overview',
         heading: 'Overview',
         level: 2,
-        content: 'Late payments are one of the biggest pain points for freelancers and agencies. Clienter helps you stay on top of outstanding invoices with payment reminders — both manual nudges you send on demand and automatic reminders triggered by due dates.',
+        content: 'Late payments are one of the biggest pain points for freelancers and agencies. Clienter helps you stay on top of outstanding invoices with an automatic reminder on the due date and manual reminders you send on demand. Payment reminders are on the Pro and Ultra plans.',
       },
       {
         id: 'manual-reminders',
         heading: 'Sending Manual Reminders',
         level: 2,
-        content: 'Open any unpaid invoice and click "Send Reminder." Clienter sends a polite payment reminder email to your client with the invoice details, amount due, and a link to view the invoice. You can send manual reminders as many times as needed.',
+        content: 'Open any unpaid invoice and click "Send Reminder." Clienter emails your client a payment reminder with the invoice PDF attached. You can send another one after 6 hours.',
         steps: [
           'Go to the Invoices section and find the unpaid invoice.',
           'Open the invoice and click "Send Reminder."',
           'Clienter sends an email reminder to the client on file.',
-          'The reminder timestamp is logged on the invoice for your records.',
         ],
         callout: {
           type: 'tip',
-          text: 'Space out your reminders. A reminder a few days before the due date and another a few days after is usually enough. Too many reminders can strain your client relationship.',
+          text: 'Space out your reminders. Too many can strain your client relationship.',
         },
       },
       {
         id: 'auto-reminders',
-        heading: 'Automatic Due-Date Reminders',
+        heading: 'Automatic Due-Date Reminder',
         level: 2,
-        content: 'Set up automatic reminders so you never have to remember to follow up. Clienter can send a reminder before the due date (e.g., 3 days before) and after the due date (e.g., 1 day, 7 days, and 14 days overdue). Configure these intervals in your invoicing settings.',
-        steps: [
-          'Go to Settings and open the Invoicing section.',
-          'Enable automatic payment reminders.',
-          'Choose your reminder schedule — select intervals before and after the due date.',
-          'Save your settings. Reminders apply to all future invoices with a due date.',
-        ],
+        content: 'On Pro and Ultra, Clienter emails your client one reminder on the day an unpaid invoice is due, with the invoice PDF attached. It is sent once per invoice. If you want to follow up again after the due date, send a manual reminder.',
         callout: {
           type: 'info',
-          text: 'Automatic reminders are sent only for invoices in Sent or Overdue status. Draft invoices and fully paid invoices do not trigger reminders.',
+          text: 'Paid invoices do not trigger a reminder, and an invoice needs a due date to get one.',
         },
-      },
-      {
-        id: 'reminder-history',
-        heading: 'Reminder History',
-        level: 3,
-        content: 'Every reminder — whether manual or automatic — is logged on the invoice timeline. You can see when each reminder was sent and track how many follow-ups a particular invoice has needed. This is helpful for identifying clients who consistently pay late.',
       },
       {
         id: 'best-practices',
         heading: 'Best Practices',
         level: 2,
-        content: 'Set clear payment terms upfront in your project agreement. Use a pre-due-date reminder (3 days before) as a gentle heads-up, and a post-due-date reminder (1 day after) as the first follow-up. If payment is still outstanding after 14 days, consider reaching out directly. Clienter\'s reminders keep the tone professional and consistent.',
+        content: 'Set clear payment terms upfront in your project agreement and add a due date to every invoice. The automatic reminder covers the due date itself. If payment is still outstanding a few days later, send a manual reminder, and after two weeks consider reaching out directly.',
       },
     ],
     faqs: [
       {
         q: 'Will my client receive multiple reminders on the same day?',
-        a: 'No. Clienter sends at most one reminder per invoice per day, even if both manual and automatic reminders are scheduled.',
+        a: 'The automatic reminder goes out once per invoice, on the due date. Manual reminders for the same invoice must be at least 6 hours apart.',
       },
       {
         q: 'Can I customise the reminder email text?',
-        a: 'Reminder emails use a standard professional template with your business name and invoice details. Custom email templates are on the roadmap.',
+        a: 'Reminder emails use a standard professional template with your business name and invoice details.',
       },
     ],
     relatedLinks: [

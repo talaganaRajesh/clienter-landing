@@ -14,7 +14,7 @@ export const INDIAN_FREELANCERS: AudiencePageConfig = {
   audience: 'Indian freelancers',
   metaTitle: 'Freelance Software India: GST Invoicing & UPI Ready',
   metaDescription:
-    'The freelance software for India that handles it all — clients, GST invoices, and UPI and bank payments in rupees. Built for Indian freelancers. Start free.',
+    'Freelance software for India: manage clients, raise GST invoices, and track UPI and bank payments in rupees. Built for Indian freelancers. Start free.',
   keywords: [
     'freelance software India',
     'best software for freelancers in India',
@@ -22,7 +22,7 @@ export const INDIAN_FREELANCERS: AudiencePageConfig = {
     'UPI payments for freelancers',
     'managing clients in India',
   ],
-  ogTitle: 'Freelance Software for India — Clienter',
+  ogTitle: 'Freelance software for India',
   ogDescription:
     'Clients, GST invoices, UPI payments, and profit in one workspace built for Indian freelancers. Start free.',
   breadcrumbLabel: 'For Indian Freelancers',
@@ -30,12 +30,12 @@ export const INDIAN_FREELANCERS: AudiencePageConfig = {
   h1: 'Freelance software for India that handles GST, UPI, and',
   h1Highlight: 'getting paid',
   subheading:
-    'Most freelance tools were built for dollar pricing and no GST. Clienter is built in India for Indian freelancers — GST invoices, UPI and bank payments, TDS, and rupee pricing — so you run a professional business whether your client is in Bengaluru or Brooklyn.',
+    'Most freelance tools were built for dollar pricing and no GST. Clienter is built in India for Indian freelancers — GST invoices, UPI and bank payments, and rupee pricing — so you run a professional business whether your client is in Bengaluru or Brooklyn.',
   intro: {
     heading: 'Freelance software made for how India actually works',
     body: [
       'The Indian freelance market has exploded. Designers, developers, writers, marketers, and video editors are serving clients on Upwork and Fiverr, Indian startups paying in rupees, and agencies abroad paying in dollars — often all at once. But most of the software freelancers reach for was built for somewhere else: dollar-first pricing, no concept of GST, and no idea what UPI or TDS even are. So Indian freelancers end up bending foreign tools around local realities, or falling back on a Word invoice and a spreadsheet.',
-      'Freelance software for India has to speak the local reality fluently — GST invoices with your GSTIN and CGST/SGST or IGST, payments that actually arrive by UPI and bank transfer, the TDS a client deducts before paying you, and rupee pricing that fits a freelance income rather than an enterprise budget. Clienter is built in India, by Webcros in Odisha, for exactly this. It is the operating system for a freelance business that happens to be run from India and serve clients anywhere.',
+      'Freelance software for India has to speak the local reality fluently — GST invoices with your GSTIN and CGST/SGST or IGST, payments that actually arrive by UPI and bank transfer, and rupee pricing that fits a freelance income rather than an enterprise budget. Clienter is built in India, by Webcros in Odisha, for exactly this. It is the operating system for a freelance business that happens to be run from India and serve clients anywhere.',
       'It brings clients, projects, GST-ready invoices, and payments into one workspace so nothing lives only in your inbox or a chat thread. Whether your next client is a startup in Bengaluru or an agency in Brooklyn, you look like a real business and you stay on top of the money.',
     ],
   },
@@ -57,7 +57,7 @@ export const INDIAN_FREELANCERS: AudiencePageConfig = {
       },
       {
         title: 'TDS that makes your numbers not add up',
-        desc: 'A client deducts 10% TDS and pays the rest. If you don’t record it, the invoice looks unpaid, your books look wrong, and nothing reconciles with your Form 26AS at year-end.',
+        desc: 'A client deducts 10% TDS and pays the rest. If you don’t note it down, the invoice looks short-paid, your books look wrong, and nothing reconciles with your Form 26AS at year-end.',
       },
       {
         title: 'Rupee income you can’t actually see',
@@ -83,11 +83,11 @@ export const INDIAN_FREELANCERS: AudiencePageConfig = {
       },
       {
         title: '4. Match the payment to reality',
-        desc: 'Log the UPI or bank transfer when it lands, record any TDS the client deducted, and watch dues update — so your outstanding is always accurate, not optimistic.',
+        desc: 'Log the UPI or bank transfer when it lands, note any TDS the client deducted, and watch dues update — so your outstanding is always accurate, not optimistic.',
       },
       {
         title: '5. See your real rupee profit',
-        desc: 'With income, expenses, and TDS in one dashboard, you know your actual profit through the year — instead of scrambling to reconstruct it the week before filing.',
+        desc: 'With income and expenses in one dashboard, you know your actual profit through the year — instead of scrambling to reconstruct it the week before filing.',
       },
     ],
   },
@@ -96,11 +96,11 @@ export const INDIAN_FREELANCERS: AudiencePageConfig = {
     sub: 'The features that replace your Word-invoice-and-screenshots stack.',
     items: [
       { icon: ReceiptText, title: 'GST invoices & quotations', desc: 'GSTIN, CGST/SGST or IGST, rupee invoices and quotes, exported as a clean PDF in one click.' },
-      { icon: Wallet, title: 'UPI, bank & TDS tracking', desc: 'Record UPI and bank payments, note the TDS a client deducted, and keep every due accurate.' },
+      { icon: Wallet, title: 'UPI & bank payment tracking', desc: 'Record UPI and bank payments, add a note for any TDS the client deducted, and see what is still due.' },
       { icon: KanbanSquare, title: 'Lead & CRM pipeline', desc: 'One pipeline for referrals, platform enquiries, and direct clients — nothing slips.' },
       { icon: Users, title: 'Client profiles', desc: 'Every client, Indian or overseas, in one profile with full history, files, and notes.' },
       { icon: Handshake, title: 'Branded client portal', desc: 'A branded portal that makes you look established to clients anywhere in the world.' },
-      { icon: PieChart, title: 'Live profit dashboard', desc: 'Your real rupee profit after expenses, fees, and TDS — ready when tax season arrives.' },
+      { icon: PieChart, title: 'Live profit dashboard', desc: 'Your real rupee profit after expenses and fees — ready when tax season arrives.' },
     ],
   },
   compare: {
@@ -116,16 +116,16 @@ export const INDIAN_FREELANCERS: AudiencePageConfig = {
     calm: [
       'Every client, platform or direct, in one profile',
       'GST-ready rupee invoices generated in under a minute',
-      'Dues tracked with reminders so you get paid on time',
-      'TDS recorded per invoice, so the numbers add up',
+      'Dues tracked, with invoice reminders on Pro and Ultra',
+      'A note on each payment for TDS the client deducted',
       'Live rupee profit on one dashboard, ready for tax time',
     ],
   },
   pricing: {
     heading: 'Rupee pricing that fits a freelance income',
     body: [
-      'No dollar subscription that stings a little more at every renewal. Clienter’s Free plan is free forever, priced in rupees — up to 3 clients and 5 projects, the full CRM pipeline, GST invoicing, and meetings — enough to run your first clients properly without paying a paisa or entering a card.',
-      'When you outgrow it, Pro is $19/month (₹399 in India) — up to 20 clients, 40 projects, and 5 team members — and it unlocks the branded client portal that quietly impresses clients abroad. Ultra at $39/month (₹799 in India) removes the limits for a busy freelancer or small studio. It’s priced for an Indian freelance income, not an enterprise budget.',
+      'No dollar subscription that stings a little more at every renewal. Clienter’s Free plan is free forever, with the CRM pipeline, projects, GST invoicing, and meetings. It’s enough to run your first clients properly without paying a paisa or entering a card.',
+      'When you outgrow it, Pro is ₹399/month with higher limits and the branded client portal for every client. Ultra at ₹799/month gives a busy freelancer or small studio unlimited clients, projects and team members. It’s priced for an Indian freelance income, not an enterprise budget.',
     ],
   },
   faqHeading: 'Indian freelancer FAQs',
@@ -136,15 +136,15 @@ export const INDIAN_FREELANCERS: AudiencePageConfig = {
     },
     {
       q: 'How do I track UPI and bank payments from clients?',
-      a: 'Clienter lets you record each payment against its invoice as it arrives by UPI or bank transfer, mark invoices paid or part-paid, and see outstanding dues at a glance — with reminders so you chase less and get paid sooner. Your money picture always matches what has actually landed in your account.',
+      a: 'Clienter lets you record each payment against its invoice as it arrives by UPI or bank transfer, mark invoices paid or part-paid, and see outstanding dues at a glance. On Pro and Ultra, automatic invoice reminders do some of the chasing for you. Your money picture always matches what has actually landed in your account.',
     },
     {
       q: 'What is the best software for freelancers in India?',
-      a: 'The best Indian freelance software handles the whole business in rupees — clients, projects, GST invoices, UPI and bank payments, and the TDS clients deduct — at a price that fits a freelance income. Clienter combines all of that in one workspace, starting free with Pro at $19/month (₹399 in India).',
+      a: 'The best Indian freelance software handles the whole business in rupees — clients, projects, GST invoices, and UPI and bank payments — at a price that fits a freelance income. Clienter combines all of that in one workspace, starting free with Pro at $19/month (₹399 in India).',
     },
     {
       q: 'Does Clienter handle the TDS that clients deduct?',
-      a: 'Many Indian clients deduct TDS (for example under section 194J) before paying you. Clienter lets you record the amount actually received and the TDS withheld against each invoice, so your dues reconcile and your rupee income stays accurate. Your CA still files the return — but your books already match reality.',
+      a: 'Many Indian clients deduct TDS (for example under section 194J) before paying you. Clienter has no separate TDS field and does not reconcile with Form 26AS. You record the amount that reached your account and add a note with the TDS withheld, so the figure is there when your CA asks. For TDS returns and reconciliation, use accounting software alongside it.',
     },
   ],
   related: [
@@ -152,6 +152,7 @@ export const INDIAN_FREELANCERS: AudiencePageConfig = {
     { href: '/crm-for-freelancers', label: 'CRM for Freelancers', desc: 'The lead-and-client pipeline side, in depth.' },
     { href: '/features/invoicing', label: 'Invoicing', desc: 'GST-ready rupee invoices with CGST/SGST/IGST.' },
     { href: '/pricing', label: 'Pricing', desc: 'Rupee pricing — free forever, or Pro from ₹399/month.' },
+    { href: '/compare/clienter-vs-vyapar', label: 'Clienter vs Vyapar for freelancers', desc: 'Billing software next to a client workspace.' },
   ],
   ctaTitle: 'Run your freelance business without the chaos',
   ctaSubtitle: 'Create your free account and bring your clients, GST invoices, and payments into one place today.',

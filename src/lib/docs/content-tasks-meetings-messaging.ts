@@ -7,7 +7,7 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
     slug: 'tasks',
     title: 'Task Boards',
     metaTitle: 'Task Boards — Clienter Docs',
-    metaDescription: 'Organize agency and freelance work with Kanban-style task boards in Clienter. Create boards per project or client, assign tasks, set priorities, and track progress visually.',
+    metaDescription: 'Plan and track work on Kanban task boards in Clienter. Assign tasks, set priorities and due dates, and share a board with your client.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Tasks', href: '/docs/tasks' },
@@ -17,38 +17,38 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
         id: 'overview',
         heading: 'What are Task Boards?',
         level: 2,
-        content: 'Task Boards in Clienter give you a visual, Kanban-style workspace to manage every deliverable across your agency or freelance practice. Each board is a collection of columns (e.g. To Do, In Progress, Done) containing task cards that you can drag between stages as work progresses. Boards can be scoped to a specific project, client, or team — whatever matches how you think about your work.',
+        content: 'Task boards are Kanban boards for your work. Each board has stages, such as To do, In progress, and Done, and each task is a card that you drag from one stage to the next. Every project has its own board, and you can add standalone boards for work that does not belong to a project.'
       },
       {
         id: 'key-features',
         heading: 'Key features at a glance',
         level: 2,
-        content: 'Task Boards include drag-and-drop columns, priority levels, due dates with time estimates, file attachments, task comments, recurring tasks, and the ability to share boards directly with clients. Every task can be tagged to a client so you can filter your entire workload by account.',
-        callout: { type: 'tip', text: 'Use the "By Client" grouping view to see all tasks across every board grouped under the client they belong to — perfect for weekly check-ins.' },
+        content: 'Tasks can have a description, priority, assignees, labels, start and due dates, an estimate in hours, file attachments, and comments. You can also set up recurring tasks, tag a task to a client, and share a board with a client in their portal.',
+        callout: { type: 'tip', text: 'Open Group by on a board and choose Client to see its tasks sorted by the client they are for.' }
       },
       {
         id: 'creating-first-board',
         heading: 'Creating your first board',
         level: 2,
-        content: 'Head to the Tasks section in the left sidebar of app.clienter.co.in. Click "New Board", give it a name (e.g. "Website Redesign — Acme Corp"), and choose whether it starts with default columns or a blank slate.',
+        content: 'A project gets its board the first time you open its Tasks tab. To make a standalone board:',
         steps: [
-          'Open the Tasks section from the sidebar.',
-          'Click the "+ New Board" button in the top-right corner.',
-          'Enter a board name and optional description.',
-          'Choose a template (Default Kanban, Sprint Board, or Blank).',
-          'Click "Create" — your board is ready to use.',
-        ],
+          'Open Tasks in the sidebar.',
+          'Click "New board".',
+          'Enter a name, and a description if you want one.',
+          'Pick a color and choose who can see the board.',
+          'Create the board and add your first task.'
+        ]
       },
       {
         id: 'navigation',
-        heading: 'Navigating between boards',
+        heading: 'Finding your boards',
         level: 2,
-        content: 'All your boards appear as tabs or a list in the Tasks section. Star a board to pin it to the top. Use the search bar to find boards by name, or filter by client tag to show only boards related to a specific account.',
-      },
+        content: 'The Tasks page lists every board you can open, grouped by the month it was added. The top of the page shows your number of boards, open tasks, completed tasks, and overdue tasks.'
+      }
     ],
     faqs: [
-      { q: 'Is there a limit on how many boards I can create?', a: 'Free plans include up to 3 boards. Pro and Ultra plans offer unlimited boards.' },
-      { q: 'Can I archive a board without deleting it?', a: 'Yes. Open the board menu and select "Archive". Archived boards can be restored any time from Settings > Archived Boards.' },
+      { q: 'Who can create a board?', a: 'Workspace owners and admins. Team members work on the boards they have been added to.' },
+      { q: 'Can I archive a board without deleting it?', a: 'Yes. Open Board setup, go to Settings, and archive the board. You can restore it later from the archived boards on the Tasks page.' }
     ],
     relatedLinks: [
       { title: 'Creating & managing boards', href: '/docs/tasks/boards' },
@@ -62,7 +62,7 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
     slug: 'tasks/boards',
     title: 'Creating & Managing Boards',
     metaTitle: 'Creating & Managing Task Boards — Clienter Docs',
-    metaDescription: 'Learn how to create, rename, duplicate, archive, and delete task boards in Clienter. Organize your agency work into dedicated visual workspaces.',
+    metaDescription: 'Learn how to create, rename, archive, and delete task boards in Clienter, and how to choose who can see each one.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Tasks', href: '/docs/tasks' },
@@ -73,50 +73,39 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
         id: 'create-board',
         heading: 'Creating a new board',
         level: 2,
-        content: 'Boards are top-level containers for your task workflow. Each board holds its own set of columns and cards. You can create a board from scratch or start from a template.',
+        content: 'Workspace owners and admins can add a standalone board from the Tasks page.',
         steps: [
-          'Navigate to Tasks in the sidebar.',
-          'Click "+ New Board".',
-          'Enter a name, add an optional description, and select a color label.',
-          'Pick a template or choose "Blank Board".',
-          'Click "Create".',
+          'Open Tasks and click "New board".',
+          'Enter a name and an optional description.',
+          'Pick a color.',
+          'Choose who can see it: only the people you add, or everyone in your organization.',
+          'Create the board.'
         ],
+        callout: { type: 'info', text: 'You do not need to create a board for a project. It gets one the first time you open its Tasks tab.' }
       },
       {
         id: 'rename-describe',
         heading: 'Renaming and describing boards',
         level: 2,
-        content: 'Click the board title at the top of the board view to edit it inline. To update the description, click the small description icon next to the title. Descriptions support basic formatting and are visible to anyone the board is shared with.',
-      },
-      {
-        id: 'duplicate',
-        heading: 'Duplicating a board',
-        level: 2,
-        content: 'Need a similar structure for a new project? Open the board menu (three-dot icon at the top right) and select "Duplicate Board". You can choose whether to copy just columns, or columns with all existing cards. Assignees and due dates on duplicated cards are cleared by default so you can reassign them.',
-        callout: { type: 'info', text: 'Duplicating a board does not carry over client sharing settings. You will need to re-share the new board separately.' },
+        content: 'Open the board, click "Board setup", and go to Settings. You can change the name, description, and color there.'
       },
       {
         id: 'archive-delete',
         heading: 'Archiving and deleting boards',
         level: 2,
-        content: 'Archiving moves a board out of your active list but preserves all data. You can restore an archived board at any time. Deleting a board permanently removes it and all its cards after a 7-day grace period.',
-        callout: { type: 'warning', text: 'Deleted boards cannot be recovered after the 7-day grace period. Archive instead if you might need the data later.' },
-        steps: [
-          'Open the board menu.',
-          'Select "Archive Board" or "Delete Board".',
-          'Confirm your choice in the dialog.',
-        ],
+        content: 'Archive a board from Board setup, under Settings. An archived board is read-only. You can find it in the archive on the Tasks page and restore it at any time. A standalone board can also be deleted permanently from the archive. A project board cannot be deleted, only archived and restored.',
+        callout: { type: 'warning', text: 'Deleting a board permanently cannot be undone.' }
       },
       {
         id: 'board-settings',
         heading: 'Board settings',
-        level: 3,
-        content: 'Each board has a settings panel where you can change the default card color, enable or disable time tracking on cards, set a default assignee for new cards, and toggle whether completed cards auto-archive after a set number of days.',
-      },
+        level: 2,
+        content: 'Board setup has four tabs. Stages is where you add and order the stages. Labels holds the labels for this board. People controls which teammates and clients are on it. Settings holds the name, description, color, and archive option, plus a switch that lets team members assign work to each other.'
+      }
     ],
     faqs: [
-      { q: 'Can I move cards between different boards?', a: 'Yes. Open the card, click "Move", and select the destination board and column.' },
-      { q: 'How do I reorder boards in my sidebar?', a: 'Drag the board tab to reposition it, or star important boards to pin them at the top.' },
+      { q: 'Who can change the board setup?', a: 'Workspace owners and admins.' },
+      { q: 'Can I delete a project board?', a: 'No. You can archive it and restore it later.' }
     ],
     relatedLinks: [
       { title: 'Task cards', href: '/docs/tasks/cards' },
@@ -128,8 +117,8 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
   'tasks/cards': {
     slug: 'tasks/cards',
     title: 'Task Cards',
-    metaTitle: 'Task Cards — Labels, Priority, Assignees & More — Clienter Docs',
-    metaDescription: 'Master task cards in Clienter: set priority levels, assign team members, add labels, due dates, time estimates, file attachments, and comments to keep every deliverable on track.',
+    metaTitle: 'Task Cards: Priority, Labels & Assignees — Clienter Docs',
+    metaDescription: 'Use task cards in Clienter: set a priority, assign people, add labels, dates, an estimate, files, and comments, and restore deleted tasks.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Tasks', href: '/docs/tasks' },
@@ -140,49 +129,49 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
         id: 'creating-cards',
         heading: 'Creating a task card',
         level: 2,
-        content: 'Click the "+ Add Card" button at the bottom of any column to create a new task. Type a title and press Enter for a quick card, or click the expand icon to open the full card editor where you can fill in all fields at once.',
+        content: 'You can add a task to any stage.',
         steps: [
-          'Click "+ Add Card" at the bottom of a column.',
-          'Type a task title.',
-          'Press Enter to create the card, or click the expand icon for the full editor.',
-        ],
+          'Click the add button on a stage, or "New task" at the top of the board.',
+          'Enter a title.',
+          'Add a description. It can include lists, checklists, and images.',
+          'Set the priority, assignees, dates, labels, and files if you need them.',
+          'Create the task. Turn on "Create more" to add several in a row.'
+        ]
       },
       {
         id: 'labels',
         heading: 'Labels',
         level: 2,
-        content: 'Labels are colored tags you can attach to cards for quick visual categorization. Common uses include tagging by task type (Design, Development, Content) or urgency. You can create custom labels from any card or from the board settings. Each card can hold multiple labels.',
-        callout: { type: 'tip', text: 'Click a label on the board view to instantly filter cards showing only that label.' },
+        content: 'Labels are colored tags that belong to one board. Owners and admins manage them in Board setup, under Labels. You can filter a board by label.'
       },
       {
         id: 'priority',
         heading: 'Priority levels',
         level: 2,
-        content: 'Every card can be assigned a priority: Low, Medium, High, or Urgent. Priority is shown as a colored indicator on the card face. You can sort any column by priority to surface the most important work at the top.',
+        content: 'Each task is Low, Medium, High, or Urgent. You can filter or group a board by priority.'
       },
       {
         id: 'assignee-dates',
-        heading: 'Assignees, due dates & time estimates',
+        heading: 'Assignees, dates & estimates',
         level: 2,
-        content: 'Assign one or more team members to a card. Set a due date to track deadlines — cards approaching their due date display a yellow warning, and overdue cards turn red. Time estimates let you forecast how long a task should take, and you can log actual time spent against it.',
-        callout: { type: 'info', text: 'Due date warnings appear 24 hours before the deadline by default. You can adjust this per board in board settings.' },
+        content: 'A task can have more than one assignee. You can set a start date and a due date, and add an estimate in hours. A task that is past its due date and not finished is marked as overdue.'
       },
       {
         id: 'comments',
         heading: 'Card comments',
         level: 2,
-        content: 'Use the comments section inside a card to discuss the task with your team or with shared clients. Comments support text formatting, mentions (type @ followed by a name), and file attachments. All comment activity is included in the card\'s activity log.',
+        content: 'Open a task to comment on it. You can mention people with @, reply to a comment, and edit or delete your own comments. The Activity list shows what has changed on the task.'
       },
       {
         id: 'card-actions',
-        heading: 'Moving, copying & archiving cards',
-        level: 3,
-        content: 'Drag a card to move it to another column on the same board. Use the card menu to move it to a different board, duplicate it, or archive it. Archived cards can be found in the board\'s archive view and restored at any time.',
-      },
+        heading: 'Moving and deleting tasks',
+        level: 2,
+        content: 'Drag a card to another stage, or change its stage inside the task. When you delete a task it goes to the trash for that board. From there you can restore it with its comments and activity, or delete it permanently.'
+      }
     ],
     faqs: [
-      { q: 'Can I assign a card to someone outside my team?', a: 'Cards can only be assigned to workspace members. If a client has been invited to your workspace, they can be assigned tasks.' },
-      { q: 'Is there a character limit on card descriptions?', a: 'Card descriptions support up to 10,000 characters with basic formatting.' },
+      { q: 'Can I assign a task to a client?', a: 'Yes, if the client has been added to that board.' },
+      { q: 'Can I see tasks in other ways?', a: 'Yes. Each board has Board, List, and Calendar views, and you can group tasks by stage, assignee, priority, or client.' }
     ],
     relatedLinks: [
       { title: 'Task file attachments', href: '/docs/tasks/files' },
@@ -193,9 +182,9 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
 
   'tasks/columns': {
     slug: 'tasks/columns',
-    title: 'Custom Columns & Drag-Drop Ordering',
-    metaTitle: 'Custom Columns & Drag-Drop Ordering — Clienter Docs',
-    metaDescription: 'Customize your Kanban workflow in Clienter with custom columns, drag-and-drop reordering, column limits, and done-column auto-archiving.',
+    title: 'Board Stages & Drag-Drop Ordering',
+    metaTitle: 'Board Stages & Drag-Drop Ordering — Clienter Docs',
+    metaDescription: 'Set up the stages on a Clienter task board: add, rename, reorder, and delete them, and set a limit on how many tasks a stage should hold.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Tasks', href: '/docs/tasks' },
@@ -204,44 +193,39 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
     sections: [
       {
         id: 'default-columns',
-        heading: 'Default columns',
+        heading: 'Default stages',
         level: 2,
-        content: 'New boards created from the Default Kanban template start with three columns: To Do, In Progress, and Done. These columns can be renamed, reordered, or deleted to match your workflow.',
+        content: 'A new board starts with five stages: Backlog, To do, In progress, In review, and Done. You can change all of them.'
       },
       {
         id: 'add-rename',
-        heading: 'Adding and renaming columns',
+        heading: 'Adding and renaming stages',
         level: 2,
-        content: 'Click the "+ Add Column" button at the right edge of your board to add a new column. To rename a column, click directly on its title and type the new name. Press Enter or click away to save.',
+        content: 'Owners and admins manage stages in Board setup.',
         steps: [
-          'Click "+ Add Column" on the right side of the board.',
-          'Type a column name (e.g. "In Review", "Blocked", "QA").',
-          'Press Enter to create the column.',
-        ],
+          'Open the board and click "Board setup".',
+          'Go to Stages.',
+          'Add a stage, or click a name to change it.',
+          'Pick a color.',
+          'Choose the status it counts as, so Clienter knows which tasks are finished.'
+        ]
       },
       {
         id: 'reorder',
         heading: 'Drag-and-drop reordering',
         level: 2,
-        content: 'Grab a column by its header and drag it horizontally to reposition it on the board. Cards within a column can also be dragged vertically to change their order, or dragged into a different column to update their status. All reordering syncs in real time for every team member viewing the board.',
-        callout: { type: 'tip', text: 'Hold Shift while dragging a card to see a placement preview in the destination column before releasing.' },
+        content: 'Drag a stage by its handle to move it, either on the board or in Board setup. Drag a card to move it to another stage or to change its place in the list. Cards can be dragged when the board is grouped by stage.'
       },
       {
         id: 'column-limits',
         heading: 'Work-in-progress limits',
-        level: 3,
-        content: 'You can set a maximum number of cards allowed in a column. When the limit is reached, the column header displays a warning and the column is highlighted. This is a soft limit — you can still drag cards in, but the visual cue helps your team avoid overloading any stage.',
-      },
-      {
-        id: 'done-column',
-        heading: 'Done column auto-archive',
-        level: 3,
-        content: 'Mark any column as a "Done" column in the column settings. Cards moved into a done column are automatically archived after a configurable number of days (default: 14). This keeps your board clean without manual housekeeping.',
-      },
+        level: 2,
+        content: 'You can give a stage a task limit in Board setup. The stage shows its task count against the limit and is marked when it goes over. The limit is a warning only, so you can still add tasks.'
+      }
     ],
     faqs: [
-      { q: 'Is there a limit on the number of columns?', a: 'You can add up to 20 columns per board.' },
-      { q: 'What happens to cards when I delete a column?', a: 'You will be prompted to move existing cards to another column or archive them before the column is removed.' },
+      { q: 'Is there a limit on the number of stages?', a: 'A board can have up to 12 stages.' },
+      { q: 'What happens to tasks when I delete a stage?', a: 'If the stage has tasks in it, you choose another stage and they move there.' }
     ],
     relatedLinks: [
       { title: 'Task Boards overview', href: '/docs/tasks' },
@@ -253,7 +237,7 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
     slug: 'tasks/sharing',
     title: 'Sharing Boards with Clients',
     metaTitle: 'Share Task Boards with Clients — Clienter Docs',
-    metaDescription: 'Share Clienter task boards with your clients for real-time project visibility. Control whether clients can view, comment, or edit cards on shared boards.',
+    metaDescription: 'Share a Clienter task board with your client in their portal. Choose whether they can view, comment, or edit, and what stays private.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Tasks', href: '/docs/tasks' },
@@ -264,38 +248,39 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
         id: 'why-share',
         heading: 'Why share boards with clients?',
         level: 2,
-        content: 'Sharing a task board gives your clients real-time visibility into project progress without needing status-update calls or email threads. Clients see exactly which tasks are done, which are in progress, and what is coming up — all in a clean interface they can access through the Client Portal at app.clienter.co.in.',
+        content: 'A shared board lets your client check progress for themselves, so you spend less time writing status updates. They open it in their client portal, under Tasks.'
       },
       {
         id: 'access-levels',
-        heading: 'Access levels: View, Comment, Edit',
+        heading: 'Access levels: view, comment, edit',
         level: 2,
-        content: 'When you share a board, you choose what the client can do. "View" allows the client to see the board and card details but not interact. "Comment" lets them add comments on cards to provide feedback. "Edit" gives them full ability to move cards, update fields, and add new cards — useful when clients manage their own request queues.',
-        callout: { type: 'info', text: 'Clients never see internal-only cards. Mark any card as "Internal" to hide it from shared views.' },
+        content: 'You choose one level for each client. "Can view" lets them see the board and its tasks. "Can comment" also lets them write comments and reply to your team. "Can edit" also lets them add tasks, edit them, and move them between stages. You can turn comments and files on or off for each client separately.',
+        callout: { type: 'info', text: 'Clients never see the trash, estimates, recurring rules, or the email addresses of your team.' }
       },
       {
         id: 'how-to-share',
         heading: 'How to share a board',
         level: 2,
-        content: 'Open the board you want to share and click the "Share" button in the top-right corner. Search for the client by name or email, choose an access level, and click "Send Invite". The client will receive an email notification with a link to view the board in their portal.',
+        content: 'You need portal access turned on for the client before they can see the board.',
         steps: [
-          'Open the board and click "Share" in the top-right corner.',
-          'Search for the client or enter their email address.',
-          'Select an access level: View, Comment, or Edit.',
-          'Click "Send Invite".',
-          'The client receives an email with a direct link to the shared board.',
+          'Open the board and click "Add people".',
+          'Choose the client.',
+          'Set what they can do: view, comment, or edit.',
+          'Turn comments and files on or off.',
+          'Copy the portal link to the board if you want to send it to them.'
         ],
+        callout: { type: 'info', text: 'A project board can only be shared with the client of that project.' }
       },
       {
         id: 'revoke-access',
         heading: 'Revoking or changing access',
         level: 2,
-        content: 'Open the Share dialog to see everyone who has access to the board. Click the access level dropdown next to a client\'s name to change their permissions, or click the "Remove" button to revoke access entirely. Changes take effect immediately.',
-      },
+        content: 'Open the People tab in Board setup. You can change the access level at any time or remove the client from the board.'
+      }
     ],
     faqs: [
-      { q: 'Can I share individual cards instead of a whole board?', a: 'Not currently. Sharing works at the board level. Use the "Internal" flag to hide specific cards from clients.' },
-      { q: 'Will the client need a Clienter account?', a: 'Yes. If the client does not have an account, they will be prompted to create a free Client Portal account when they accept the invite.' },
+      { q: 'Can I share one task instead of a whole board?', a: 'No. Sharing works for the whole board, so keep private work on a board that is not shared.' },
+      { q: 'How does the client open the board?', a: 'They sign in to their client portal and open Tasks. The portal link takes them straight to the board after they sign in.' }
     ],
     relatedLinks: [
       { title: 'Client portal messaging', href: '/docs/messaging/portal-chat' },
@@ -307,7 +292,7 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
     slug: 'tasks/recurring',
     title: 'Recurring Tasks',
     metaTitle: 'Recurring Tasks — Daily, Weekly & Monthly — Clienter Docs',
-    metaDescription: 'Automate repeating work with Clienter recurring tasks. Set daily, weekly, or monthly recurrence with work-ahead mode to pre-create future cards.',
+    metaDescription: 'Set up recurring tasks in Clienter that repeat daily, on weekdays, weekly, or monthly, and choose how early each one is created.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Tasks', href: '/docs/tasks' },
@@ -318,39 +303,38 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
         id: 'overview',
         heading: 'What are recurring tasks?',
         level: 2,
-        content: 'Recurring tasks automatically create new cards on a schedule you define. Use them for repeating deliverables like weekly social media posts, monthly reports, or daily standups. When a recurrence triggers, a new card is created in the column you specify with the same title, description, labels, assignee, and time estimate as the original.',
+        content: 'A recurring task adds a new card to a board on a schedule. Use it for work that repeats, such as weekly backups, monthly reports, or plugin updates.'
       },
       {
         id: 'setup',
         heading: 'Setting up a recurring task',
         level: 2,
-        content: 'Open any task card and click the "Recurrence" option in the card menu. Choose a frequency (daily, weekly, or monthly), set the start date, and pick which column the new card should land in.',
+        content: 'You can start from the Repeat option in the New task window, or from the recurring tasks button on the board.',
         steps: [
-          'Open a task card.',
-          'Click the "Recurrence" icon or menu option.',
-          'Select a frequency: Daily, Weekly (pick days), or Monthly (pick date).',
-          'Choose the target column for new cards.',
-          'Click "Save Recurrence".',
-        ],
-        callout: { type: 'tip', text: 'For weekly tasks, you can select multiple days of the week — e.g. every Monday and Thursday.' },
+          'Click the recurring tasks button on the board and choose "New recurring task".',
+          'Enter the title and any details, such as stage, priority, assignee, client, and labels.',
+          'Choose how often it repeats: daily, every weekday, weekly on the days you pick, or monthly on a date.',
+          'Set a start date, and an end date if you need one.',
+          'Choose when it is due: the same day, or a number of days later.',
+          'Save it.'
+        ]
       },
       {
         id: 'work-ahead',
-        heading: 'Work-ahead mode',
+        heading: 'Creating tasks early',
         level: 2,
-        content: 'Work-ahead mode pre-creates the next N occurrences of a recurring task so your team can start on future deliverables before the official due date. Enable it from the recurrence settings and choose how many cards to generate ahead (1 to 4 future occurrences). Pre-created cards are marked with a "Scheduled" badge and their due dates are set automatically.',
-        callout: { type: 'info', text: 'Work-ahead cards count toward your board\'s card limits. Plan your column capacity accordingly.' },
+        content: 'By default a card is created on its day. "Create ahead" adds it some days earlier, so your team can plan. "Let me work ahead" creates the next card as soon as you finish the current one.'
       },
       {
         id: 'managing',
         heading: 'Editing and stopping recurrence',
         level: 2,
-        content: 'To change the frequency or stop a recurring task, open the original card (marked with a recurrence icon) and edit or remove the recurrence settings. Cards that were already created by the recurrence remain on the board and are not deleted. You can also pause a recurrence temporarily without deleting it.',
-      },
+        content: 'Open the recurring tasks list on the board to pause, resume, edit, or delete a recurring task. Changes apply to future cards only. Cards that already exist stay as they are.'
+      }
     ],
     faqs: [
-      { q: 'Can I set a recurring task to end after a certain number of occurrences?', a: 'Yes. In the recurrence settings, choose "End after" and enter the number of occurrences, or select "End by date" to set a final date.' },
-      { q: 'What happens if I delete the original recurring card?', a: 'The recurrence stops and no new cards are created. Existing cards generated by the recurrence stay on the board.' },
+      { q: 'Can a recurring task stop on its own?', a: 'Yes. Set an end date and no new cards are created after it.' },
+      { q: 'What happens if I delete a recurring task?', a: 'No new cards are created. The cards it already made stay on the board.' }
     ],
     relatedLinks: [
       { title: 'Task cards', href: '/docs/tasks/cards' },
@@ -362,7 +346,7 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
     slug: 'tasks/files',
     title: 'Task File Attachments',
     metaTitle: 'Task File Attachments — Clienter Docs',
-    metaDescription: 'Attach files to task cards in Clienter. Upload design files, documents, images, and more directly to tasks so everything your team needs is in one place.',
+    metaDescription: 'Attach files to tasks in Clienter so designs, documents, and images sit with the work. Learn who can add, download, and remove them.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Tasks', href: '/docs/tasks' },
@@ -373,37 +357,30 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
         id: 'attaching-files',
         heading: 'Attaching files to a task',
         level: 2,
-        content: 'Open a task card and click the "Attach" button, or drag and drop files directly onto the card. You can attach images, PDFs, documents, spreadsheets, and other common file types. Attachments appear in the card\'s file section and are accessible to anyone who can view the card.',
+        content: 'You can add files when you create a task or later.',
         steps: [
-          'Open a task card.',
-          'Click the "Attach" button or drag files onto the card.',
-          'Wait for the upload to complete.',
-          'Files appear in the Attachments section of the card.',
-        ],
+          'Open the task.',
+          'Go to the Files section.',
+          'Choose the files from your device.',
+          'Wait for the upload to finish. The file then appears on the task.'
+        ]
       },
       {
         id: 'limits',
-        heading: 'File size and storage limits',
+        heading: 'Storage',
         level: 2,
-        content: 'Individual files can be up to 25 MB each. Storage limits depend on your plan: Free plans include 500 MB total, Pro plans include 5 GB, and Ultra plans include 25 GB. You can see your current storage usage in Settings > Billing.',
-        callout: { type: 'info', text: 'Need to share larger files? Paste a link from Google Drive, Dropbox, or any cloud storage service in the card description or comments.' },
-      },
-      {
-        id: 'previews',
-        heading: 'File previews and downloads',
-        level: 2,
-        content: 'Image files (PNG, JPG, GIF, WebP) display inline previews on the card. PDFs open in a built-in viewer. Other file types can be downloaded by clicking the file name. Clients with access to a shared board can also view and download attachments.',
+        content: 'Files on tasks count toward the storage of your workspace. See the pricing page for the storage on each plan.'
       },
       {
         id: 'managing-attachments',
-        heading: 'Removing and replacing files',
-        level: 3,
-        content: 'Hover over an attachment and click the trash icon to remove it. To replace a file, remove the old one and upload the new version. File deletions are logged in the card\'s activity feed.',
-        callout: { type: 'warning', text: 'Removing a file attachment is permanent and cannot be undone.' },
-      },
+        heading: 'Downloading and removing files',
+        level: 2,
+        content: 'Download a file from the Files section of the task. You can also remove it there. Removing a file is permanent.'
+      }
     ],
     faqs: [
-      { q: 'Can clients upload files to shared boards?', a: 'Clients with "Edit" access can upload attachments. Clients with "View" or "Comment" access can only download existing files.' },
+      { q: 'Can clients see task files?', a: 'Yes, when the board is shared with them and files are turned on for that client.' },
+      { q: 'Can clients upload files?', a: 'A client who can edit the board can attach files, as long as files are turned on. They can remove only the files they added.' }
     ],
     relatedLinks: [
       { title: 'File sharing in chat', href: '/docs/messaging/attachments' },
@@ -416,7 +393,7 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
     slug: 'tasks/client-tags',
     title: 'Client-Tagged Tasks & "By Client" Grouping',
     metaTitle: 'Client-Tagged Tasks — Clienter Docs',
-    metaDescription: 'Tag tasks to clients in Clienter and use the "By Client" grouping view to see your entire workload organized by account. Perfect for multi-client agencies.',
+    metaDescription: 'Tag a task to a client in Clienter, then filter or group a board by client to see whose work is whose.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Tasks', href: '/docs/tasks' },
@@ -427,37 +404,31 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
         id: 'what-are-client-tags',
         heading: 'What are client tags?',
         level: 2,
-        content: 'Client tags link a task card to a specific client in your Clienter CRM. This creates a two-way connection: you can see all tasks for a client from their profile, and you can group your entire task view by client across all boards.',
+        content: 'A client tag shows which client a task is for. It is a label for your team only. It does not give the client access to the task or the board.'
       },
       {
         id: 'tagging-tasks',
         heading: 'Tagging a task to a client',
         level: 2,
-        content: 'Open a task card and click the "Client" field. Search for and select the client from your contacts. The client\'s name appears as a tag on the card face. Each card can be tagged to one client.',
+        content: 'You can set the client when you create a task or change it later.',
         steps: [
-          'Open a task card.',
-          'Click the "Client" field in the card details.',
-          'Search for the client by name or company.',
-          'Select the client to tag the card.',
-        ],
+          'Open the task.',
+          'Click the Client field.',
+          'Choose the client.',
+          'Save the task.'
+        ]
       },
       {
         id: 'by-client-view',
-        heading: 'Using the "By Client" grouping view',
+        heading: 'Grouping a board by client',
         level: 2,
-        content: 'From the Tasks section, click the "Group By" dropdown and select "Client". Your tasks are reorganized into sections, one per client, showing every card tagged to that client regardless of which board it lives on. This is an excellent way to prepare for client meetings or review workload distribution.',
-        callout: { type: 'tip', text: 'Combine "By Client" grouping with a priority sort to see each client\'s most urgent tasks first.' },
-      },
-      {
-        id: 'client-profile-tasks',
-        heading: 'Viewing tasks from a client profile',
-        level: 3,
-        content: 'Navigate to a client\'s profile in the CRM and open the "Tasks" tab. You will see every task card tagged to that client, with status, board name, and due date. Click any task to open the full card.',
-      },
+        content: 'Open the board, click Group by, and choose Client. The tasks on that board are sorted under each client. You can also filter the board to one client, or to tasks with no client.',
+        callout: { type: 'info', text: 'Grouping and filters work inside one board. They do not combine tasks from several boards.' }
+      }
     ],
     faqs: [
-      { q: 'Can I tag a task to multiple clients?', a: 'Each task can be tagged to one client. If work spans multiple clients, create separate cards for each.' },
-      { q: 'What happens to client-tagged tasks if I delete a client?', a: 'The tasks remain but the client tag is removed. The cards themselves are never deleted when a client is removed.' },
+      { q: 'Can I tag a task to more than one client?', a: 'No. A task has one client tag. If the work is for several clients, create a task for each.' },
+      { q: 'What happens to the tag if I delete the client?', a: 'The task stays on the board and the client tag is removed.' }
     ],
     relatedLinks: [
       { title: 'Task Boards overview', href: '/docs/tasks' },
@@ -471,7 +442,7 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
     slug: 'meetings',
     title: 'Meetings & Calendar',
     metaTitle: 'Meetings & Calendar — Clienter Docs',
-    metaDescription: 'Schedule and manage client meetings in Clienter. View your calendar, link meetings to leads, integrate with Google Calendar, and set automated reminders.',
+    metaDescription: 'Schedule and manage client meetings in Clienter. See them in a list, week, or month view, and link them to clients, projects, and leads.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Meetings', href: '/docs/meetings' },
@@ -481,30 +452,29 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
         id: 'overview',
         heading: 'Meetings in Clienter',
         level: 2,
-        content: 'The Meetings module in Clienter gives you a dedicated calendar to schedule and track every client interaction. Create meetings with a title, date, time, attendees, and notes. Meetings can be linked to leads in your CRM so your sales pipeline stays connected to your calendar.',
+        content: 'Clienter keeps your meetings next to the client, project, or lead they are about. You can schedule a call, invite people, add a meeting link, and get a reminder before it starts.'
       },
       {
         id: 'calendar-view',
-        heading: 'Calendar view',
+        heading: 'Calendar views',
         level: 2,
-        content: 'View your meetings in a monthly, weekly, or daily calendar layout. Click any meeting on the calendar to see details, edit the event, or add notes. The calendar supports drag-and-drop rescheduling — grab a meeting and move it to a new time slot.',
-        callout: { type: 'tip', text: 'Switch to the "Agenda" view for a simple chronological list of upcoming meetings.' },
+        content: 'The Meetings page has three views: a list of upcoming meetings, a week, and a month. If the workspace owner has connected Google Calendar, their Google events appear too. Only the owner can see those, and they can be hidden.'
       },
       {
         id: 'quick-actions',
         heading: 'Quick actions',
         level: 2,
-        content: 'From the calendar view, click any empty time slot to quickly create a new meeting. Right-click a meeting for options including reschedule, cancel, add notes, and copy meeting link. Cancelled meetings are struck through on the calendar and excluded from reminder notifications.',
+        content: 'Click a meeting to see its details. From there you can join the call, edit the meeting, or cancel it. When a meeting is in progress, a banner at the top of the page lets you join it.'
       },
       {
         id: 'meeting-notes',
-        heading: 'Meeting notes',
+        heading: 'Notes and recordings',
         level: 2,
-        content: 'Each meeting has a notes field where you can capture agendas, discussion points, and action items. Notes are saved automatically and can be viewed later from the meeting detail or the linked lead\'s profile. Notes support basic text formatting.',
-      },
+        content: 'Add an agenda in the Description field when you schedule a meeting. Afterward you can share notes and a recording link with the client. They see both in their client portal, under Meetings.'
+      }
     ],
     faqs: [
-      { q: 'Can I see my team members\' meetings?', a: 'Yes. Use the team calendar view to overlay your schedule with your team. Each member\'s meetings are shown in a different color.' },
+      { q: 'Can my team members see meetings?', a: 'A team member needs the Meetings permission. They then see the meetings for the projects they work on, or for all projects if you allow that.' }
     ],
     relatedLinks: [
       { title: 'Creating & managing meetings', href: '/docs/meetings/scheduling' },
@@ -518,7 +488,7 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
     slug: 'meetings/scheduling',
     title: 'Creating & Managing Meetings',
     metaTitle: 'Creating & Managing Meetings — Clienter Docs',
-    metaDescription: 'Learn how to create, edit, reschedule, and cancel meetings in Clienter. Add attendees, set video call links, and attach meeting agendas.',
+    metaDescription: 'Learn how to create, edit, reschedule, and cancel meetings in Clienter, add attendees, and include a video call link.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Meetings', href: '/docs/meetings' },
@@ -529,36 +499,36 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
         id: 'create-meeting',
         heading: 'Creating a meeting',
         level: 2,
-        content: 'Click the "+ New Meeting" button in the Meetings section or click an empty slot on the calendar. Fill in the title, date, start and end time, and add attendees from your contacts or team members.',
+        content: 'Schedule a meeting from the Meetings page.',
         steps: [
-          'Navigate to Meetings in the sidebar.',
-          'Click "+ New Meeting" or click an empty calendar slot.',
-          'Enter the meeting title and description.',
-          'Set the date, start time, and end time.',
-          'Add attendees by searching contacts or team members.',
-          'Optionally add a video call link or meeting location.',
-          'Click "Create Meeting".',
+          'Open Meetings and choose to schedule a new meeting.',
+          'Enter a title.',
+          'Choose the client and project if the meeting is about one.',
+          'Set the date, time, and duration.',
+          'Add attendees by email, or pick people from your team.',
+          'Add a description, a meeting link, and a reminder time.',
+          'Save the meeting.'
         ],
+        callout: { type: 'info', text: 'You can also start from the page of a client, a project, or a lead. The meeting is then linked to it for you.' }
       },
       {
         id: 'editing',
         heading: 'Editing and rescheduling',
         level: 2,
-        content: 'Click any meeting on the calendar to open its detail view. Edit any field and click "Save". To reschedule, either update the date and time fields directly or drag the meeting to a new slot on the calendar. Attendees are notified of changes automatically if notifications are enabled.',
+        content: 'Open the meeting and click Edit to change any detail, including the date and time. If the meeting is in Google Calendar, it is updated there and Google emails the attendees.'
       },
       {
         id: 'cancel',
         heading: 'Cancelling a meeting',
         level: 2,
-        content: 'Open the meeting detail and click "Cancel Meeting". You can optionally send a cancellation notification to attendees. Cancelled meetings remain on the calendar with a strikethrough but are excluded from reminders and upcoming-meeting lists.',
-        callout: { type: 'info', text: 'Cancelling a meeting in Clienter does not automatically cancel it on Google Calendar. If the meeting is synced, cancel it in Google Calendar separately or let the sync handle it based on your sync settings.' },
+        content: 'Open the meeting and cancel it. It leaves your calendar and its reminder stops. If it is in Google Calendar, it is removed there and Google emails the attendees.'
       },
       {
         id: 'video-links',
         heading: 'Adding video call links',
         level: 2,
-        content: 'Paste a Google Meet, Zoom, or Microsoft Teams link into the "Video Call" field when creating or editing a meeting. The link appears as a clickable button in the meeting detail, making it easy for attendees to join. With the Google Calendar integration on Pro or Ultra, Google Meet links can be generated automatically.',
-      },
+        content: 'If Google Calendar is connected, Clienter can create a Google Meet link for the meeting. You can also paste a link from any other service, such as Zoom.'
+      }
     ],
     relatedLinks: [
       { title: 'Google Calendar integration', href: '/docs/meetings/google-calendar' },
@@ -570,58 +540,55 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
     slug: 'meetings/google-calendar',
     title: 'Google Calendar + Meet Integration',
     metaTitle: 'Google Calendar & Meet Integration — Clienter Docs',
-    metaDescription: 'Sync your Clienter meetings with Google Calendar and auto-generate Google Meet links. Available on Pro and Ultra plans.',
+    metaDescription: 'Add Clienter meetings to Google Calendar with Google Meet links, and see your Google events in Clienter. Available on every plan, including Free.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Meetings', href: '/docs/meetings' },
       { label: 'Google Calendar', href: '/docs/meetings/google-calendar' },
     ],
-    planBadge: 'Pro',
+    planBadge: 'Free',
     sections: [
       {
         id: 'overview',
         heading: 'What the integration does',
         level: 2,
-        content: 'The Google Calendar integration syncs meetings between Clienter and your Google Calendar in both directions. Meetings you create in Clienter appear on your Google Calendar, and events from Google Calendar are shown in your Clienter calendar. Google Meet links can be generated automatically when you create a meeting in Clienter.',
-        callout: { type: 'info', text: 'This integration is available on Pro and Ultra plans. Free plan users can still manually paste Google Meet links into meetings.' },
+        content: 'Meetings you create in Clienter are added to your Google Calendar, with a Google Meet link if you want one. Events from your Google Calendar show up in Clienter too, so you can see your whole schedule in one place.',
+        callout: { type: 'info', text: 'This integration is available on every plan, including Free.' }
       },
       {
         id: 'setup',
         heading: 'Connecting your Google account',
         level: 2,
-        content: 'Go to Settings > Integrations > Google Calendar and click "Connect Google Account". You will be redirected to Google to authorize Clienter. Grant the requested permissions and you will be redirected back to Clienter with the integration active.',
+        content: 'The workspace owner connects the calendar.',
         steps: [
-          'Navigate to Settings > Integrations.',
-          'Find Google Calendar and click "Connect".',
-          'Sign in to your Google account and authorize Clienter.',
-          'Choose which Google calendars to sync.',
-          'Click "Save" to activate the integration.',
-        ],
+          'Go to Settings > Integrations.',
+          'Find Google Calendar, tick the consent box, and connect.',
+          'Sign in to your Google account and allow access to calendar events.',
+          'You are sent back to Clienter, and your Google events start to appear.'
+        ]
       },
       {
         id: 'sync-settings',
-        heading: 'Sync direction and conflict handling',
+        heading: 'What syncs, and in which direction',
         level: 2,
-        content: 'You can choose one-way sync (Clienter to Google only, or Google to Clienter only) or two-way sync. In two-way mode, if the same meeting is edited in both places, the most recent edit wins. Sync runs every few minutes and can also be triggered manually from the calendar toolbar.',
-        planBadge: 'Pro',
+        content: 'Meetings you create, edit, or cancel in Clienter are updated in Google Calendar. Events from Google are read about every 15 minutes and shown in Clienter as read-only entries that only you can see. To change a Clienter meeting, change it in Clienter, because edits made to it in Google are not copied back. Clienter uses the main calendar of the account you connect.'
       },
       {
         id: 'meet-links',
-        heading: 'Auto-generating Google Meet links',
+        heading: 'Google Meet links',
         level: 2,
-        content: 'Enable "Auto-generate Meet link" in your Google Calendar integration settings. When turned on, every new meeting created in Clienter that includes at least one attendee will automatically have a Google Meet link attached. Attendees see the link in their calendar invite and in the Clienter meeting detail.',
-        planBadge: 'Pro',
+        content: 'The Google Meet option is on by default when you create a meeting. The link is added to the meeting in Clienter and to the calendar invite. Google emails the invite to everyone whose email address you added.'
       },
       {
         id: 'disconnect',
         heading: 'Disconnecting the integration',
-        level: 3,
-        content: 'Go to Settings > Integrations > Google Calendar and click "Disconnect". Existing meetings remain in both Clienter and Google Calendar but will no longer sync. You can reconnect at any time.',
-      },
+        level: 2,
+        content: 'Go to Settings > Integrations and disconnect Google Calendar. Meetings already in your calendar stay there, but new ones no longer sync. You can reconnect at any time.'
+      }
     ],
     faqs: [
-      { q: 'Does the integration work with Google Workspace (G Suite) accounts?', a: 'Yes. Both personal Gmail and Google Workspace accounts are supported.' },
-      { q: 'Will deleting a meeting in Google Calendar also delete it in Clienter?', a: 'With two-way sync enabled, yes. The deletion syncs to Clienter within a few minutes.' },
+      { q: 'Do my teammates need to connect their calendars?', a: 'No. Only the workspace owner connects. Add a teammate\'s email to a meeting and Google sends them the invite.' },
+      { q: 'Will deleting an event in Google Calendar also delete it in Clienter?', a: 'If the event came from Google, its copy in Clienter is removed at the next sync. A meeting made in Clienter has to be cancelled in Clienter.' }
     ],
     relatedLinks: [
       { title: 'Creating & managing meetings', href: '/docs/meetings/scheduling' },
@@ -633,7 +600,7 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
     slug: 'meetings/reminders',
     title: 'Meeting Reminders & Notifications',
     metaTitle: 'Meeting Reminders & Notifications — Clienter Docs',
-    metaDescription: 'Set up automated meeting reminders in Clienter. Get notified via push notification, email, or both before your meetings start.',
+    metaDescription: 'How meeting reminders work in Clienter: the default timing, how to change it for all meetings or a single meeting, and where the reminders appear.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Meetings', href: '/docs/meetings' },
@@ -644,37 +611,30 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
         id: 'default-reminders',
         heading: 'Default reminders',
         level: 2,
-        content: 'Clienter sends a reminder notification 30 minutes before every meeting by default. This applies to all meetings you create or are added to as an attendee. Default reminders are delivered as in-app notifications.',
+        content: 'Clienter reminds you 15 minutes before every meeting by default. The reminder appears in your in-app notifications, and as a push notification on devices where you have turned push on.',
       },
       {
         id: 'custom-reminders',
         heading: 'Customizing reminder timing',
         level: 2,
-        content: 'You can change the default reminder timing in Settings > Notifications > Meetings. Choose from 5 minutes, 15 minutes, 30 minutes, 1 hour, or 1 day before. You can also set multiple reminders (e.g. 1 day before and 30 minutes before) to ensure you never miss a meeting.',
-        steps: [
-          'Go to Settings > Notifications > Meetings.',
-          'Click "Add Reminder" or edit the existing one.',
-          'Select the timing (e.g. 15 minutes before).',
-          'Choose the delivery channel: in-app, email, or both.',
-          'Click "Save".',
-        ],
+        content: 'You can change the default reminder time in Settings. New meetings you create start with that time.',
       },
       {
         id: 'channels',
         heading: 'Notification channels',
         level: 2,
-        content: 'Meeting reminders can be delivered via in-app push notifications, email, or both. If you are offline when a push notification is sent, Clienter will fall back to email delivery to make sure you receive the reminder. Configure your preferred channels in notification settings.',
-        callout: { type: 'tip', text: 'Enable both push and email notifications for important client meetings to ensure you never miss them, even if you are away from the app.' },
+        content: 'Meeting reminders always appear in your in-app notifications. If push notifications are enabled on your device, you also get a push. Push depends on your browser or phone, so keep it allowed for Clienter if you rely on it.',
+        callout: { type: 'tip', text: 'Install the app on your phone and allow notifications so reminders reach you when you are away from your desk.' },
       },
       {
         id: 'per-meeting',
         heading: 'Per-meeting reminder overrides',
         level: 3,
-        content: 'Override the default reminder for a specific meeting by opening the meeting detail and setting a custom reminder in the "Reminder" field. This only affects the selected meeting and does not change your global settings.',
+        content: 'Set the reminder for one meeting when you create or edit it. Choose 5, 10, 15, or 30 minutes, 1 hour, or 1 day before. This only affects that meeting.',
       },
     ],
     faqs: [
-      { q: 'Do attendees also receive reminders?', a: 'Team members who are attendees receive reminders based on their own notification settings. External attendees (clients) receive email reminders if they have email notifications enabled in their portal.' },
+      { q: 'Do attendees also receive reminders?', a: 'Team members who are attendees are reminded inside Clienter. Clienter does not email meeting reminders.' },
     ],
     relatedLinks: [
       { title: 'Notification settings', href: '/docs/messaging/notifications' },
@@ -686,7 +646,7 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
     slug: 'meetings/lead-meetings',
     title: 'Meetings Linked to Leads',
     metaTitle: 'Meetings Linked to Leads — Clienter Docs',
-    metaDescription: 'Link Clienter meetings to leads in your CRM to keep your sales pipeline and calendar connected. View all meetings from a lead\'s profile.',
+    metaDescription: 'Schedule meetings with a lead from inside the lead in Clienter, and see every upcoming and past call with them in one place.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Meetings', href: '/docs/meetings' },
@@ -697,38 +657,32 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
         id: 'why-link',
         heading: 'Why link meetings to leads?',
         level: 2,
-        content: 'Linking a meeting to a lead creates a timeline of interactions in the lead\'s CRM profile. You can see when you last met, what was discussed (via meeting notes), and when the next meeting is — all without leaving the CRM. This context helps you move leads through your sales pipeline more effectively.',
+        content: 'A deal often takes several calls. When the meetings are on the lead, you can see what is coming up and what has already happened without searching your calendar.'
       },
       {
         id: 'linking',
-        heading: 'How to link a meeting to a lead',
+        heading: 'How to schedule a meeting with a lead',
         level: 2,
-        content: 'When creating or editing a meeting, use the "Link to Lead" field to search for and select a lead from your CRM. The meeting then appears in the lead\'s activity timeline alongside emails, notes, and status changes.',
+        content: 'Start from the lead and the meeting is linked to it.',
         steps: [
-          'Create or edit a meeting.',
-          'Click the "Link to Lead" field.',
-          'Search for the lead by name, email, or company.',
-          'Select the lead.',
-          'Save the meeting.',
+          'Open the lead.',
+          'Find the Meetings section and click "Schedule".',
+          'Check the title and the attendees. The name and email address of the lead are filled in for you.',
+          'Set the date, time, and duration.',
+          'Save the meeting.'
         ],
+        callout: { type: 'tip', text: 'Remove the email address of the lead from the attendees if the call is only for your team.' }
       },
       {
         id: 'lead-profile',
-        heading: 'Viewing meetings from a lead profile',
+        heading: 'Viewing meetings on a lead',
         level: 2,
-        content: 'Open a lead\'s profile in the CRM and navigate to the "Meetings" tab or scroll to the activity timeline. All linked meetings appear chronologically with their status (upcoming, completed, cancelled), title, and notes. Click any meeting to open its full detail.',
-        callout: { type: 'tip', text: 'Use meeting notes to record action items during client calls. They become a searchable history on the lead\'s profile.' },
-      },
-      {
-        id: 'unlinking',
-        heading: 'Unlinking a meeting',
-        level: 3,
-        content: 'To unlink a meeting from a lead, open the meeting detail, click the linked lead\'s name, and select "Remove Link". The meeting remains on your calendar but is no longer associated with the lead\'s profile.',
-      },
+        content: 'The Meetings section of the lead lists upcoming meetings first, then past ones. You can join, edit, or cancel a meeting from there. The same meeting also appears on the Meetings page.'
+      }
     ],
     faqs: [
-      { q: 'Can I link one meeting to multiple leads?', a: 'Currently, each meeting can be linked to one lead. If a meeting involves multiple leads, link it to the primary lead and mention the others in the meeting notes.' },
-      { q: 'Does linking a meeting to a lead automatically add them as an attendee?', a: 'No. Linking and attendees are independent. You can link a meeting to a lead for CRM tracking without inviting them.' },
+      { q: 'Can I link one meeting to several leads?', a: 'No. A meeting belongs to one lead.' },
+      { q: 'Is the lead invited automatically?', a: 'Their email address is added to the attendees for you, and you can remove it before you save. Google emails the invite if Google Calendar is connected.' }
     ],
     relatedLinks: [
       { title: 'Meetings & Calendar overview', href: '/docs/meetings' },
@@ -742,7 +696,7 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
     slug: 'messaging',
     title: 'Messaging & Chat',
     metaTitle: 'Messaging & Chat — Clienter Docs',
-    metaDescription: 'Communicate with your team and clients using Clienter\'s built-in messaging. Real-time chat with typing indicators, file sharing, and client portal access.',
+    metaDescription: 'Chat with your team and clients inside Clienter. Send files and voice messages, create groups, and talk to clients in their portal.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Messaging', href: '/docs/messaging' },
@@ -752,34 +706,32 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
         id: 'overview',
         heading: 'Messaging in Clienter',
         level: 2,
-        content: 'Clienter includes a built-in messaging system for real-time communication with your team and clients. Send direct messages, create group chats for projects, share files, and keep conversations connected to your workflow — no need to switch between a separate chat app and your project management tool.',
+        content: 'Messages keeps your team and client conversations in Clienter. You can chat one to one, create a group, and talk to clients who sign in to the client portal.'
       },
       {
         id: 'key-features',
         heading: 'Key features',
         level: 2,
-        content: 'Messaging in Clienter includes real-time message delivery, typing indicators, read receipts, file attachments, group conversations, direct messages, and client portal access. Offline users receive push notification and email fallback so no message is missed.',
+        content: 'You can reply to a message, react with an emoji, mention people with @, pin a message, and send files or voice messages of up to 5 minutes. You can edit your own message for 15 minutes after you send it, and delete it for everyone within 48 hours.'
       },
       {
         id: 'getting-started',
         heading: 'Getting started',
         level: 2,
-        content: 'Open the Messaging section from the left sidebar. Your conversations appear on the left and the active chat on the right. Click "+ New Chat" to start a direct message or create a group conversation.',
+        content: 'Send your first message in a few steps.',
         steps: [
-          'Click "Messaging" in the sidebar.',
-          'Click "+ New Chat".',
-          'Select "Direct Message" or "Group Chat".',
-          'Add participants from your team or client contacts.',
-          'Type your message and press Enter to send.',
-        ],
+          'Open Messages in the sidebar.',
+          'Click the new chat button.',
+          'Choose a teammate or a client, or switch to the group tab.',
+          'Type your message and send it.'
+        ]
       },
       {
         id: 'search',
         heading: 'Searching messages',
         level: 2,
-        content: 'Use the search bar at the top of the Messaging section to find messages by keyword, sender, or date range. Search results highlight matching text and link directly to the message in its conversation.',
-        callout: { type: 'tip', text: 'Type "from:name" in search to find messages from a specific person across all conversations.' },
-      },
+        content: 'Use the search box at the top of Messages to find chats and messages. You can also filter the list to unread, client, team, or group chats.'
+      }
     ],
     relatedLinks: [
       { title: 'Group chats & DMs', href: '/docs/messaging/conversations' },
@@ -794,7 +746,7 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
     slug: 'messaging/conversations',
     title: 'Group Chats & DMs',
     metaTitle: 'Group Chats & Direct Messages — Clienter Docs',
-    metaDescription: 'Create group conversations for project teams and direct messages for one-on-one communication in Clienter. Manage participants and conversation settings.',
+    metaDescription: 'Start one-to-one chats and project groups in Clienter. Learn how to add or remove people, mute a chat, and leave a group.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Messaging', href: '/docs/messaging' },
@@ -805,38 +757,39 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
         id: 'direct-messages',
         heading: 'Direct messages',
         level: 2,
-        content: 'Direct messages (DMs) are private, one-on-one conversations between you and another person — either a team member or a client. Click "+ New Chat" and select a single person to start a DM. Your DM history is preserved indefinitely and can be searched at any time.',
+        content: 'Click the new chat button in Messages and choose a teammate or a client. A client needs portal access before you can message them.'
       },
       {
         id: 'group-chats',
         heading: 'Creating a group chat',
         level: 2,
-        content: 'Group chats let you communicate with multiple people in a single conversation. Use them for project teams, departments, or any group of collaborators.',
+        content: 'A group can include your teammates and one client.',
         steps: [
-          'Click "+ New Chat" in the Messaging section.',
-          'Select "Group Chat".',
-          'Give the group a name (e.g. "Acme Corp — Website Project").',
-          'Add participants by searching for team members or clients.',
-          'Click "Create Group".',
+          'Click the new chat button and open the group tab.',
+          'Choose a project if you want its team and client filled in for you.',
+          'Give the group a name, and a description if you want one.',
+          'Pick the team members.',
+          'Add a client if they should be in the group.',
+          'Create the group.'
         ],
+        callout: { type: 'info', text: 'A client sees only the messages sent after they joined. The number of groups depends on your plan. See the pricing page.' }
       },
       {
         id: 'managing-groups',
-        heading: 'Managing group participants',
+        heading: 'Managing group members',
         level: 2,
-        content: 'Open a group chat and click the group name or info icon at the top to manage participants. You can add new members, remove existing ones, or change the group name and avatar. Only the group creator and workspace admins can remove participants.',
-        callout: { type: 'info', text: 'When a new member is added to a group, they can see the full message history from before they joined.' },
+        content: 'Click the name of the group to open its details. Group admins and the workspace owner can add or remove people and change the name and description.'
       },
       {
         id: 'muting',
-        heading: 'Muting and leaving conversations',
-        level: 3,
-        content: 'Mute a conversation to stop receiving notifications for it without leaving. Open the conversation menu and select "Mute" — you can choose to mute for 1 hour, 8 hours, 1 day, or until you unmute. To leave a group chat, select "Leave Group" from the same menu.',
-      },
+        heading: 'Muting, archiving, and leaving',
+        level: 2,
+        content: 'You can mute a chat for 8 hours, for a week, or always. You can also pin a chat to the top of the list or archive it. You can leave a group from its details. A direct message cannot be left, but you can archive it.'
+      }
     ],
     faqs: [
-      { q: 'Is there a limit on group chat participants?', a: 'Group chats can include up to 50 participants.' },
-      { q: 'Can I convert a DM into a group chat?', a: 'Not directly. Create a new group chat and add both the existing DM participant and the additional people.' },
+      { q: 'Can a group include more than one client?', a: 'No. A group can include people from one client only, so clients never see each other.' },
+      { q: 'Can I turn a direct message into a group?', a: 'No. Create a new group and add the people you need.' }
     ],
     relatedLinks: [
       { title: 'Real-time messaging', href: '/docs/messaging/realtime' },
@@ -847,8 +800,8 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
   'messaging/realtime': {
     slug: 'messaging/realtime',
     title: 'Real-Time Messaging',
-    metaTitle: 'Real-Time Messaging — Typing Indicators & Read Receipts — Clienter Docs',
-    metaDescription: 'Experience real-time communication in Clienter with instant message delivery, typing indicators, read receipts, and online presence.',
+    metaTitle: 'Typing Indicators & Read Receipts — Clienter Docs',
+    metaDescription: 'How live chat works in Clienter: when messages arrive, what the ticks mean, and how to see who is typing or online.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Messaging', href: '/docs/messaging' },
@@ -857,29 +810,28 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
     sections: [
       {
         id: 'instant-delivery',
-        heading: 'Instant message delivery',
+        heading: 'Message delivery',
         level: 2,
-        content: 'Messages in Clienter are delivered in real time using a persistent WebSocket connection. When you send a message, it appears in the recipient\'s chat window instantly without any page refresh. If the connection is momentarily lost, messages queue locally and send automatically when the connection restores.',
+        content: 'New messages appear in an open chat without a refresh. If a message cannot be sent, it is marked as not sent and you can tap it to try again.'
       },
       {
         id: 'typing-indicators',
         heading: 'Typing indicators',
         level: 2,
-        content: 'When someone is typing a message in a conversation you are viewing, you will see a subtle "typing..." indicator below the message input. In group chats, the indicator shows who is typing (e.g. "Sarah is typing..."). Typing indicators disappear after a few seconds of inactivity.',
+        content: 'When someone is typing, their name appears at the top of the chat.'
       },
       {
         id: 'read-receipts',
         heading: 'Read receipts',
         level: 2,
-        content: 'Messages show delivery and read status with small indicators. A single checkmark means the message was delivered to the server. A double checkmark means the recipient has opened the conversation and seen the message. In group chats, read receipts show how many participants have seen the message.',
-        callout: { type: 'info', text: 'You can disable read receipts for your account in Settings > Privacy. When disabled, others will not see when you have read their messages, and you will not see their read status either.' },
+        content: 'Ticks on your message show that it was sent, delivered, and read. In a group, it counts as read once everyone has read it.'
       },
       {
         id: 'online-presence',
-        heading: 'Online presence',
+        heading: 'Online status',
         level: 2,
-        content: 'A green dot next to a user\'s avatar indicates they are currently online in Clienter. An orange dot means they were recently active (within the last 15 minutes). No dot means they are offline. Presence status updates in real time across the messaging interface.',
-      },
+        content: 'At the top of a direct message you can see if the other person is online, or when they were last seen.'
+      }
     ],
     relatedLinks: [
       { title: 'Messaging overview', href: '/docs/messaging' },
@@ -891,7 +843,7 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
     slug: 'messaging/attachments',
     title: 'File Sharing in Chat',
     metaTitle: 'File Sharing in Chat — Clienter Docs',
-    metaDescription: 'Share files, images, and documents directly in Clienter chat conversations. Preview images inline and download attachments from any conversation.',
+    metaDescription: 'Send photos, videos, documents, and voice messages in Clienter chat, and find every file shared in a conversation.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Messaging', href: '/docs/messaging' },
@@ -902,34 +854,32 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
         id: 'sharing-files',
         heading: 'Sharing files in a conversation',
         level: 2,
-        content: 'Click the attachment (paperclip) icon in the message input bar, or drag and drop files directly into the chat window. You can attach a message along with the file. Multiple files can be sent at once.',
+        content: 'You can send up to 10 files at once.',
         steps: [
-          'Open a conversation.',
-          'Click the paperclip icon or drag files into the chat.',
-          'Select one or more files from your device.',
-          'Optionally type a message to accompany the files.',
-          'Press Enter or click Send.',
-        ],
+          'Open the conversation.',
+          'Click the attach button, or drag the files into the chat.',
+          'Wait for the upload to finish.',
+          'Add a message if you want to, then send.'
+        ]
       },
       {
         id: 'supported-types',
-        heading: 'Supported file types and limits',
+        heading: 'File types and limits',
         level: 2,
-        content: 'You can share images (PNG, JPG, GIF, WebP, SVG), documents (PDF, DOCX, XLSX, PPTX), archives (ZIP, RAR), and other common file types. The maximum file size per attachment is 25 MB. Storage used by chat attachments counts toward your workspace storage quota.',
-        callout: { type: 'warning', text: 'Executable files (.exe, .bat, .sh) are blocked for security reasons.' },
+        content: 'You can send images, videos, audio, and common documents. Some file types are blocked for safety, including SVG. The largest file you can send depends on your plan, and files count toward your workspace storage. See the pricing page for plan details.'
       },
       {
         id: 'previews',
-        heading: 'Inline previews',
+        heading: 'Previews',
         level: 2,
-        content: 'Images display as inline previews in the chat. Click an image to view it full-screen with zoom controls. PDFs show a thumbnail preview with a "View" button to open the built-in PDF reader. Other file types show a file icon with the name and size.',
+        content: 'Images and videos open in a viewer inside the chat. Voice messages play in the chat. Other files are downloaded.'
       },
       {
         id: 'managing',
-        heading: 'Downloading and managing attachments',
-        level: 3,
-        content: 'Click the download icon on any attachment to save it to your device. To find all files shared in a conversation, click the info icon at the top of the chat and open the "Files" tab. This gives you a chronological list of every attachment in that conversation.',
-      },
+        heading: 'Finding shared files',
+        level: 2,
+        content: 'Click the name of the chat and open "Media & files" to see everything shared in it. You can also save a file from a client chat to the files of that client.'
+      }
     ],
     relatedLinks: [
       { title: 'Task file attachments', href: '/docs/tasks/files' },
@@ -941,7 +891,7 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
     slug: 'messaging/portal-chat',
     title: 'Client Portal Messaging',
     metaTitle: 'Client Portal Messaging — Clienter Docs',
-    metaDescription: 'Let clients message you directly from the Clienter Client Portal. Conversations sync with your messaging inbox for seamless communication.',
+    metaDescription: 'Clients can message you from the Clienter client portal, and you reply from Messages. Learn how to turn it on and who can see the chat.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Messaging', href: '/docs/messaging' },
@@ -952,37 +902,37 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
         id: 'what-is-portal-chat',
         heading: 'What is Client Portal messaging?',
         level: 2,
-        content: 'Client Portal messaging allows your clients to send you messages directly from their portal at app.clienter.co.in. These conversations appear in your Messaging inbox alongside team chats, so you manage all communication from one place. Clients see only their conversations with you — they cannot see your internal team chats.',
+        content: 'Clients who have portal access can write to you from the Messages page of their portal. Their messages arrive in your Messages, next to your team chats.'
       },
       {
         id: 'how-it-works',
         heading: 'How it works',
         level: 2,
-        content: 'When a client logs into their portal, they see a "Messages" section with their existing conversations and a button to start a new one. Messages sent from the portal are delivered to your Clienter inbox in real time. You reply from your inbox and the client sees your response in their portal.',
-        callout: { type: 'tip', text: 'Client portal conversations are labeled with a "Portal" badge in your inbox so you can easily distinguish them from internal team chats.' },
+        content: 'Each client has one main conversation with your agency. A client can also chat with the team members who work on their projects, and take part in a group if you add them to it.',
+        callout: { type: 'info', text: 'The workspace owner can read every conversation that includes a client.' }
       },
       {
         id: 'enabling',
         heading: 'Enabling portal messaging for a client',
         level: 2,
-        content: 'Portal messaging is enabled by default for all clients who have portal access. To restrict messaging for a specific client, go to their profile in the CRM, open the "Portal Access" tab, and toggle "Allow Messaging" off.',
+        content: 'Messaging comes with portal access. There is no separate switch for it.',
         steps: [
-          'Open the client\'s profile in the CRM.',
-          'Navigate to the "Portal Access" tab.',
-          'Toggle "Allow Messaging" on or off.',
-          'Click "Save".',
-        ],
+          'Open the client.',
+          'Go to the Client Portal tab.',
+          'Turn on portal access and send the client their login.',
+          'Click Message on the client page to start the chat.'
+        ]
       },
       {
         id: 'notifications',
         heading: 'Notifications for portal messages',
-        level: 3,
-        content: 'You receive the same notifications for portal messages as for any other chat message — in-app push and email fallback for offline users. Clients receive email notifications when you reply if they are not actively viewing the portal.',
-      },
+        level: 2,
+        content: 'You are notified when a client writes to you, and the client is notified when you reply. See the notifications page for how this works.'
+      }
     ],
     faqs: [
-      { q: 'Can clients send files through portal messaging?', a: 'Yes. Clients can attach files up to 25 MB per message, following the same file type restrictions as regular chat.' },
-      { q: 'Can I assign a portal conversation to a team member?', a: 'Not directly. Add the team member to the conversation as a participant so they can see and respond to the client.' },
+      { q: 'Can clients send files?', a: 'Yes. Clients can send files in the same way as your team.' },
+      { q: 'Can a team member reply to a client?', a: 'Yes. The workspace owner can add team members to the main conversation with a client.' }
     ],
     relatedLinks: [
       { title: 'Sharing boards with clients', href: '/docs/tasks/sharing' },
@@ -993,9 +943,9 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
 
   'messaging/notifications': {
     slug: 'messaging/notifications',
-    title: 'Push & Email Notification Fallback',
-    metaTitle: 'Chat Notifications — Push & Email Fallback — Clienter Docs',
-    metaDescription: 'Never miss a message in Clienter. Get real-time push notifications when online and automatic email fallback when offline.',
+    title: 'Chat Notifications: Push & Email',
+    metaTitle: 'Chat Notifications: Push & Email — Clienter Docs',
+    metaDescription: 'How Clienter tells you about new chat messages: push notifications first, then an email if a message stays unread for two days.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Messaging', href: '/docs/messaging' },
@@ -1006,47 +956,42 @@ export const TASKS_MEETINGS_MESSAGING_DOCS: Record<string, DocPage> = {
         id: 'how-it-works',
         heading: 'How notifications work',
         level: 2,
-        content: 'Clienter uses a two-tier notification system to ensure you never miss an important message. When you are online and have the app open (or have browser notifications enabled), you receive real-time push notifications. When you are offline or have been inactive for more than 5 minutes, Clienter sends an email notification to your registered email address as a fallback.',
+        content: 'When someone messages you, Clienter sends a push notification to the devices where you turned push on. You do not get one for a chat that you have open.'
       },
       {
         id: 'push-notifications',
         heading: 'Push notifications',
         level: 2,
-        content: 'Push notifications appear in your browser or device notification center. They include the sender\'s name, a preview of the message, and a link that takes you directly to the conversation. To enable browser push notifications, click "Allow" when prompted by your browser, or enable them in Settings > Notifications.',
-        callout: { type: 'info', text: 'Push notifications require browser notification permissions. If you dismissed the permission prompt, you can re-enable it in your browser\'s site settings for app.clienter.co.in.' },
+        content: 'Allow notifications when your browser or the mobile app asks. If you blocked them before, allow them again in the settings of your browser or phone.'
       },
       {
         id: 'email-fallback',
-        heading: 'Email fallback for offline users',
+        heading: 'Email for unread messages',
         level: 2,
-        content: 'When you are offline and receive a message, Clienter waits 5 minutes and then sends an email digest to your registered email address. The email includes the sender, message preview, and a direct link to the conversation. If multiple messages arrive while you are offline, they are batched into a single email to avoid inbox clutter.',
+        content: 'If a message stays unread for 48 hours, Clienter sends an email about that conversation. Muted and archived chats are left out. Every email has an unsubscribe link.'
       },
       {
         id: 'customizing',
-        heading: 'Customizing notification preferences',
+        heading: 'Turning message notifications off',
         level: 2,
-        content: 'Fine-tune what triggers a notification and how it is delivered.',
+        content: 'You can switch chat notifications on or off for your account.',
         steps: [
-          'Go to Settings > Notifications.',
-          'Toggle push notifications on or off.',
-          'Toggle email fallback on or off.',
-          'Choose which events trigger notifications: all messages, only DMs, only mentions, or none.',
-          'Set quiet hours to suppress notifications during specific times.',
-          'Click "Save".',
-        ],
-        callout: { type: 'tip', text: 'Set quiet hours (e.g. 10 PM to 8 AM) to suppress notifications during non-working hours. Messages are still delivered and will be waiting when you return.' },
+          'Open Settings.',
+          'Go to Notifications.',
+          'Find "New messages" and change the switch.'
+        ]
       },
       {
         id: 'per-conversation',
-        heading: 'Per-conversation notification settings',
-        level: 3,
-        content: 'Mute specific conversations to stop receiving notifications for them without changing your global settings. Open the conversation menu and select "Mute". You can mute for a set duration or indefinitely. Muted conversations still show unread badges but do not trigger push or email notifications.',
-      },
+        heading: 'Muting one conversation',
+        level: 2,
+        content: 'Mute a chat for 8 hours, for a week, or always from its menu in the list. You are still notified if someone mentions you in it.'
+      }
     ],
     faqs: [
-      { q: 'Can I get SMS notifications instead of email?', a: 'SMS notifications are not currently supported. Email and push notifications are the available channels.' },
-      { q: 'Do clients receive notifications for portal messages?', a: 'Yes. Clients receive email notifications when they have a new message and are not currently active in the portal.' },
-      { q: 'How do I contact support if I am not receiving notifications?', a: 'Email support@clienter.co.in with your account email and a description of the issue. Include your browser and device information.' },
+      { q: 'Can I get SMS notifications?', a: 'No. Clienter uses push notifications and email.' },
+      { q: 'Do clients get notifications?', a: 'Yes. Clients get push notifications if they allow them, and an email when a message stays unread for 48 hours.' },
+      { q: 'What if I do not get notifications?', a: 'Check that notifications are allowed in your browser or phone settings and that the chat is not muted. If that does not help, email support@clienter.co.in.' }
     ],
     relatedLinks: [
       { title: 'Meeting reminders', href: '/docs/meetings/reminders' },

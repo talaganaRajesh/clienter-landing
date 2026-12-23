@@ -14,7 +14,7 @@ export const WEBSITE_MAINTENANCE_AGENCIES: AudiencePageConfig = {
   audience: 'Website maintenance agencies',
   metaTitle: 'Software for Website Maintenance & Care Plan Agencies',
   metaDescription:
-    'Run website care plans and AMCs in one place — recurring invoices, tracked support requests, renewal dates, per-client profitability and a client portal. Free to start.',
+    'Run website care plans and AMCs in one place: recurring invoices, tracked support requests, renewal dates, profit per client and a client portal.',
   keywords: [
     'website maintenance agency software',
     'website care plan management',
@@ -27,7 +27,7 @@ export const WEBSITE_MAINTENANCE_AGENCIES: AudiencePageConfig = {
     'manage website maintenance clients',
     'web agency recurring revenue software',
   ],
-  ogTitle: 'Software for Website Maintenance & Care Plan Agencies — Clienter',
+  ogTitle: 'Software for website maintenance and care plan agencies',
   ogDescription:
     'Care plans, AMCs, support queues, renewals and recurring invoices in one workspace — with a portal where clients raise their own requests.',
   breadcrumbLabel: 'For Website Maintenance Agencies',
@@ -66,7 +66,7 @@ export const WEBSITE_MAINTENANCE_AGENCIES: AudiencePageConfig = {
       },
       {
         title: 'Plans that have never been repriced',
-        desc: 'The ₹3,000-a-month plan from three years ago now covers a bigger site, more plugins and more requests, and nobody has ever reviewed whether it still adds up.',
+        desc: 'The $50-a-month plan from three years ago now covers a bigger site, more plugins and more requests, and nobody has ever reviewed whether it still adds up.',
       },
       {
         title: 'No single number for recurring revenue',
@@ -84,7 +84,7 @@ export const WEBSITE_MAINTENANCE_AGENCIES: AudiencePageConfig = {
       },
       {
         title: '2. Let the recurring invoice raise itself',
-        desc: 'Monthly or annual invoices generated on schedule, GST-ready, with paid, pending and overdue visible at a glance across every plan.',
+        desc: 'Monthly or annual invoices, generated on schedule on Pro and Ultra, with paid, pending and overdue visible at a glance across every plan.',
       },
       {
         title: '3. Take requests through the portal',
@@ -133,8 +133,8 @@ export const WEBSITE_MAINTENANCE_AGENCIES: AudiencePageConfig = {
   pricing: {
     heading: 'Pricing that suits a growing book',
     body: [
-      'Free covers 3 clients and 5 projects with the whole product, including recurring invoices and client portals — enough to run your first care plans properly before you pay anything. Free forever, no card.',
-      'Pro at $19/month (₹399 in India) covers 20 clients, 40 projects and 5 team members with branded portals, which fits most agencies early in their retainer push. A book of thirty or more maintenance clients belongs on Ultra at $39/month (₹799 in India) — unlimited clients, projects and team members. Since billing isn’t per seat, adding support staff doesn’t add cost.',
+      'Free covers retainers, support tasks, invoices you raise yourself and a client portal for one client, enough to run your first care plans properly before you pay anything. Free forever, no card.',
+      'Pro at $19/month (₹399 in India) has higher limits, a branded portal for every client and retainer invoices that go out on their own, which fits most agencies early in their retainer push. A large book of maintenance clients belongs on Ultra at $39/month (₹799 in India), with unlimited clients, projects and team members. Billing isn’t per seat.',
     ],
   },
   faqHeading: 'Website maintenance agency FAQs',
@@ -161,6 +161,8 @@ export const WEBSITE_MAINTENANCE_AGENCIES: AudiencePageConfig = {
     { href: '/features/retainer-management', label: 'Retainer Management', desc: 'Recurring invoices and renewal tracking.' },
     { href: '/blog/wordpress-maintenance-plan-pricing', label: 'Maintenance Plan Pricing', desc: 'What to charge, what to include, and when to reprice.' },
     { href: '/blog/monthly-retainers-vs-project-pricing', label: 'Retainers vs Project Pricing', desc: 'Choosing the model that fits the work.' },
+    { href: '/client-management-software', label: 'Manage every care-plan client', desc: 'One record per site owner.' },
+    { href: '/blog/website-warranty-period', label: 'Website Warranty Period', desc: 'Where the free fixes stop and the care plan starts.' },
   ],
   ctaTitle: 'Make your maintenance book run itself',
   ctaSubtitle: 'Create a free account and put every care plan, request and renewal in one place.',

@@ -14,19 +14,20 @@ import { FAQS } from '@/lib/faq-data'
 export const metadata: Metadata = pageMetadata({
   title: 'Frequently Asked Questions',
   description:
-    'Answers to common questions about Clienter — pricing, GST invoicing, team management, data security, refunds, and more. Everything you need before you get started.',
+    'Answers to common questions about Clienter — plans and pricing, invoicing and GST, team management, data security, refunds and exporting your data.',
   path: '/faq',
   keywords: ['Clienter FAQ', 'freelancer software questions', 'invoice software help'],
 })
 
-// The 10 shared FAQs, sorted into readable categories. Indexes map to FAQS in
-// lib/faq-data.ts so the on-page copy and the FAQPage schema never drift.
+// The shared FAQs, sorted into readable categories. Indexes map to FAQS in
+// lib/faq-data.ts. Every index must appear exactly once: the FAQPage schema
+// covers all of FAQS, and it may only describe questions shown on the page.
 type Category = { id: string; icon: LucideIcon; title: string; items: typeof FAQS }
 const CATEGORIES: Category[] = [
-  { id: 'getting-started', icon: Rocket, title: 'Getting started', items: [FAQS[0], FAQS[1], FAQS[2], FAQS[8]] },
-  { id: 'pricing-billing', icon: CreditCard, title: 'Pricing & billing', items: [FAQS[3], FAQS[9]] },
-  { id: 'features', icon: Sparkles, title: 'Features & workflow', items: [FAQS[4], FAQS[5]] },
-  { id: 'data-security', icon: ShieldCheck, title: 'Data & security', items: [FAQS[6], FAQS[7]] },
+  { id: 'getting-started', icon: Rocket, title: 'Getting started', items: [FAQS[0], FAQS[1], FAQS[2], FAQS[10], FAQS[12]] },
+  { id: 'pricing-billing', icon: CreditCard, title: 'Pricing & billing', items: [FAQS[3], FAQS[11]] },
+  { id: 'features', icon: Sparkles, title: 'Features & workflow', items: [FAQS[4], FAQS[5], FAQS[6], FAQS[7]] },
+  { id: 'data-security', icon: ShieldCheck, title: 'Data & security', items: [FAQS[8], FAQS[9]] },
 ]
 
 export default function FaqPage() {

@@ -6,9 +6,9 @@ export const TRELLO_ALTERNATIVE: AlternativePageConfig = {
   path: '/alternatives/trello-alternative-for-freelancers',
   competitor: 'Trello',
   tagline: 'A Trello alternative that keeps the Kanban and adds the whole business.',
-  metaTitle: 'Best Trello Alternative for Freelancers in India 2026',
+  metaTitle: 'Best Trello Alternative for Freelancers',
   metaDescription:
-    'Trello’s Kanban boards are great, but they stop at tasks. Clienter keeps the boards and adds clients, GST invoicing, payments, and a client portal.',
+    'Trello’s Kanban boards are great, but they stop at tasks. Clienter keeps the boards and adds clients, invoicing, payments and a client portal.',
   keywords: [
     'trello alternative for freelancers',
     'trello alternative',
@@ -18,7 +18,7 @@ export const TRELLO_ALTERNATIVE: AlternativePageConfig = {
   ],
   ogTitle: 'The best Trello alternative for freelancers',
   ogDescription:
-    'Keep the Kanban you love and add clients, GST invoicing, payments, and a portal — Clienter is the all-in-one Trello alternative for freelancers.',
+    'Keep the Kanban you love and add clients, invoicing, payments, and a portal — Clienter is the all-in-one Trello alternative for freelancers.',
   breadcrumbLabel: 'Trello Alternative',
   eyebrow: 'Trello alternative',
   h1: 'The best Trello alternative for',
@@ -49,7 +49,7 @@ export const TRELLO_ALTERNATIVE: AlternativePageConfig = {
     items: [
       { icon: KanbanSquare, title: 'Kanban you already know', desc: 'Visual boards, lists, and drag-and-drop tasks — but tied to real projects with deadlines and budgets.' },
       { icon: Users, title: 'Clients & CRM pipeline', desc: 'One profile per client plus a simple visual pipeline for new leads — the CRM side Trello has no room for.' },
-      { icon: ReceiptText, title: 'GST invoicing', desc: 'GST-compliant invoices and quotations with your GSTIN, raised in rupees without leaving the tool.' },
+      { icon: ReceiptText, title: 'Invoicing', desc: 'Invoices and quotations in 38 currencies, GST-compliant for India, raised without leaving the tool.' },
       { icon: Wallet, title: 'Payments & profit', desc: 'Track dues, log expenses, and watch a live profit dashboard instead of guessing.' },
       { icon: LayoutDashboard, title: 'Branded client portal', desc: 'Clients see just their work and download their invoices — without ever touching your board (one client on Free, every client on Pro and Ultra).' },
       { icon: FileSignature, title: 'Proposals & e-sign', desc: 'Send proposals clients can accept and sign digitally, turning a “yes” into a project in a click.' },
@@ -86,7 +86,7 @@ export const TRELLO_ALTERNATIVE: AlternativePageConfig = {
     heading: 'Pricing: one tool instead of a stack',
     body: [
       'Trello has a free tier and paid plans, and that’s fair — but paid Trello buys you more boards, automation, and views, not a way to invoice a client or open a portal. The business features still come from other subscriptions stacked on top.',
-      'Clienter starts free forever — up to 3 clients and 5 projects, with the full lead pipeline, invoicing, and meetings included. Pro is $19/month (₹399 in India) and adds the branded client portal for every client, 20 clients, 40 projects, and 5 team members; Ultra at $39/month (₹799 in India) removes the limits. You can export your data whenever you like, so nothing about switching is a trap.',
+      'Clienter starts free forever, with the full lead pipeline, invoicing, and meetings included. Pro is $19/month (₹399 in India) and adds the branded client portal for every client and higher limits, and Ultra at $39/month (₹799 in India) makes clients, projects and team members unlimited. You can export your data whenever you like, so nothing about switching is a trap.',
     ],
   },
   faqHeading: 'Trello alternative FAQs',
@@ -105,7 +105,7 @@ export const TRELLO_ALTERNATIVE: AlternativePageConfig = {
     },
     {
       q: 'Does Clienter have a free plan like Trello?',
-      a: 'Yes. Clienter’s free plan is free forever with up to 3 clients and 5 projects, the full lead pipeline, GST invoicing, and meetings — so you can run real client work for free, not just tasks.',
+      a: 'Yes. Clienter’s free plan is free forever with the full lead pipeline, invoicing, and meetings — so you can run real client work for free, not just tasks.',
     },
   ],
   related: [

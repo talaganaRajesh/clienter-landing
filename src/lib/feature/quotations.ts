@@ -63,7 +63,7 @@ export const QUOTATIONS: FeaturePageConfig = {
   faqs: [
     { q: 'How does the AI write my quote?', a: 'You describe the job in plain words and the AI drafts an itemised quote — line items, descriptions, and amounts — that you can edit freely before sending. It writes the first draft; you keep full control of the final wording and prices.' },
     { q: 'Can the client accept the quote online?', a: 'Yes. You send a shareable link the client opens in their browser with no account needed. They can review the quote and accept it, and once accepted you can turn it into an invoice in one click.' },
-    { q: 'Is the quotation maker free?', a: 'Yes — the AI quotation maker is free on every plan, including Free. Limits only ever apply to how many you create at higher volume, never to the features themselves.' },
+    { q: 'Is the quotation maker free?', a: 'Yes. Quotations and the AI quotation maker are on every plan, including Free. Each plan includes a set number of AI-written quotes a month, and Pro and Ultra include more.' },
   ],
   ctaTitle: 'Turn a job description into a quote',
   ctaSubtitle: 'Start free and send your first AI-drafted quote in minutes. No credit card required.',

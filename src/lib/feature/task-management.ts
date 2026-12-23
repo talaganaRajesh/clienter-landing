@@ -63,7 +63,7 @@ export const TASK_MANAGEMENT: FeaturePageConfig = {
   faqs: [
     { q: 'How are tasks different from projects?', a: 'A project is the whole piece of client work; tasks are the individual steps inside it. Project Management runs the board, budget, and deadline for the project — task management is the layer that assigns each step to a person with its own due date.' },
     { q: 'Can I assign tasks to my team?', a: 'Yes. Assign any task to yourself or a teammate so ownership is always clear, and everyone sees the tasks that belong to them. Adding teammates is handled by Team Management, and task features are free on every plan.' },
-    { q: 'Is task management free?', a: 'Yes — creating, assigning, and tracking tasks is free on every plan. The only limits are on volume as you grow, never on the task features themselves.' },
+    { q: 'Is task management free?', a: 'Yes — creating, assigning, and tracking tasks is free on every plan. Paid plans raise your project and team limits.' },
   ],
   ctaTitle: 'Turn projects into tasks that get done',
   ctaSubtitle: 'Start free and assign your first task in minutes. No credit card required.',

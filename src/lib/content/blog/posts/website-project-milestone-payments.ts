@@ -5,7 +5,7 @@ export const POST: BlogPost = {
   title: 'Milestone Payments for Website Projects: How to Structure Them',
   metaTitle: 'Milestone Payments for Website Projects',
   description:
-    'How to split a website project fee across milestones so cash arrives with the work — standard splits, what each milestone should be tied to, late-payment protection and handling stalled projects.',
+    'How to split a website fee into milestones: standard splits, what each payment is tied to, late-payment protection and handling stalled projects.',
   date: '2026-11-22',
   author: 'Talagana Rajesh',
   category: 'Web & software projects',
@@ -89,5 +89,7 @@ export const POST: BlogPost = {
     { href: '/blog/how-to-price-a-website-project', label: 'How to price a website project', desc: 'Setting the number the milestones divide.' },
     { href: '/blog/how-to-handle-late-paying-clients', label: 'Handling late-paying clients', desc: 'What to do when an invoice goes quiet.' },
     { href: '/for/web-development-agencies', label: 'For Web Development Agencies', desc: 'Milestone billing across parallel builds.' },
+    { href: '/crm-for-web-development-agency', label: 'CRM for web development agencies', desc: 'Leads, projects and milestone invoices together.' },
+    { href: '/blog/client-stopped-responding-mid-project', label: 'When a client goes quiet', desc: 'Messages, a pause and what to invoice.' },
   ],
 }

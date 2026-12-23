@@ -166,7 +166,7 @@ export function ProjectNew({ beat }: SceneProps) {
 
         <div className="mx-auto w-full max-w-3xl">
           <Card className="!p-6">
-            <h2 className="mb-4 text-base font-semibold text-ink">Basic Information</h2>
+            <div className="mb-4 text-base font-semibold text-ink">Basic Information</div>
 
             <div className="space-y-4">
               <Field label="Project Name" value={filling ? PROJECT.name : ''} placeholder="Brand website" required />
@@ -263,10 +263,10 @@ export function ProjectOverview({
         <div className="grid min-h-0 flex-1 grid-cols-5 gap-5">
           <Card className="col-span-3 !p-5">
             <div className="flex items-center justify-between">
-              <h3 className="flex items-center gap-2 text-base font-semibold text-ink">
+              <div className="flex items-center gap-2 text-base font-semibold text-ink">
                 <Activity className="h-5 w-5 text-primary-600" aria-hidden />
                 Progress
-              </h3>
+              </div>
               <span className="text-xs text-ink-muted">
                 {posted ? '3 done · 1 in progress' : '2 done · 1 in progress'}
               </span>
@@ -332,10 +332,10 @@ export function ProjectOverview({
 
             <Card className="!p-5">
               <div className="flex items-center justify-between">
-                <h3 className="flex items-center gap-2 text-base font-semibold text-ink">
+                <div className="flex items-center gap-2 text-base font-semibold text-ink">
                   <ClipboardCheck className="h-5 w-5 text-primary-600" aria-hidden />
                   Approvals
-                </h3>
+                </div>
                 <span className="text-xs font-semibold text-primary-600">Client portal</span>
               </div>
               <div className="mt-3 space-y-2">
@@ -387,7 +387,7 @@ export function ProjectPayments({ beat }: SceneProps) {
           {/* Payments */}
           <Card className="flex min-h-0 flex-col !p-5">
             <div className="flex shrink-0 items-center justify-between">
-              <h3 className="text-base font-semibold text-ink">Payments</h3>
+              <div className="text-base font-semibold text-ink">Payments</div>
               <span className="text-right">
                 <span className="block text-[11px] font-medium uppercase tracking-wide text-ink-faint">
                   Total received
@@ -457,7 +457,7 @@ export function ProjectPayments({ beat }: SceneProps) {
 
           {/* Team payouts sit here in the app, even when there are none yet. */}
           <Card className="flex min-h-0 flex-col !p-5">
-            <h3 className="shrink-0 text-base font-semibold text-ink">Team Member Payments</h3>
+            <div className="shrink-0 text-base font-semibold text-ink">Team Member Payments</div>
             <div className="flex min-h-0 flex-1 flex-col items-center justify-center gap-3">
               <p className="text-sm text-ink-muted">No team payments recorded yet.</p>
               <Btn tone="secondary" small icon={Users}>
@@ -470,10 +470,10 @@ export function ProjectPayments({ beat }: SceneProps) {
         {/* The invoice the payment produced. */}
         <Card className="mt-5 shrink-0 !p-5">
           <div className="flex items-center justify-between">
-            <h3 className="flex items-center gap-2 text-base font-semibold text-ink">
+            <div className="flex items-center gap-2 text-base font-semibold text-ink">
               <FileText className="h-5 w-5 text-blue-600" aria-hidden />
               Invoices
-            </h3>
+            </div>
             <span className="flex items-center gap-1 text-sm font-semibold text-primary-600">
               <Plus className="h-4 w-4" aria-hidden />
               New Invoice
@@ -573,7 +573,7 @@ export function ProjectTeam({ beat }: SceneProps) {
 
           <Card className="shrink-0 !p-5">
             <div className="flex items-center justify-between">
-              <h3 className="text-base font-semibold text-ink">Team Members</h3>
+              <div className="text-base font-semibold text-ink">Team Members</div>
               <Ring on={beat === 1} radius="rounded-lg">
                 <span className="flex items-center gap-1.5 text-sm font-semibold text-primary-600">
                   <UserPlus className="h-4 w-4" aria-hidden />
@@ -646,10 +646,10 @@ export function ProjectFiles({ beat }: SceneProps) {
         <div className="grid min-h-0 flex-1 grid-cols-2 items-start gap-5">
           <Card className="!p-5">
             <div className="flex items-center justify-between">
-              <h3 className="flex items-center gap-2 text-base font-semibold text-ink">
+              <div className="flex items-center gap-2 text-base font-semibold text-ink">
                 <Package className="h-5 w-5 text-primary-600" aria-hidden />
                 Deliverables
-              </h3>
+              </div>
               <span className="text-xs text-ink-muted">3 shipped</span>
             </div>
             <ul className="mt-4 space-y-2.5">
@@ -680,10 +680,10 @@ export function ProjectFiles({ beat }: SceneProps) {
           </Card>
 
           <Card className="!p-5">
-            <h3 className="flex items-center gap-2 text-base font-semibold text-ink">
+            <div className="flex items-center gap-2 text-base font-semibold text-ink">
               <UploadCloud className="h-5 w-5 text-primary-600" aria-hidden />
               Project Files
-            </h3>
+            </div>
 
             <div className="mt-4 flex flex-col items-center justify-center gap-1.5 rounded-xl border border-dashed border-stone-300 bg-stone-50/60 py-5">
               <Upload className="h-5 w-5 text-stone-400" aria-hidden />
@@ -757,7 +757,7 @@ export function MeetingNew({ beat }: SceneProps) {
         </div>
 
         <div className="mb-3 flex shrink-0 items-center justify-between">
-          <h2 className="text-lg font-semibold tracking-tight text-ink">12 Jul – 18 Jul 2026</h2>
+          <div className="text-lg font-semibold tracking-tight text-ink">12 Jul – 18 Jul 2026</div>
           <span className="flex items-center gap-2">
             <Btn tone="secondary" small>
               Today
@@ -837,7 +837,7 @@ export function MeetingNew({ beat }: SceneProps) {
             }`}
           >
             <div className="mb-5 flex items-center justify-between">
-              <h2 className="text-xl font-bold tracking-tight text-ink">Schedule Meeting</h2>
+              <div className="text-xl font-bold tracking-tight text-ink">Schedule Meeting</div>
               <X className="h-5 w-5 text-stone-400" aria-hidden />
             </div>
 
@@ -922,7 +922,7 @@ function ProjectCard({
   return (
     <div className={`card !p-4 ${subject ? '!border-primary-200 ring-1 ring-primary-200' : ''}`}>
       <div className="flex items-start justify-between gap-2">
-        <h4 className="min-w-0 truncate text-sm font-semibold text-ink">{name}</h4>
+        <div className="min-w-0 truncate text-sm font-semibold text-ink">{name}</div>
         <Badge tone={tone as 'blue' | 'green' | 'purple'}>{status}</Badge>
       </div>
       <p className="mt-0.5 truncate text-xs text-ink-muted">{client}</p>

@@ -9,7 +9,7 @@ export const PUBLIC_PROFILE: FeaturePageConfig = {
   icon: Globe,
   metaTitle: 'Free Public Profile — A Portfolio Page for Your Agency',
   metaDescription:
-    'Get a free public profile page for your agency or freelance business — logo, services and verified reviews — plus a listing in the Clienter directory where prospects find you.',
+    'Get a free public profile page for your agency or freelance business, with your logo, services and verified reviews, plus a Clienter directory listing.',
   keywords: [
     'free agency profile page',
     'public portfolio page',

@@ -12,7 +12,7 @@ export const FINANCE_TERMS: GlossaryTermConfig[] = [
     term: 'Invoice',
     path: '/glossary/invoice',
     category: 'Invoicing & Finance',
-    metaTitle: 'What Is an Invoice? Meaning for Indian Freelancers',
+    metaTitle: 'What Is an Invoice? Meaning for Freelancers',
     metaDescription:
       'Invoice meaning explained for freelancers: what an invoice is, what every bill must include, how it differs from a quote, and how to get paid on time.',
     keywords: ['invoice meaning', 'what is an invoice', 'invoice for freelancers'],
@@ -31,7 +31,7 @@ export const FINANCE_TERMS: GlossaryTermConfig[] = [
       { href: '/features/invoicing', label: 'Invoicing', desc: 'Raise GST-compliant invoices fast.' },
       { href: '/invoice', label: 'Free Invoice Tool', desc: 'Create an invoice online.' },
       { href: '/crm-for-freelancers', label: 'CRM for Freelancers', desc: 'Clients and billing together.' },
-      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from ₹399/month.' },
+      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from $19/month (₹399 in India).' },
     ],
     relatedTerms: [
       { term: 'Proforma invoice', slug: 'proforma-invoice' },
@@ -63,7 +63,7 @@ export const FINANCE_TERMS: GlossaryTermConfig[] = [
       { href: '/features/invoicing', label: 'Invoicing', desc: 'Quotes and invoices in one place.' },
       { href: '/invoice', label: 'Free Invoice Tool', desc: 'Create an invoice online.' },
       { href: '/features/client-management', label: 'Client Management', desc: 'Every client and quote in one profile.' },
-      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from ₹399/month.' },
+      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from $19/month (₹399 in India).' },
     ],
     relatedTerms: [
       { term: 'Invoice', slug: 'invoice' },
@@ -84,7 +84,7 @@ export const FINANCE_TERMS: GlossaryTermConfig[] = [
       'A purchase order (PO) is a document a client issues to you that formally confirms they want to buy a specific scope of work at an agreed price — it is the buyer’s written commitment to pay, and it usually comes before you raise your invoice.',
     body: [
       'A purchase order is the client’s side of the deal in writing. Where your quotation says “here is what I’ll do and what it costs”, the PO is the buyer replying “yes, we authorise this — go ahead”. It carries a PO number, the agreed scope, quantities, rates, and often the payment terms. For agencies and freelancers working with companies, the PO is frequently the green light that work can begin at all.',
-      'In Indian corporate and agency work, POs matter because many clients simply cannot pay an invoice that does not quote a valid PO number. Their finance systems match three documents before releasing money: the purchase order, the proof of delivery or completion, and your invoice — the classic “three-way match”. If your invoice does not reference the PO, it can sit unpaid for weeks while someone chases the missing number.',
+      'In corporate and agency work, POs matter because many clients simply cannot pay an invoice that does not quote a valid PO number. Their finance systems match three documents before releasing money: the purchase order, the proof of delivery or completion, and your invoice — the classic “three-way match”. If your invoice does not reference the PO, it can sit unpaid for weeks while someone chases the missing number.',
       'The purchase order also protects you. Because it is issued by the client and states the scope and price they approved, it is strong evidence of what was agreed if a dispute arises later. A verbal “go ahead” is easy to walk back; a PO is much harder to deny. For that reason, experienced freelancers treat “no PO, no start” as a rule when dealing with larger organisations that run on procurement processes.',
       'The flow usually runs like this: you send a quotation or proforma, the client raises a PO against it, you do the work, and then you raise a tax invoice that quotes the PO number. Keeping that PO number on your invoice — and in your own records — is what keeps the whole paper trail matching and your payment on schedule instead of stuck in “pending approval”.',
       'Not every client works this way; a small business may just say yes over WhatsApp. But the moment you deal with a mid-sized or large company, understanding purchase orders is the difference between an invoice that gets paid and one that quietly stalls. Treat the PO as the client’s promise, and make sure your invoice speaks the same language their finance team is looking for.',
@@ -95,7 +95,7 @@ export const FINANCE_TERMS: GlossaryTermConfig[] = [
       { href: '/features/invoicing', label: 'Invoicing', desc: 'Reference POs on your invoices.' },
       { href: '/features/project-management', label: 'Project Management', desc: 'Tie a PO to the work.' },
       { href: '/features/client-management', label: 'Client Management', desc: 'Keep client records straight.' },
-      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from ₹399/month.' },
+      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from $19/month (₹399 in India).' },
     ],
     relatedTerms: [
       { term: 'Invoice', slug: 'invoice' },
@@ -127,7 +127,7 @@ export const FINANCE_TERMS: GlossaryTermConfig[] = [
       { href: '/features/invoicing', label: 'Invoicing', desc: 'GST-compliant invoices by default.' },
       { href: '/invoice', label: 'Free Invoice Tool', desc: 'Add GST to an invoice.' },
       { href: '/for/indian-freelancers', label: 'For Indian Freelancers', desc: 'Built for India’s freelancers.' },
-      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from ₹399/month.' },
+      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from $19/month (₹399 in India).' },
     ],
     relatedTerms: [
       { term: 'Invoice', slug: 'invoice' },
@@ -159,7 +159,7 @@ export const FINANCE_TERMS: GlossaryTermConfig[] = [
       { href: '/features/invoicing', label: 'Invoicing', desc: 'See invoiced vs received.' },
       { href: '/for/indian-freelancers', label: 'For Indian Freelancers', desc: 'Built for India’s freelancers.' },
       { href: '/features/client-management', label: 'Client Management', desc: 'Track payments per client.' },
-      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from ₹399/month.' },
+      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from $19/month (₹399 in India).' },
     ],
     relatedTerms: [
       { term: 'GST', slug: 'gst' },
@@ -181,7 +181,7 @@ export const FINANCE_TERMS: GlossaryTermConfig[] = [
     body: [
       '“Net 30” is shorthand you put on an invoice to say the whole amount is payable within 30 days of the invoice date. The “net” means the full sum with nothing withheld, and the number is the count of days allowed. You will also see Net 15, Net 45, and Net 60 — same idea, different windows. It replaces a vague “pay soon” with an exact, agreed deadline that both sides can point to later.',
       'Payment terms exist because most business-to-business work runs on credit, not instant payment. A company is not going to pay a freelancer the moment an invoice lands; their approval and payment process takes time. Net 30 formalises that delay into something predictable, so you know a bill dated the 1st should clear by roughly the 30th, and you can plan your cash flow around that date instead of guessing.',
-      'The catch for Indian freelancers is that longer terms tie up your money. Net 30 sounds reasonable until you are running a solo business where rent and expenses do not wait 30 days. That is why many freelancers negotiate shorter terms, ask for an advance plus the balance on delivery, or add a small late-payment clause. Some encourage faster payment with a term like “2/10 Net 30” — a small discount if the client pays within 10 days.',
+      'The catch for freelancers is that longer terms tie up your money. Net 30 sounds reasonable until you are running a solo business where rent and expenses do not wait 30 days. That is why many freelancers negotiate shorter terms, ask for an advance plus the balance on delivery, or add a small late-payment clause. Some encourage faster payment with a term like “2/10 Net 30” — a small discount if the client pays within 10 days.',
       'Whatever term you choose, the rules are the same: state it clearly on every invoice, count the due date from the invoice date, and follow up the moment it passes. A payment term only protects you if it is written down and you actually enforce it. An invoice that just says “due on receipt” with no follow-up is far more likely to slip than a clearly dated Net 15 that you chase on day 16.',
       'Net terms are ultimately about setting expectations. Agree the window before you start, put it on the invoice, and treat the due date as a real deadline rather than a polite suggestion — and you turn “when will I get paid?” from an anxious guess into a specific date you can plan and chase against.',
     ],
@@ -191,7 +191,7 @@ export const FINANCE_TERMS: GlossaryTermConfig[] = [
       { href: '/features/invoicing', label: 'Invoicing', desc: 'Set terms and due dates.' },
       { href: '/invoice', label: 'Free Invoice Tool', desc: 'Add payment terms to an invoice.' },
       { href: '/crm-for-freelancers', label: 'CRM for Freelancers', desc: 'Chase payments alongside clients.' },
-      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from ₹399/month.' },
+      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from $19/month (₹399 in India).' },
     ],
     relatedTerms: [
       { term: 'Invoice', slug: 'invoice' },
@@ -223,7 +223,7 @@ export const FINANCE_TERMS: GlossaryTermConfig[] = [
       { href: '/features/invoicing', label: 'Invoicing', desc: 'See pending and overdue.' },
       { href: '/features/client-management', label: 'Client Management', desc: 'Who owes what, per client.' },
       { href: '/business-management-software', label: 'Business Management', desc: 'Run the money side.' },
-      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from ₹399/month.' },
+      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from $19/month (₹399 in India).' },
     ],
     relatedTerms: [
       { term: 'Invoice', slug: 'invoice' },
@@ -238,7 +238,7 @@ export const FINANCE_TERMS: GlossaryTermConfig[] = [
     category: 'Invoicing & Finance',
     metaTitle: 'What Is Profit Margin? Meaning, Formula & Examples',
     metaDescription:
-      'Profit margin meaning explained for freelancers: how to work out the share of revenue you actually keep, gross vs net margin, and practical ways to improve it.',
+      'Profit margin meaning explained for freelancers: how to work out the share of revenue you keep, gross vs net margin, and practical ways to improve it.',
     keywords: ['profit margin meaning', 'what is profit margin', 'profit margin formula'],
     definition:
       'Profit margin is the share of your revenue left as profit after costs, expressed as a percentage — it tells a freelancer or agency not just how much they earned, but how much of every rupee billed they actually keep.',
@@ -255,7 +255,7 @@ export const FINANCE_TERMS: GlossaryTermConfig[] = [
       { href: '/features', label: 'Features', desc: 'See income, expenses, and profit.' },
       { href: '/business-management-software', label: 'Business Management', desc: 'Run the whole business.' },
       { href: '/crm-for-freelancers', label: 'CRM for Freelancers', desc: 'From lead to profit.' },
-      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from ₹399/month.' },
+      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from $19/month (₹399 in India).' },
     ],
     relatedTerms: [
       { term: 'Billable hours', slug: 'billable-hours' },
@@ -276,18 +276,18 @@ export const FINANCE_TERMS: GlossaryTermConfig[] = [
       'Dunning is the systematic process of reminding and chasing clients to pay overdue invoices — a planned sequence of increasingly firm messages that turns awkward, ad-hoc payment-chasing into a repeatable routine.',
     body: [
       'Dunning is a slightly old-fashioned word for a very modern freelancer problem: getting paid what you are owed. Rather than one anxious “have you paid yet?” message sent whenever you happen to remember, dunning is a planned series of reminders — a gentle nudge before the due date, a polite note just after, and firmer follow-ups as the invoice ages. It takes the emotion and awkwardness out of chasing money by making it a process rather than a confrontation.',
-      'For freelancers and agencies in India, where payments routinely run late, dunning is not optional — it is how you survive. The people who get paid on time are rarely the ones with nicer clients; they are the ones who follow up consistently. A clear dunning routine quietly signals to clients that you track your invoices closely and that “forgetting” to pay will not slip past unnoticed, which changes how promptly they act.',
+      'For freelancers and agencies, where payments often run late, dunning is not optional — it is how you survive. The people who get paid on time are rarely the ones with nicer clients; they are the ones who follow up consistently. A clear dunning routine quietly signals to clients that you track your invoices closely and that “forgetting” to pay will not slip past unnoticed, which changes how promptly they act.',
       'A typical dunning sequence escalates in tone, not in hostility. It might run: a friendly reminder a few days before due, a “just checking this is on your radar” on the due date itself, a clear “this is now overdue” a week later, and a more formal note referencing your late-payment terms after that. The wording stays professional throughout — the goal is to get paid and keep the relationship, not to win an argument.',
       'The two enemies of good dunning are inconsistency and delay. An invoice you first chase on day 45 is much harder to collect than one you nudged on day 2. Automating or at least systematising the reminders — so they go out on schedule regardless of how busy or uncomfortable you feel — is what makes dunning work. Pair it with clear payment terms and prompt invoicing, and a large share of late payments simply stop happening.',
       'Done well, dunning barely feels like chasing. It becomes the quiet, reliable machinery sitting behind every invoice, making sure “I’ll pay you next week” does not drift into next month. For a solo business, that machinery is often worth more than another new client — because a sale you never collect is not really a sale at all.',
     ],
     clienterNote:
-      'Clienter flags invoices that are pending and overdue so you always know exactly who to follow up and when — the backbone of any dunning routine. You send the reminders yourself, but Clienter makes sure no overdue invoice ever quietly slips off your radar.',
+      'Clienter flags invoices that are pending and overdue so you always know exactly who to follow up and when — the backbone of any dunning routine. On Free you send the reminders yourself; Pro and Ultra can email them for you. Either way, Clienter makes sure no overdue invoice ever quietly slips off your radar.',
     related: [
       { href: '/features/invoicing', label: 'Invoicing', desc: 'Spot overdue invoices.' },
       { href: '/crm-for-freelancers', label: 'CRM for Freelancers', desc: 'Chase within the client record.' },
       { href: '/features/client-management', label: 'Client Management', desc: 'Track payment status.' },
-      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from ₹399/month.' },
+      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from $19/month (₹399 in India).' },
     ],
     relatedTerms: [
       { term: 'Accounts receivable', slug: 'accounts-receivable' },
@@ -319,7 +319,7 @@ export const FINANCE_TERMS: GlossaryTermConfig[] = [
       { href: '/features/project-management', label: 'Project Management', desc: 'Split work into stages.' },
       { href: '/features/invoicing', label: 'Invoicing', desc: 'Bill at each milestone.' },
       { href: '/crm-for-freelancers', label: 'CRM for Freelancers', desc: 'Projects and billing together.' },
-      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from ₹399/month.' },
+      { href: '/pricing', label: 'Pricing', desc: 'Free forever, or Pro from $19/month (₹399 in India).' },
     ],
     relatedTerms: [
       { term: 'Fixed bid', slug: 'fixed-bid' },

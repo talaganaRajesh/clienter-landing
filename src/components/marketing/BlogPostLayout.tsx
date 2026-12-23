@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import Image from 'next/image'
 import { ArrowUpRight, Clock, Calendar, ArrowRight } from 'lucide-react'
 import { PageShell } from '@/components/marketing/PageShell'
 import { CtaSection } from '@/components/marketing/CtaSection'
@@ -9,7 +10,8 @@ import { PreferredSourceLink } from '@/components/marketing/PreferredSourceLink'
 import { JsonLd } from '@/components/marketing/JsonLd'
 import { BlogContent } from '@/components/marketing/BlogContent'
 import { articleSchema, breadcrumbSchema, faqSchema } from '@/lib/structured-data'
-import { FOUNDER } from '@/lib/site'
+import { FOUNDER, SITE_URL } from '@/lib/site'
+import { isIndexableCategory } from '@/lib/content/blog'
 import type { BlogPost } from '@/lib/content/blog/_type'
 
 function formatDate(iso: string): string {
@@ -48,12 +50,16 @@ export function BlogPostLayout({
             datePublished: post.date,
             dateModified: post.updated ?? post.date,
             authorName: post.author,
+            image: `${SITE_URL}/blog/${post.slug}/opengraph-image`,
           }),
           faqSchema(post.faqs),
           breadcrumbSchema([
             { name: 'Home', path: '/' },
             { name: 'Blog', path: '/blog' },
-            { name: post.category, path: `/blog/category/${post.categorySlug}` },
+            // A noindex category page is no use to Google as a breadcrumb level.
+            ...(isIndexableCategory(post.categorySlug)
+              ? [{ name: post.category, path: `/blog/category/${post.categorySlug}` }]
+              : []),
             { name: post.title, path: `/blog/${post.slug}` },
           ]),
         ]}
@@ -75,7 +81,9 @@ export function BlogPostLayout({
             <span className="font-medium text-lp-ink">{post.author}</span>
             <span className="inline-flex items-center gap-1.5">
               <Calendar className="h-4 w-4 text-lp-brandLit" />
-              {formatDate(post.date)}
+              {post.updated && post.updated > post.date
+                ? `Updated ${formatDate(post.updated)}`
+                : formatDate(post.date)}
             </span>
             <span className="inline-flex items-center gap-1.5">
               <Clock className="h-4 w-4 text-lp-brandLit" />
@@ -112,9 +120,10 @@ export function BlogPostLayout({
 
         {/* Inline CTA */}
         <div className="my-12 rounded-lp-card border border-lp-line bg-lp-tint p-7 text-center">
-          <h2 className="font-display text-xl font-semibold text-lp-heading">Run your freelance business in one place</h2>
+          <h2 className="font-display text-xl font-semibold text-lp-heading">Run your web projects and clients in one place</h2>
           <p className="mx-auto mt-2 max-w-md text-[15px] text-lp-copy">
-            Clienter brings clients, projects, invoices, and payments together — free to start.
+            Clienter keeps leads, contracts, project boards, invoices and a client portal together
+            for people who build websites and software. Free to start.
           </p>
           <Link
             href="/pricing"
@@ -126,11 +135,25 @@ export function BlogPostLayout({
 
         {/* Author box */}
         <div className="lp-card flex items-center gap-4 p-5">
-          <div className="flex h-12 w-12 flex-none items-center justify-center rounded-full lp-tile">
-            {post.author.charAt(0)}
-          </div>
+          {post.author === FOUNDER.name ? (
+            <Image
+              src={FOUNDER.photo}
+              alt={FOUNDER.name}
+              width={48}
+              height={48}
+              className="h-12 w-12 flex-none rounded-full object-cover"
+            />
+          ) : (
+            <div className="flex h-12 w-12 flex-none items-center justify-center rounded-full lp-tile">
+              {post.author.charAt(0)}
+            </div>
+          )}
           <div>
-            <p className="font-display font-semibold text-lp-heading">{post.author}</p>
+            <p className="font-display font-semibold text-lp-heading">
+              <Link href="/about" className="hover:text-lp-brand">
+                {post.author}
+              </Link>
+            </p>
             <p className="text-sm text-lp-muted">{FOUNDER.role}</p>
           </div>
         </div>

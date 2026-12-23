@@ -28,7 +28,7 @@ export const CLIENTER_VS_MOXIE: ComparePageConfig = {
     heading: 'A solo-freelancer suite vs a small-team workspace',
     body: [
       'Moxie — formerly Hectic — is a comprehensive business-management suite built for solo freelancers. In one place it handles a CRM and leads, proposals, contracts, invoicing, time tracking, projects and tasks, a client portal, scheduling, and even bookkeeping and tax-planning tools. It is designed by and for freelancers, and the workflow from lead to paid is genuinely well thought out.',
-      'Clienter is an all-in-one for agencies and established freelancers: a simple lead pipeline, projects with boards and budgets, invoicing and quotations in about 30 currencies, proposals with e-signature, payment and expense tracking with a live profit dashboard, meetings with Google Calendar and Meet, team management with role-based access, and a branded client portal — with invoices in about 30 currencies and GST-compliant invoicing for India.',
+      'Clienter is an all-in-one for agencies and established freelancers: a simple lead pipeline, projects with boards and budgets, invoicing and quotations in 38 currencies, proposals with e-signature, payment and expense tracking with a live profit dashboard, meetings with Google Calendar and Meet, team management with role-based access, and a branded client portal — with invoices in 38 currencies and GST-compliant invoicing for India.',
       'Both are strong freelancer suites, so this is about fit, not features. Moxie is US-focused and dollar-priced, with tax tools built around US rules. Clienter is built around a small team — assignments, payouts, payroll, a flat price — with a free-forever plan. If you work alone, Moxie is excellent; once there are a few of you, Clienter is the natural home.',
     ],
   },
@@ -42,7 +42,7 @@ export const CLIENTER_VS_MOXIE: ComparePageConfig = {
     { feature: 'Projects & tasks', clienter: 'Yes — boards, tasks, budgets', other: 'Yes — projects & tasks' },
     { feature: 'Time tracking', clienter: 'Not the focus', other: 'Built in' },
     { feature: 'Bookkeeping / tax tools', clienter: 'Live profit dashboard', other: 'Yes — US bookkeeping/tax' },
-    { feature: 'Payments', clienter: 'Invoices in ~30 currencies; UPI details on Indian invoices', other: 'USD-oriented' },
+    { feature: 'Payments', clienter: 'Invoices in 38 currencies; UPI details on Indian invoices', other: 'USD-oriented' },
     { feature: 'Branded client portal', clienter: 'Built in (1 client on Free, all on Pro & Ultra)', other: 'Yes — client portal' },
     { feature: 'Free plan', clienter: 'Yes — free forever, no card', other: 'No free plan; 14-day trial' },
     {
@@ -52,10 +52,10 @@ export const CLIENTER_VS_MOXIE: ComparePageConfig = {
     },
   ],
   clienterPros: [
-    'Invoices and quotations in about 30 currencies, with GST-compliant invoicing for India',
-    'Invoices in about 30 currencies and a live profit dashboard',
+    'Invoices and quotations in 38 currencies, with GST-compliant invoicing for India',
+    'Invoices in 38 currencies and a live profit dashboard',
     'All-in-one: leads, projects with budgets, invoicing, and a client portal',
-    'Free-forever plan to start (3 clients, 5 projects), no credit card needed',
+    'Free-forever plan to start, no credit card needed',
     'Team management with role-based access, plus a branded portal for every client on paid plans',
   ],
   clienterCons: [
@@ -79,7 +79,7 @@ export const CLIENTER_VS_MOXIE: ComparePageConfig = {
     heading: 'Pricing: US suite vs plans in USD and INR',
     body: [
       'Moxie is a paid subscription priced in US dollars. It started life as Hectic, which was free, but Moxie has since moved to paid plans — so check its current pricing on its own site. Much of its value for US freelancers is in tax-planning and bookkeeping tools that are built around US rules and will not map to Indian GST.',
-      'Clienter is billed per workspace, in USD through PayPal or INR through Razorpay in India — so the five team members on Pro cost the same as one. Free is $0 forever and covers up to 3 clients and 5 projects with the full pipeline, invoicing, quotations and meetings. Pro is $19/month (₹399 in India) for up to 20 clients, 40 projects, 5 team members, and the branded client portal for every client. Ultra is $39/month (₹799 in India) for unlimited everything.',
+      'Clienter is billed per workspace, in USD through PayPal or INR through Razorpay in India — so the five team members on Pro cost the same as one. Free is $0 forever and includes the full pipeline, invoicing, quotations and meetings. Pro is $19/month (₹399 in India) with higher limits and the branded client portal for every client. Ultra is $39/month (₹799 in India) with unlimited clients, projects and team members.',
       'The honest summary: for a US freelancer, Moxie’s price buys a comprehensive, well-designed workspace. For a small team, Clienter’s flat price, free plan, multi-currency invoicing and team payouts make it the practical choice.',
     ],
   },
@@ -113,7 +113,7 @@ export const CLIENTER_VS_MOXIE: ComparePageConfig = {
   faqs: [
     {
       q: 'Is Clienter a good Moxie alternative?',
-      a: 'Moxie (formerly Hectic) is a comprehensive, US-focused freelancer suite priced in dollars, while Clienter is built around a small team and invoices in about 30 currencies, with GST-compliant invoicing for India — with a free-forever plan. You get an all-in-one shaped around a small team rather than one person.',
+      a: 'Moxie (formerly Hectic) is a comprehensive, US-focused freelancer suite priced in dollars, while Clienter is built around a small team and invoices in 38 currencies, with GST-compliant invoicing for India — with a free-forever plan. You get an all-in-one shaped around a small team rather than one person.',
     },
     {
       q: 'Is Moxie the same as Hectic?',

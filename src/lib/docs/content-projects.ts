@@ -5,7 +5,7 @@ export const PROJECTS_DOCS: Record<string, DocPage> = {
     slug: 'projects',
     title: 'Project Management',
     metaTitle: 'Project Management — Clienter Docs',
-    metaDescription: 'Learn how to create, organise, and manage freelance and retainer projects in Clienter. Track budgets, deadlines, deliverables, and team members from one dashboard.',
+    metaDescription: 'Learn how to create and manage one-off and retainer projects in Clienter. Track budgets, deadlines, deliverables, and team members in one place.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Projects', href: '/docs/projects' },
@@ -22,7 +22,7 @@ export const PROJECTS_DOCS: Record<string, DocPage> = {
         heading: 'Project types',
         level: 2,
         content: 'Clienter supports two project types designed around the way agencies and freelancers actually work.',
-        callout: { type: 'info', text: 'Freelance (one-time) projects are available on every plan. Retainer projects require Pro or Ultra.' },
+        callout: { type: 'info', text: 'Both project types are available on every plan. Automatic monthly invoices for retainers are on Pro and Ultra.' },
       },
       {
         id: 'freelance-projects',
@@ -34,15 +34,14 @@ export const PROJECTS_DOCS: Record<string, DocPage> = {
         id: 'retainer-projects',
         heading: 'Retainer / monthly projects',
         level: 3,
-        content: 'Built for ongoing relationships — social-media management, maintenance contracts, or monthly design support. Retainer projects bill on a recurring cycle and can auto-generate invoices each period so you never forget to bill a client.',
-        planBadge: 'Pro',
+        content: 'Built for ongoing relationships such as website maintenance contracts or monthly support. Retainer projects bill on a recurring cycle. On Pro and Ultra, Clienter can generate the invoice each period so you never forget to bill a client.',
       },
       {
         id: 'plan-limits',
         heading: 'Plan limits',
         level: 2,
-        content: 'The Free plan allows up to 5 active projects. Pro raises that to 40 projects, and Ultra expands the limit further for larger agencies. Completed and archived projects do not count toward your active limit.',
-        callout: { type: 'tip', text: 'Archive finished projects regularly to free up slots on the Free plan.' },
+        content: 'The number of projects you can have depends on your plan, and Pro and Ultra raise the limit. Every project that is not in the trash counts, including completed ones. See the pricing page for the current limits on each plan.',
+        callout: { type: 'tip', text: 'Moving a project to the trash frees up a slot, and you can restore it from the trash later if you have room.' },
       },
       {
         id: 'getting-started',
@@ -60,8 +59,8 @@ export const PROJECTS_DOCS: Record<string, DocPage> = {
       },
     ],
     faqs: [
-      { q: 'Can I convert a freelance project into a retainer?', a: 'Not directly. Create a new retainer project for the client and archive the freelance one. Your invoice and file history on the original project is preserved.' },
-      { q: 'What happens when I hit my project limit?', a: 'You will not be able to create new projects until you archive or delete an existing one, or upgrade your plan.' },
+      { q: 'Can I convert a freelance project into a retainer?', a: 'Not directly. Create a new retainer project for the client and mark the freelance one as completed. Your invoice and file history on the original project is preserved.' },
+      { q: 'What happens when I hit my project limit?', a: 'You will not be able to create new projects until you move an existing one to the trash, or upgrade your plan.' },
       { q: 'Can I assign a project to multiple clients?', a: 'Each project belongs to one client. If two clients share a project, create a combined client record or duplicate the project.' },
     ],
     relatedLinks: [
@@ -143,71 +142,67 @@ export const PROJECTS_DOCS: Record<string, DocPage> = {
     slug: 'projects/retainer',
     title: 'Retainer / Monthly Projects',
     metaTitle: 'Retainer Projects — Clienter Docs',
-    metaDescription: 'Manage ongoing retainer clients in Clienter with recurring billing, auto-generated invoices, and monthly progress tracking. Available on Pro and Ultra plans.',
+    metaDescription: 'Manage ongoing retainer clients in Clienter with recurring billing and monthly tracking. Automatic invoices for retainers are on the Pro and Ultra plans.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Projects', href: '/docs/projects' },
       { label: 'Retainer Projects', href: '/docs/projects/retainer' },
     ],
-    planBadge: 'Pro',
     sections: [
       {
         id: 'what-are-retainers',
         heading: 'What are retainer projects?',
         level: 2,
-        content: 'Retainer projects are designed for ongoing client relationships that bill on a recurring cycle — monthly, quarterly, or custom. Instead of a one-time budget, you define a recurring rate. Clienter keeps track of each billing period independently so you get a clean financial picture over time.',
-        planBadge: 'Pro',
+        content: 'Retainer projects are designed for ongoing client relationships that bill on a recurring monthly cycle. Instead of a one-time budget, you define a recurring rate. Clienter keeps track of each billing period independently so you get a clean financial picture over time.',
       },
       {
         id: 'setting-up-recurring-billing',
         heading: 'Setting up recurring billing',
         level: 2,
-        content: 'During project creation, choose "Retainer" as the type. You will then configure the billing cycle and rate.',
+        content: 'During project creation, choose "Retainer" as the type, then set the monthly amount and the billing day.',
         steps: [
-          'Select the billing frequency: Monthly, Quarterly, or Custom interval.',
-          'Enter the recurring rate (e.g. ₹15,000 / month).',
-          'Choose the billing anchor date — the day of the month invoices are generated.',
-          'Enable or disable auto-invoice generation.',
+          'Enter the monthly retainer amount (e.g. ₹15,000 / month).',
+          'Choose the billing day, which is the day of the month invoices are generated.',
           'Save the project.',
+          'On Pro and Ultra, open the project and set up auto-invoice if you want invoices sent for you.',
         ],
-        callout: { type: 'info', text: 'You can change the rate or frequency at any time. Changes apply from the next billing cycle — the current period stays unchanged.' },
+        callout: { type: 'info', text: 'You can change the amount later. Invoices already sent are not changed.' },
       },
       {
         id: 'auto-invoicing',
         heading: 'Auto-invoice generation',
         level: 2,
-        content: 'When auto-invoicing is enabled, Clienter creates a draft invoice on the billing anchor date each cycle. You can review and send it, or let it send automatically if you enable auto-send in your invoice settings. Auto-invoices include the retainer rate, the billing period, and any additional line items you have pre-configured.',
-        callout: { type: 'tip', text: 'Even with auto-invoicing on, invoices are created as drafts first. Enable auto-send separately if you want fully hands-free billing.' },
+        content: 'On Pro and Ultra, you can turn on auto-invoicing for a retainer. Clienter then generates the invoice on the billing day each month and emails it to your client. It is not marked as paid, so record the payment when it arrives.',
       },
       {
         id: 'tracking-periods',
         heading: 'Tracking work across periods',
         level: 2,
-        content: 'Each billing period functions like a mini-project. You can log deliverables, tasks, and hours against the current period. When the period rolls over, a new period starts automatically and previous periods are archived for reference. This gives you a clean month-by-month record of what was delivered and what was billed.',
+        content: 'Use tasks and deliverables on the project to record what you did each month, and the invoice list to see what was billed.',
       },
       {
         id: 'pausing-and-ending',
         heading: 'Pausing or ending a retainer',
         level: 2,
-        content: 'If a client needs to pause, set the retainer to On Hold. This stops auto-invoice generation until you resume. To end a retainer permanently, change its status to Completed. The full billing history and deliverables are preserved and the project stops counting toward your active limit.',
+        content: 'If a client needs to pause, pause the retainer. This stops auto-invoices until you resume. To end a retainer permanently, end it. The full billing history and deliverables are preserved. The project still counts toward your project limit until you move it to the trash.',
         steps: [
           'Open the retainer project.',
-          'Click the status badge and select "On Hold" or "Completed".',
-          'Confirm the action — auto-invoicing stops immediately.',
-          'To resume, set the status back to "In Progress".',
+          'Pause or end the retainer.',
+          'Auto-invoicing stops while it is paused or ended.',
+          'Resume a paused retainer to start invoices again.',
         ],
       },
       {
         id: 'retainer-vs-freelance',
         heading: 'When to use retainer vs. freelance',
         level: 2,
-        content: 'Use a freelance project when the engagement has a defined scope and end date. Use a retainer when the client pays a recurring fee for ongoing work, even if the deliverables vary each month. If a freelance project evolves into an ongoing relationship, create a new retainer project and archive the original.',
+        content: 'Use a freelance project when the engagement has a defined scope and end date. Use a retainer when the client pays a recurring fee for ongoing work, even if the deliverables vary each month. If a freelance project evolves into an ongoing relationship, create a new retainer project and mark the original as completed.',
       },
     ],
     faqs: [
       { q: 'Can I bill extra on top of the retainer rate?', a: 'Yes. You can add one-off line items to any auto-generated invoice, or create a separate ad-hoc invoice against the same project.' },
       { q: 'What happens to auto-invoices if I change the rate mid-cycle?', a: 'The current cycle invoice keeps the old rate. The new rate takes effect from the next billing period.' },
-      { q: 'Is there a limit on retainer projects?', a: 'Retainer projects count toward your total project limit — 40 on Pro, more on Ultra.' },
+      { q: 'Is there a limit on retainer projects?', a: 'There is no separate limit. Retainer projects count toward your plan\'s total project limit.' },
     ],
     relatedLinks: [
       { title: 'Freelance projects', href: '/docs/projects/freelance' },
@@ -287,7 +282,7 @@ export const PROJECTS_DOCS: Record<string, DocPage> = {
         id: 'details-tab',
         heading: 'Details',
         level: 3,
-        content: 'The Details tab holds project metadata: project type, creation date, currency, billing info, domain and hosting tracking, tags, and internal notes. You can also archive or delete the project from here.',
+        content: 'The Details tab holds project metadata: project type, creation date, currency, billing info, domain and hosting tracking, tags, and internal notes. You can also delete the project from here.',
       },
     ],
     faqs: [
@@ -360,7 +355,7 @@ export const PROJECTS_DOCS: Record<string, DocPage> = {
     relatedLinks: [
       { title: 'Freelance projects', href: '/docs/projects/freelance' },
       { title: 'Project detail page', href: '/docs/projects/project-detail' },
-      { title: 'Client portal', href: '/docs/clients/portal' },
+      { title: 'Client portal', href: '/docs/clients/client-portal' },
     ],
   },
 
@@ -368,7 +363,7 @@ export const PROJECTS_DOCS: Record<string, DocPage> = {
     slug: 'projects/domain-hosting',
     title: 'Domain & Hosting Tracking',
     metaTitle: 'Domain & Hosting Expiry Tracking — Clienter Docs',
-    metaDescription: 'Track domain registration and hosting expiry dates per project in Clienter. Get reminders before renewals are due so nothing lapses.',
+    metaDescription: 'Track domain registration and hosting expiry dates per project in Clienter, and see upcoming renewals on your dashboard before they lapse.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Projects', href: '/docs/projects' },
@@ -379,7 +374,7 @@ export const PROJECTS_DOCS: Record<string, DocPage> = {
         id: 'why-track',
         heading: 'Why track domain and hosting?',
         level: 2,
-        content: 'If you manage websites for clients, keeping track of when domains and hosting plans expire is critical. A lapsed domain can take a client\'s site offline — or worse, get picked up by someone else. Clienter lets you record these dates per project and sends you reminders before they are due.',
+        content: 'If you manage websites for clients, keeping track of when domains and hosting plans expire is critical. A lapsed domain can take a client\'s site offline — or worse, get picked up by someone else. Clienter lets you record these dates per project and shows them on your dashboard before they are due.',
       },
       {
         id: 'adding-details',
@@ -396,16 +391,10 @@ export const PROJECTS_DOCS: Record<string, DocPage> = {
       },
       {
         id: 'expiry-reminders',
-        heading: 'Expiry reminders',
+        heading: 'Expiry warnings',
         level: 2,
-        content: 'Clienter sends you a reminder 30 days, 7 days, and 1 day before each expiry date. Reminders are delivered via email and appear as notifications in your dashboard. This gives you enough lead time to renew or remind the client to renew.',
+        content: 'When a live project has a domain or hosting plan expiring within 30 days, Clienter shows it on your dashboard. It stays there after the expiry date until you update it. Clienter does not send an email for renewals.',
         callout: { type: 'warning', text: 'Clienter tracks the dates you enter — it does not connect to registrars or hosting providers directly. Make sure you keep the dates up to date after each renewal.' },
-      },
-      {
-        id: 'dashboard-view',
-        heading: 'Dashboard overview',
-        level: 2,
-        content: 'The Projects dashboard includes a "Renewals" filter that surfaces all projects with domains or hosting expiring in the next 30 days. This is especially useful if you manage many client websites and need a single view of upcoming renewals.',
       },
       {
         id: 'client-billing',
@@ -417,7 +406,7 @@ export const PROJECTS_DOCS: Record<string, DocPage> = {
     ],
     faqs: [
       { q: 'Can I track multiple domains per project?', a: 'Currently each project tracks one primary domain. If a project involves multiple domains, note the extras in the project\'s internal notes or create separate entries.' },
-      { q: 'Does Clienter auto-renew domains?', a: 'No. Clienter is a tracking and reminder tool — it does not connect to registrars. Renewals must be done through your registrar or hosting provider.' },
+      { q: 'Does Clienter auto-renew domains?', a: 'No. Clienter is a tracking tool and does not connect to registrars. Renewals must be done through your registrar or hosting provider.' },
     ],
     relatedLinks: [
       { title: 'Project detail page', href: '/docs/projects/project-detail' },
@@ -446,7 +435,7 @@ export const PROJECTS_DOCS: Record<string, DocPage> = {
         id: 'encryption-model',
         heading: 'Encryption model',
         level: 2,
-        content: 'Secrets are protected using ECDH P-256 for key agreement combined with AES-256-GCM for authenticated encryption. When you set up the vault, a key pair is generated in your browser. Your private key is derived from a passphrase you choose and is never transmitted to the server. Each secret is encrypted with a unique AES-256-GCM key negotiated via ECDH, ensuring that compromising one secret does not expose others.',
+        content: 'Secrets are protected using ECDH P-256 for key agreement combined with AES-256-GCM for authenticated encryption. When you set up the vault, a key pair is generated in your browser. Your private key is encrypted with a passphrase you choose before it is stored, and the passphrase is never sent to the server. Secrets are encrypted in your browser with AES-256-GCM.',
         callout: { type: 'info', text: 'This is the same class of encryption used by end-to-end encrypted messaging apps. The difference is that your passphrase is the root of trust, not a device key.' },
       },
       {
@@ -456,7 +445,7 @@ export const PROJECTS_DOCS: Record<string, DocPage> = {
         content: 'The first time you open the Secrets tab in a project, you will be asked to create a vault passphrase. This passphrase is used to derive your encryption key.',
         steps: [
           'Open the project and navigate to the Secrets tab.',
-          'Choose a strong passphrase — at least 12 characters, ideally a memorable sentence.',
+          'Choose a strong passphrase of at least 10 characters, ideally a memorable sentence.',
           'Confirm the passphrase.',
           'Save the recovery code that is generated. Store it somewhere safe outside of Clienter.',
           'The vault is now active. You can start adding secrets.',
@@ -491,7 +480,7 @@ export const PROJECTS_DOCS: Record<string, DocPage> = {
         steps: [
           'Use a strong, unique passphrase you do not reuse elsewhere.',
           'Store your recovery code in a separate secure location (e.g. a password manager).',
-          'Lock your device when stepping away — the vault session stays open while the browser tab is active.',
+          'Lock your device when stepping away — the vault stays unlocked in the browser tab until it has been idle for 20 minutes.',
           'Avoid accessing the vault on shared or public computers.',
           'Rotate client credentials periodically and update the vault entries.',
         ],
@@ -500,7 +489,6 @@ export const PROJECTS_DOCS: Record<string, DocPage> = {
     faqs: [
       { q: 'Can team members access the vault?', a: 'Team members with Admin role on the project can set up their own vault passphrase. Each team member has an independent key pair, and secrets are re-encrypted for each authorised user.' },
       { q: 'What happens if Clienter is breached?', a: 'An attacker would obtain only ciphertext encrypted with AES-256-GCM. Without your passphrase-derived key, the data is computationally infeasible to decrypt.' },
-      { q: 'Can I export secrets?', a: 'Yes. You can export decrypted secrets as a JSON file from the vault menu. The export happens in your browser — decrypted data never touches our servers.' },
     ],
     relatedLinks: [
       { title: 'Project detail page', href: '/docs/projects/project-detail' },

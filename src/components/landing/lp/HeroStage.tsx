@@ -38,8 +38,7 @@ export function HeroStage({ children }: { children: ReactNode }) {
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
     // On mobile the ground starts at top-0 so its natural offset is 0.
-    // Cache it once so we never need to clear the inline style mid-frame
-    // (that reset-read-set cycle was causing visible flicker).
+    // Cache it once so scrolling never forces a layout read.
     let cachedBase: number | null = null
 
     const apply = () => {
@@ -51,23 +50,20 @@ export function HeroStage({ children }: { children: ReactNode }) {
       const startInset = mobile ? 4 : Math.max((w - CONTENT) / 2, FLOOR)
       const floor = mobile ? 0 : FLOOR
       const hx = floor + (startInset - floor) * (1 - p)
-      el.style.clipPath = `inset(0 ${hx}px 0 ${hx}px round ${radius})`
       if (mobile) el.style.borderRadius = radius
 
-      // Pin the top edge so the ground sticks below the viewport top.
+      // Pin the visible top edge below the viewport top by clipping, never by
+      // moving the box: writing `top` here counted as a layout shift on every
+      // scroll frame (CLS 0.75 on mobile, measured 22 Dec 2026).
       // On mobile base is always 0 (top-0); on desktop read it once and cache.
-      if (cachedBase === null) {
-        const prev = el.style.top
-        el.style.top = ''
-        cachedBase = el.offsetTop
-        el.style.top = prev
-      }
+      if (cachedBase === null) cachedBase = el.offsetTop
       const base = cachedBase
       const room = (el.parentElement?.clientHeight ?? 0) - base - 160
       const push = reduce ? 0 : Math.min(Math.max(window.scrollY, 0), Math.max(room, 0))
       const minGap = mobile ? 0 : MIN_GAP
       const gap = base - (base - minGap) * p
-      el.style.top = `${base + push - (base - gap)}px`
+      const cut = Math.max(push - (base - gap), 0)
+      el.style.clipPath = `inset(${cut}px ${hx}px 0 ${hx}px round ${radius})`
       el.parentElement?.style.setProperty('--hero-gap', `${gap}px`)
     }
 

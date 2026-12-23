@@ -12,6 +12,7 @@ import {
   Zap,
   Layers,
 } from 'lucide-react'
+import { priceSentence } from '@/lib/pricing'
 import type { SeoLandingConfig } from '@/lib/seo-pages'
 
 /**
@@ -22,10 +23,11 @@ import type { SeoLandingConfig } from '@/lib/seo-pages'
  */
 export const CLIENT_PORTAL_FOR_WEB_DESIGN_CLIENTS: SeoLandingConfig = {
   path: '/client-portal-for-web-design-clients',
-  metaTitle: 'Client Portal for Web Design & Development Clients',
+  metaTitle: 'Client Portal for Web Designers & Developers',
   metaDescription:
-    'Give every website client a branded portal showing project progress, what you’re waiting on, approvals and invoices — and stop writing status updates. Free to start.',
+    'A client portal for web designers: show build progress, what you are waiting on, approvals and invoices in one place. Free plan, no card needed.',
   keywords: [
+    'client portal for web designers',
     'client portal for web design clients',
     'client portal for web developers',
     'website project client portal',
@@ -37,7 +39,7 @@ export const CLIENT_PORTAL_FOR_WEB_DESIGN_CLIENTS: SeoLandingConfig = {
     'web development client portal',
     'free client portal software',
   ],
-  ogTitle: 'Client Portal for Web Design & Development Clients — Clienter',
+  ogTitle: 'Client portal for web designers and developers',
   ogDescription:
     'A branded portal where website clients follow progress, send what the build is waiting on, approve work and read invoices — without emailing your developers.',
   breadcrumbLabel: 'Client Portal for Web Design Clients',
@@ -45,11 +47,12 @@ export const CLIENT_PORTAL_FOR_WEB_DESIGN_CLIENTS: SeoLandingConfig = {
   h1: 'Stop writing status updates. Give clients a',
   h1Highlight: 'portal',
   subheading:
-    'Non-technical clients cannot read your issue tracker and should not be in your Slack. A branded portal gives each website client one place to see where their build is, send what you’re waiting on, approve work and read their invoices — so “any update?” stops arriving on a Friday evening.',
+    `Non-technical clients cannot read your issue tracker and should not be in your Slack. A branded portal gives each website client one place to see where their build is, send what you’re waiting on, approve work and read their invoices. Free plan available. Paid plans start at ${priceSentence('Pro')}.`,
   intro: {
     heading: 'Why website clients ask for updates',
     body: [
-      'They are not being difficult. A client who commissioned a website has spent a meaningful amount of money on something they cannot see being made, cannot evaluate while it is in progress, and have no way to check on. Silence in that situation feels like risk, so they do the only thing available: they message you. Then you stop building, reconstruct the status from three places, and write a paragraph that reassures them for about a week.',
+      `Clienter includes a client portal for web designers and developers. Your client signs in to see project progress, files, invoices and documents to sign, under your agency name and logo. Every plan has a portal, including Free. Pro is ${priceSentence('Pro')}.`,
+      'Clients who ask for updates are not being difficult. A client who commissioned a website has spent a meaningful amount of money on something they cannot see being made, cannot evaluate while it is in progress, and have no way to check on. Silence in that situation feels like risk, so they do the only thing available: they message you. Then you stop building, reconstruct the status from three places, and write a paragraph that reassures them for about a week.',
       'The cost is larger than the interruption. Status requests pull your most expensive people out of deep work, they cluster at the worst moments, and they make projects feel slower to the client than they actually are — because the only evidence of progress they ever receive is whatever you happened to write that day.',
       'A client portal replaces all of that with a page the client can open themselves. Their project, its current stage, what is in progress, what it is waiting on from them, what they have approved, and what they owe. The update is always there, always current, and costs nobody anything to produce.',
     ],
@@ -144,7 +147,7 @@ export const CLIENT_PORTAL_FOR_WEB_DESIGN_CLIENTS: SeoLandingConfig = {
     },
     {
       q: 'Is the client portal free?',
-      a: 'The portal is included on every plan, including the free one. Free covers 3 clients and 5 projects; Pro at $19/month (₹399 in India) covers 20 clients and 40 projects with your own branding on the portal, and Ultra at $39/month (₹799 in India) removes the limits. Nothing about the portal is paywalled — only usage scales.',
+      a: 'Yes, on the Free plan you can switch the portal on for one client. Pro at $19/month (₹399 in India) and Ultra at $39/month (₹799 in India) open it to every client. Your name and logo are on it on every plan. Free shows a small “Powered by Clienter” line that paid plans remove, and Ultra adds your brand colour and your own domain.',
     },
     {
       q: 'Will a portal really reduce how much clients chase me?',
@@ -154,6 +157,7 @@ export const CLIENT_PORTAL_FOR_WEB_DESIGN_CLIENTS: SeoLandingConfig = {
   related: [
     { href: '/features/client-portal', label: 'Client Portal feature', desc: 'How the portal works inside Clienter.' },
     { href: '/for/web-design-agencies', label: 'For Web Design Agencies', desc: 'Portals across a studio’s whole client list.' },
+    { href: '/crm-for-web-development-agency', label: 'CRM for web development agencies', desc: 'The pipeline, project and billing side.' },
     { href: '/blog/what-is-a-client-portal', label: 'What is a client portal?', desc: 'A fuller guide to the idea.' },
     { href: '/blog/how-to-collect-content-from-website-clients', label: 'Getting content from clients', desc: 'The problem a portal solves best.' },
   ],

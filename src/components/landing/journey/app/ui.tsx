@@ -473,7 +473,7 @@ export function KanbanCol({
       <div className="mb-3 flex shrink-0 items-center justify-between px-1">
         <div className="flex items-center gap-2">
           <span className={`h-2 w-2 rounded-full ${dot}`} />
-          <h3 className="text-sm font-semibold text-ink">{title}</h3>
+          <div className="text-sm font-semibold text-ink">{title}</div>
           <span className="rounded-full bg-white px-2 py-0.5 text-xs font-medium text-ink-muted shadow-soft">
             {count}
           </span>

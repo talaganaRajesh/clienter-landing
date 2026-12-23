@@ -24,11 +24,7 @@ export const CLIENTS_DOCS: Record<string, DocPage> = {
         heading: 'Client limits by plan',
         level: 2,
         content:
-          'The number of clients you can manage depends on your plan. Free accounts can add up to 3 clients, Pro accounts up to 20, and Ultra accounts get an expanded limit for growing agencies. You can upgrade at any time from Settings > Billing.',
-        callout: {
-          type: 'info',
-          text: 'Free plan: 3 clients · Pro plan: 20 clients · Ultra plan: expanded limit.',
-        },
+          'The number of clients you can manage depends on your plan and grows as you move from Free to Pro to Ultra. See the pricing page for the current limits on each plan. You can upgrade at any time from Settings > Billing.',
       },
       {
         id: 'what-you-can-do',
@@ -55,7 +51,7 @@ export const CLIENTS_DOCS: Record<string, DocPage> = {
     faqs: [
       {
         q: 'How many clients can I add on the Free plan?',
-        a: 'You can add up to 3 clients on the Free plan. Upgrade to Pro for up to 20 clients, or Ultra for an expanded limit.',
+        a: 'The Free plan covers a small number of clients, and Pro and Ultra raise the limit. The pricing page lists the current numbers.',
       },
       {
         q: 'Can I import clients from a spreadsheet?',
@@ -63,14 +59,14 @@ export const CLIENTS_DOCS: Record<string, DocPage> = {
       },
       {
         q: 'Can I delete a client?',
-        a: 'Yes. Open the client detail page, click the menu icon, and select Delete. This removes the client and unlinks their projects and invoices (the projects and invoices themselves are not deleted).',
+        a: 'Yes. Open the client detail page, click the menu icon, and select Delete. This permanently deletes the client along with their projects, the invoices and payments on those projects, their retainers, meetings, files, and portal access. It cannot be undone, so export anything you need first.',
       },
     ],
     relatedLinks: [
       { title: 'Adding clients', href: '/docs/clients/adding-clients' },
       { title: 'Client detail page', href: '/docs/clients/client-details' },
       { title: 'Client portal', href: '/docs/clients/client-portal' },
-      { title: 'Invoices', href: '/docs/invoices' },
+      { title: 'Invoices', href: '/docs/invoicing' },
     ],
   },
 
@@ -129,10 +125,10 @@ export const CLIENTS_DOCS: Record<string, DocPage> = {
         heading: 'Avoiding duplicate clients',
         level: 2,
         content:
-          'Clienter checks for duplicate email addresses when you add a new client. If the email already exists, you will be prompted to open the existing record instead. Keeping one record per client avoids split invoices and confused project history.',
+          'Search your client list before you add someone new, because Clienter does not stop you from adding the same client twice. Keeping one record per client avoids split invoices and confused project history.',
         callout: {
           type: 'warning',
-          text: 'If you create a duplicate by mistake, delete the newer record and keep the one with existing projects and invoices.',
+          text: 'If you create a duplicate by mistake, delete the newer record and keep the one with existing projects and invoices. Deleting a client also deletes its projects, so check that the duplicate is empty first.',
         },
       },
       {
@@ -146,7 +142,7 @@ export const CLIENTS_DOCS: Record<string, DocPage> = {
     faqs: [
       {
         q: 'Is there a limit to how many clients I can add?',
-        a: 'Yes. Free accounts can add up to 3 clients, Pro up to 20, and Ultra has an expanded limit.',
+        a: 'Yes, the limit depends on your plan. The pricing page lists the current numbers.',
       },
       {
         q: 'Can I change a client\'s email address later?',
@@ -165,7 +161,7 @@ export const CLIENTS_DOCS: Record<string, DocPage> = {
     title: 'Client Detail Page',
     metaTitle: 'Client Detail Page | Clienter Docs',
     metaDescription:
-      'Explore the client detail page in Clienter. Understand the Overview, Projects, Invoices, Documents, Files, and Messages tabs to manage every aspect of a client relationship.',
+      'See what the client page in Clienter shows, from projects and files to meetings and the client portal.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Clients', href: '/docs/clients' },
@@ -233,7 +229,7 @@ export const CLIENTS_DOCS: Record<string, DocPage> = {
       { title: 'Adding clients', href: '/docs/clients/adding-clients' },
       { title: 'Client files', href: '/docs/clients/client-files' },
       { title: 'Client portal', href: '/docs/clients/client-portal' },
-      { title: 'Invoices overview', href: '/docs/invoices' },
+      { title: 'Invoices overview', href: '/docs/invoicing' },
     ],
   },
 
@@ -242,7 +238,7 @@ export const CLIENTS_DOCS: Record<string, DocPage> = {
     title: 'Client Billing Currency & FX',
     metaTitle: 'Client Billing Currency & FX | Clienter Docs',
     metaDescription:
-      'Set per-client billing currencies in Clienter for international invoicing. Learn how currency selection works, how exchange rates are handled, and how to change a client\'s currency.',
+      'Set a billing currency for each client in Clienter. Learn how currency selection works and how to change the currency of a client.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Clients', href: '/docs/clients' },
@@ -288,7 +284,7 @@ export const CLIENTS_DOCS: Record<string, DocPage> = {
           'Invoices are always issued in the client\'s chosen currency. For your own reporting, Clienter converts amounts to your base currency (set in Settings > Business) using indicative exchange rates. These rates are for reporting purposes only — the actual amount your client pays and you receive depends on your payment processor.',
         callout: {
           type: 'warning',
-          text: 'Exchange rates shown in reports are indicative. Your payment processor (PayPal, Stripe, etc.) determines the actual conversion rate at the time of payment.',
+          text: 'Exchange rates shown in reports are indicative. The bank or service your client pays you through determines the actual conversion rate at the time of payment.',
         },
       },
       {
@@ -311,8 +307,8 @@ export const CLIENTS_DOCS: Record<string, DocPage> = {
     ],
     relatedLinks: [
       { title: 'Adding clients', href: '/docs/clients/adding-clients' },
-      { title: 'Invoices', href: '/docs/invoices' },
-      { title: 'Payment settings', href: '/docs/settings/payments' },
+      { title: 'Invoices', href: '/docs/invoicing' },
+      { title: 'Payment settings', href: '/docs/settings/bank-details' },
     ],
   },
 
@@ -321,7 +317,7 @@ export const CLIENTS_DOCS: Record<string, DocPage> = {
     title: 'Client Files',
     metaTitle: 'Uploading & Managing Client Files | Clienter Docs',
     metaDescription:
-      'Upload, organise, and share files with your clients in Clienter. Learn about supported file types, storage, drag-and-drop uploads, and sharing via the client portal.',
+      'Upload, organise, and share files with your clients in Clienter. Learn about file types, storage, and sharing through the client portal.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Clients', href: '/docs/clients' },
@@ -333,7 +329,7 @@ export const CLIENTS_DOCS: Record<string, DocPage> = {
         heading: 'Uploading files',
         level: 2,
         content:
-          'You can upload files from the Files tab on any client detail page. Supported formats include images (JPG, PNG, SVG, WebP), PDFs, documents (DOCX, XLSX), archives (ZIP), and design files. Each file can be up to 10 MB.',
+          'You can upload files from the Files tab on any client detail page. Supported formats include images (JPG, PNG, SVG, WebP), PDFs, documents (DOCX, XLSX), archives (ZIP), and design files.',
         steps: [
           'Open the client detail page and switch to the Files tab.',
           'Click "Upload File" or drag and drop files directly into the tab.',
@@ -368,7 +364,7 @@ export const CLIENTS_DOCS: Record<string, DocPage> = {
         heading: 'Storage and limits',
         level: 3,
         content:
-          'File storage is included with every plan. Individual file uploads are capped at 10 MB. If you need to share larger files, consider uploading a ZIP archive or using an external file-sharing link in the Messages tab.',
+          'Every plan includes file storage, and the amount grows with the plan. See the pricing page for current storage limits. For very large files, use an external file-sharing link in the Messages tab.',
       },
     ],
     faqs: [
@@ -408,7 +404,7 @@ export const CLIENTS_DOCS: Record<string, DocPage> = {
           'The client portal is a private, branded space where your clients can view their projects, invoices, files, messages, and tasks — without needing access to your full Clienter dashboard. It gives your clients visibility and reduces back-and-forth emails.',
         callout: {
           type: 'info',
-          text: 'Free plan includes portal access for 1 client. Pro and Ultra plans support more portal clients.',
+          text: 'The portal is on every plan. The number of clients you can invite depends on your plan. See the pricing page for the current limits on each plan.',
         },
       },
       {
@@ -460,11 +456,11 @@ export const CLIENTS_DOCS: Record<string, DocPage> = {
     faqs: [
       {
         q: 'How many clients can access the portal?',
-        a: 'Free plan: 1 portal client. Pro and Ultra plans support additional portal clients.',
+        a: 'It depends on your plan. See the pricing page for the current limits on each plan.',
       },
       {
         q: 'Can I customise the portal\'s appearance?',
-        a: 'The portal uses your business name and branding from Settings. Full theme customisation is on the roadmap.',
+        a: 'The portal shows your business name. On the Ultra plan you can white-label it with your logo and brand color and use your own domain.',
       },
       {
         q: 'Is the portal secure?',
@@ -475,7 +471,7 @@ export const CLIENTS_DOCS: Record<string, DocPage> = {
       { title: 'Client detail page', href: '/docs/clients/client-details' },
       { title: 'Client files', href: '/docs/clients/client-files' },
       { title: 'Projects overview', href: '/docs/projects' },
-      { title: 'Invoices', href: '/docs/invoices' },
+      { title: 'Invoices', href: '/docs/invoicing' },
     ],
   },
 
@@ -484,7 +480,7 @@ export const CLIENTS_DOCS: Record<string, DocPage> = {
     title: 'Client Reviews',
     metaTitle: 'Collecting Client Reviews | Clienter Docs',
     metaDescription:
-      'Collect star-rating reviews from clients in Clienter. Share a public review page, embed a review badge on your website, and build social proof for your agency or freelance business.',
+      'Collect star-rating reviews from your clients in Clienter, share your public review page, and add a review badge to your website.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Clients', href: '/docs/clients' },
@@ -495,68 +491,49 @@ export const CLIENTS_DOCS: Record<string, DocPage> = {
         id: 'overview',
         heading: 'How client reviews work',
         level: 2,
-        content:
-          'Clienter lets you request and collect star-rating reviews from your clients. Each review includes a 1-to-5 star rating and an optional written testimonial. Reviews are collected through a simple link you share with the client.',
+        content: 'Your clients can rate a project from 1 to 5 stars and add a comment. They do it from the client portal, on their own project, so every review comes from a real client.'
       },
       {
         id: 'requesting-a-review',
         heading: 'Requesting a review',
         level: 2,
-        content:
-          'You can request a review from any client, whether or not they use the client portal.',
+        content: 'The client needs portal access. One-off projects can be reviewed once they are marked Completed. Retainers can be reviewed at any time.',
         steps: [
-          'Open the client detail page.',
-          'Click "Request Review" (or find it in the menu).',
-          'A personalised review link is generated for that client.',
-          'Share the link via email, message, or any channel you prefer.',
-          'The client clicks the link, selects a star rating, writes an optional testimonial, and submits.',
+          'Mark the project as Completed.',
+          'Open the project and find the Reviews card.',
+          'Copy the link, or send it by WhatsApp.',
+          'The client opens it, picks a rating, adds a comment if they want to, and submits.'
         ],
-        callout: {
-          type: 'tip',
-          text: 'Request reviews right after delivering a project — clients are most likely to respond when the work is fresh.',
-        },
+        callout: { type: 'tip', text: 'Request reviews right after delivering a project. Clients are most likely to respond when the work is fresh.' }
       },
       {
         id: 'public-review-page',
         heading: 'Public review page',
         level: 2,
-        content:
-          'Clienter gives you a public review page that displays all approved reviews with star ratings and testimonials. Share this page in proposals, on social media, or link to it from your website to build trust with potential clients.',
+        content: 'Every account has a public page that shows its reviews with star ratings and comments. New reviews appear on it right away. Share it in proposals, on social media, or from your website.'
       },
       {
         id: 'embeddable-badge',
         heading: 'Embeddable review badge',
         level: 2,
-        content:
-          'Want to show your average rating on your own website? Clienter provides an embeddable badge — a small snippet of code you paste into your site\'s HTML. The badge displays your average star rating and updates automatically as new reviews come in.',
+        content: 'The badge is a small piece of code for your own website. It shows your average rating and the number of reviews, and links to your public page.',
         steps: [
-          'Go to Settings > Reviews (or your public review page).',
-          'Copy the embed code snippet.',
-          'Paste it into your website\'s HTML where you want the badge to appear.',
-          'The badge renders your current average rating and total review count.',
-        ],
+          'Go to Settings > Organization and find the reviews badge card.',
+          'Copy the code.',
+          'Paste it into your website\'s HTML where you want the badge to appear.'
+        ]
       },
       {
         id: 'managing-reviews',
-        heading: 'Managing and moderating reviews',
-        level: 3,
-        content:
-          'All submitted reviews appear in your dashboard. You can approve, hide, or delete reviews. Only approved reviews are shown on your public review page and in the embeddable badge. This gives you control over what potential clients see.',
-      },
+        heading: 'Replying to reviews',
+        level: 2,
+        content: 'You can reply publicly to any review from the Reviews tab of your business page, and edit or remove your reply later. Reviews themselves cannot be edited, hidden, or deleted by you. That is why visitors can trust them.'
+      }
     ],
     faqs: [
-      {
-        q: 'Can clients edit their review after submitting?',
-        a: 'Not currently. If a client wants to update their review, you can delete the old one and send a new review request.',
-      },
-      {
-        q: 'Do reviews show the client\'s name?',
-        a: 'Yes, the client\'s name and their star rating are displayed. Written testimonials are shown if provided.',
-      },
-      {
-        q: 'Is the review page public by default?',
-        a: 'Yes, the public review page is accessible via its link. However, only approved reviews appear on it.',
-      },
+      { q: 'Can clients edit their review after submitting?', a: 'On a retainer, yes. On a one-off project the review is final once it is sent.' },
+      { q: 'Do reviews show the client\'s name?', a: 'Yes. The reviewer\'s name is shown with the star rating, and the comment if they wrote one.' },
+      { q: 'Can I hide a bad review?', a: 'No. You can reply to it publicly.' }
     ],
     relatedLinks: [
       { title: 'Client portal', href: '/docs/clients/client-portal' },

@@ -14,7 +14,7 @@ export const STUDIO = {
 } as const
 
 /** Clienter's own mark, as it sits in the owner app's rail. */
-export const CLIENTER_LOGO = '/logo.png'
+export const CLIENTER_LOGO = '/icon-192.png'
 
 export const CLIENT = {
   name: 'Nova Studio',
@@ -252,7 +252,7 @@ export const SCENES: Scene[] = [
     chrome: 'owner',
     title: 'A front door of her own',
     line: 'Switch on a portal that carries your name, not ours, and Clienter emails her a temporary password.',
-    tip: 'White-label, per client. Password sign-in, no magic links.',
+    tip: 'Your name and logo, per client. Password sign-in, no magic links.',
     cursor: { x: 1266, y: 522 },
     weight: 0.95,
   },

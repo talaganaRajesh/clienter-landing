@@ -5,7 +5,7 @@ export const CLIENTER_VS_VYAPAR: ComparePageConfig = {
   path: '/compare/clienter-vs-vyapar',
   competitor: 'Vyapar',
   competitorCategory: 'Indian GST billing, accounting & inventory app for shops & SMBs',
-  metaTitle: 'Clienter vs Vyapar: Freelancer CRM vs Billing (2026)',
+  metaTitle: 'Clienter vs Vyapar: Freelancer CRM vs Billing',
   metaDescription:
     'Clienter vs Vyapar compared for Indian freelancers and agencies — client projects vs shop billing, GST, pricing in ₹, and who each really fits.',
   keywords: [
@@ -72,7 +72,7 @@ export const CLIENTER_VS_VYAPAR: ComparePageConfig = {
     heading: 'Pricing: two tools for two different jobs',
     body: [
       'Vyapar has a free option and paid plans built around billing, accounting, and inventory for product businesses. We’re not quoting specific Vyapar numbers here because plans change — check vyapar.in for current pricing — but the value it charges for is billing-and-inventory depth, which is exactly what a shop or SMB is paying to get.',
-      'Clienter is priced for a services business: a Free plan forever (up to 3 clients and 5 projects, with the pipeline, invoicing, and meetings included), Pro at $19/month (₹399 in India) — up to 20 clients, 40 projects, 5 team members, and the branded client portal for every client), and Ultra at $39/month (₹799 in India) for unlimited everything.',
+      'Clienter is priced for a services business: a Free plan forever (the pipeline, invoicing, and meetings included), Pro at $19/month (₹399 in India) with higher limits and the branded portal for every client, and Ultra at $39/month (₹799 in India) with unlimited clients, projects and team members.',
       'The honest takeaway is that price isn’t really the deciding factor here — fit is. Paying for Vyapar’s inventory features you’ll never use, or paying for Clienter’s project and portal features when you just need counter billing, is the wrong trade either way. Pick the tool that matches the business you actually run.',
     ],
   },

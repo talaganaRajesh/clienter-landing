@@ -5,7 +5,7 @@ export const POST: BlogPost = {
   title: 'Revision Rounds: How to Stop Web Design Feedback Loops',
   metaTitle: 'Web Design Revision Rounds Explained',
   description:
-    'How to define revision rounds, collect feedback that is actually usable, handle the client who keeps changing their mind, and bill extra rounds without damaging the relationship.',
+    'How to define revision rounds, collect feedback you can use, handle a client who keeps changing their mind, and bill extra rounds without friction.',
   date: '2026-11-22',
   author: 'Talagana Rajesh',
   category: 'Web & software projects',
@@ -66,5 +66,8 @@ export const POST: BlogPost = {
     { href: '/blog/web-development-contract-essentials', label: 'Contract essentials', desc: 'Where the revision clause belongs.' },
     { href: '/for/web-design-agencies', label: 'For Web Design Agencies', desc: 'Approvals and projects in one workspace.' },
     { href: '/blog/how-to-collect-content-from-website-clients', label: 'Getting content from clients', desc: 'The other half of a stalled design stage.' },
+    { href: '/client-portal-for-web-design-clients', label: 'Client portal for web design clients', desc: 'Keep design feedback in one place.' },
+    { href: '/for/design-agencies', label: 'For Design Agencies', desc: 'Managing revisions across a design team.' },
+    { href: '/templates/website-change-request-form', label: 'Website change request form', desc: 'For changes that are not a revision.' },
   ],
 }

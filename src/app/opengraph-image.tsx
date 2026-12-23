@@ -63,7 +63,7 @@ export default function OpengraphImage() {
               maxWidth: '980px',
             }}
           >
-            <span>Run your freelance business</span>
+            <span>Run your web projects</span>
             <span style={{ color: '#ea580c' }}>without the chaos</span>
           </div>
           <div style={{ display: 'flex', gap: '12px' }}>

@@ -168,7 +168,10 @@ export default function LandingPage() {
             colour instead of being pasted onto it. */}
         <HeroStage>
           <div className="relative z-[2] flex flex-col items-center px-5 pt-40 text-center sm:px-8 sm:pt-48">
-            <Reveal>
+            {/* .hero-rise, not <Reveal>: Reveal starts at opacity 0 until the script
+                runs, which left the hero blank and made the cookie banner the
+                largest paint. The text here is visible from the first frame. */}
+            <div className="hero-rise">
               <Link
                 href="/agencies"
                 className="group inline-flex items-center gap-1.5 rounded-full bg-white/15 py-1.5 pl-1.5 pr-3 text-[11px] font-medium text-white ring-1 ring-inset ring-white/20 backdrop-blur-sm transition-colors duration-200 hover:bg-white/25 sm:gap-2 sm:pr-4 sm:text-[13px]"
@@ -181,9 +184,9 @@ export default function LandingPage() {
                 <span className="hidden sm:inline">Introducing the Marketplace: find verified agencies</span>
                 <ArrowRight className="h-3.5 w-3.5 -translate-x-0.5 transition-transform duration-200 group-hover:translate-x-0" />
               </Link>
-            </Reveal>
+            </div>
 
-            <Reveal delay={80}>
+            <div className="hero-rise" style={{ animationDelay: '80ms' }}>
               {/* Short on purpose: it has to say what Clienter is in one glance —
                   the CRM and operating system an agency runs its business on.
                   The sub-line below carries the detail (lifecycle, currencies,
@@ -193,16 +196,17 @@ export default function LandingPage() {
                 <span className="sr-only">Clienter: </span>
                 The CRM &amp; operating system that runs your <Accent>agency</Accent>
               </Title>
-            </Reveal>
+            </div>
 
-            <Reveal delay={160}>
+            <div className="hero-rise" style={{ animationDelay: '160ms' }}>
               <p className="mx-auto mt-6 max-w-[86ch] text-balance text-[15px] leading-[1.6] text-white/75 sm:text-[16px]">
-                Leads, quotes, contracts, projects, client portal and invoices in one login. Built
-                for agencies and freelancers, with GST-ready invoicing in India.
+                Client management software for agencies and freelancers who build websites and
+                software. Leads, quotes, contracts, projects, client portal and invoices in one login,
+                with GST-ready invoicing in India.
               </p>
-            </Reveal>
+            </div>
 
-            <Reveal delay={230}>
+            <div className="hero-rise" style={{ animationDelay: '230ms' }}>
               <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
                 {/* Primary on a saturated block is white-on-ink: the one
                     element that isn't the block colour is the one to press. */}
@@ -224,7 +228,7 @@ export default function LandingPage() {
                   See how it works
                 </Link>
               </div>
-            </Reveal>
+            </div>
 
             {/* Plain CSS fade-in rather than <Reveal>'s IntersectionObserver, so
                 this paints immediately instead of waiting on a scroll check. */}

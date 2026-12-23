@@ -80,6 +80,8 @@ export type FeaturePageConfig = {
   capabilities: string[]
   faqHeading: string
   faqs: SeoFaq[]
+  /** Optional link to the closest landing page, shown under the related grid. */
+  relatedLink?: { href: string; label: string }
   ctaTitle: string
   ctaSubtitle: string
 }
@@ -116,7 +118,7 @@ const CLIENT_MANAGEMENT: FeaturePageConfig = {
   },
   stepsHeading: 'How to use client management',
   steps: [
-    { title: 'Add a client', desc: 'Create a client with their name, company, contact details, and notes in a few seconds — or import a list to get started fast.' },
+    { title: 'Add a client', desc: 'Create a client with their name, company, contact details, and notes in a few seconds.' },
     { title: 'Attach their work', desc: 'Link projects, invoices, payments, and files to the client so everything about them collects in one place automatically.' },
     { title: 'Set a status', desc: 'Mark each client active, lead, or on-hold so you can see the state of every relationship at a glance.' },
     { title: 'Open one profile', desc: 'Whenever you need context, open the client to see their full timeline — no switching between apps.' },
@@ -145,9 +147,9 @@ const CLIENT_MANAGEMENT: FeaturePageConfig = {
   ],
   faqHeading: 'Client management FAQs',
   faqs: [
-    { q: 'Can I import my existing clients?', a: 'Yes. You can add clients manually in seconds or bring across an existing list, then attach their projects, invoices, and notes so their full history builds up in one profile.' },
+    { q: 'Can I import my existing clients?', a: 'Not as a file yet. Clients are added one at a time, which takes a few seconds each. Start with the ones you are working with now, then attach their projects, invoices, and notes so their full history builds up in one profile.' },
     { q: 'Does each client’s history update automatically?', a: 'Yes. When you raise an invoice, record a payment, or run a project for a client, it’s linked to their profile automatically — so the timeline is always current without extra data entry.' },
-    { q: 'How many clients can I manage?', a: 'The Free plan covers up to 3 clients, Pro up to 20, and Ultra is unlimited. Leads are counted separately (only open ones — won or lost leads free their slot), so a prospect only uses a client slot once it converts.' },
+    { q: 'How many clients can I manage?', a: 'It depends on your plan: Free is enough to start, Pro raises the limit, and Ultra is unlimited. The pricing page has the exact numbers. Leads are counted separately, and only while they are open, so a prospect only uses a client slot once it converts.' },
   ],
   ctaTitle: 'Bring every client into one profile',
   ctaSubtitle: 'Start free and set up your first client in minutes. No credit card required.',
@@ -162,7 +164,7 @@ const CRM_PIPELINE: FeaturePageConfig = {
   icon: KanbanSquare,
   metaTitle: 'CRM & Lead Pipeline — Turn Prospects into Clients',
   metaDescription:
-    'How the CRM lead pipeline works in Clienter: capture every enquiry on a visual pipeline, move it through your stages, and convert a win to a client in a click.',
+    'How the CRM lead pipeline works in Clienter: capture every enquiry on a visual pipeline, move it through your stages and turn a win into a client in a click.',
   keywords: [
     'lead pipeline',
     'sales pipeline',
@@ -214,7 +216,7 @@ const CRM_PIPELINE: FeaturePageConfig = {
   ],
   faqHeading: 'Lead pipeline FAQs',
   faqs: [
-    { q: 'How many leads can I track?', a: 'Free includes up to 20 active leads, Pro up to 200, and Ultra is unlimited. Only open leads count — once a lead is won, lost, or converted to a client it frees its slot, so the pipeline keeps moving.' },
+    { q: 'How many leads can I track?', a: 'Free has a limit on active leads, Pro raises it, and Ultra is unlimited. The pricing page has the exact numbers. Only open leads count — once a lead is won, lost, or converted to a client it frees its slot, so the pipeline keeps moving.' },
     { q: 'Can I customise the pipeline stages?', a: 'Yes. You can create and reorder the columns to match how you sell. The Won and Lost stages at the ends are protected so your conversion and loss data stays reliable.' },
     { q: 'What happens when I win a deal?', a: 'Marking a lead as won lets you convert it to a client in one click, carrying its details across so you can start projects and invoicing without re-entering anything.' },
   ],
@@ -284,8 +286,8 @@ const PROJECT_MANAGEMENT: FeaturePageConfig = {
   faqHeading: 'Project management FAQs',
   faqs: [
     { q: 'Are projects linked to clients?', a: 'Yes. Every project belongs to a client, so opening a client shows all their projects and opening a project shows the client it’s for — plus the invoices and payments attached.' },
-    { q: 'Can I assign projects to my team?', a: 'Yes. Free includes one teammate; on Pro you can add up to 5 team members and assign them to projects and tasks with role-based access; Ultra makes team members unlimited.' },
-    { q: 'How many projects can I run?', a: 'The Free plan includes up to 5 projects, Pro up to 40, and Ultra is unlimited — so the workspace grows with your business.' },
+    { q: 'Can I assign projects to my team?', a: 'Yes. Invite teammates and assign them to projects and tasks with role-based access. This works on every plan. Pro raises how many people you can add, and Ultra makes team members unlimited.' },
+    { q: 'How many projects can I run?', a: 'Free is enough for your first projects, Pro raises the limit, and Ultra is unlimited. The pricing page has the exact numbers.' },
   ],
   ctaTitle: 'Run every project like clockwork',
   ctaSubtitle: 'Start free and put your projects, tasks, and budgets on one board.',
@@ -296,68 +298,68 @@ const INVOICING: FeaturePageConfig = {
   slug: 'invoicing',
   path: '/features/invoicing',
   navLabel: 'Invoicing & Payments',
-  navDescription: 'GST-ready invoices, PDF export & payment tracking',
+  navDescription: 'Branded invoices, PDF export & payment tracking',
   icon: FileText,
-  metaTitle: 'Invoicing & Payments — GST-Ready Invoices in a Minute',
+  metaTitle: 'Invoicing & Payment Tracking for Web Projects',
   metaDescription:
-    'How invoicing works in Clienter: build an invoice with line items and tax in any of ~30 currencies, send a branded PDF, and track paid, pending and overdue.',
+    'Invoice website and software clients in 38 currencies with your own tax rate per line, or GST-compliant in India. Track what is paid and what is due.',
   keywords: [
     'invoicing',
     'GST invoice software',
     'invoice generator',
     'payment tracking',
     'invoice management',
-    'freelancer invoices India',
+    'invoicing for web developers',
   ],
   eyebrow: 'Invoicing & Payments',
-  h1: 'Send GST-ready invoices in a',
+  h1: 'Send professional invoices in a',
   h1Highlight: 'minute',
   subheading:
     'Professional, branded invoices with line items, tax, and one-click PDF export — plus payment tracking so you always know who’s paid and who owes you.',
   intro: {
     heading: 'What is invoicing in Clienter?',
     body: [
-      'Invoicing in Clienter lets you build professional, GST-ready invoices in minutes: add line items with quantities and rates, apply tax, and put your business and GST details on every invoice. Amounts are in ₹ by default, so it fits how Indian freelancers and agencies actually bill. One click exports a clean, branded PDF you can send straight to your client.',
+      'Invoicing in Clienter lets you build professional invoices in minutes: add line items with quantities and rates, apply your own tax rate per line, and put your business and tax details on every invoice. Each client can have their own currency, with 38 supported, and invoices are GST-compliant for India. One click exports a clean, branded PDF you can send straight to your client.',
       'Every invoice is linked to its client and project and connected to payment tracking, so as money comes in your dashboard updates on its own. You can see at a glance what’s paid, what’s pending, and what’s overdue — no separate spreadsheet, no manual math, and a far more professional look than a Word template.',
     ],
   },
   stepsHeading: 'How to use invoicing',
   steps: [
-    { title: 'Start an invoice', desc: 'Create an invoice for a client and project, with your business and GST details pre-filled.' },
-    { title: 'Add line items', desc: 'Add items with quantities, rates, and tax — totals calculate automatically in ₹.' },
+    { title: 'Start an invoice', desc: 'Create an invoice for a client and project, with your business and tax details pre-filled.' },
+    { title: 'Add line items', desc: 'Add items with quantities, rates, and tax — totals calculate automatically in your client’s currency.' },
     { title: 'Export & send', desc: 'Download a clean, branded PDF and send it to your client in one click.' },
     { title: 'Track payment', desc: 'Record payments as they arrive and watch paid, pending, and overdue update live.' },
   ],
   helpsHeading: 'How invoicing helps you',
   helps: [
     { icon: Zap, title: 'Get paid faster', desc: 'Professional invoices out the door in a minute mean less friction and quicker payment.' },
-    { icon: Sparkles, title: 'Look established', desc: 'Branded, GST-ready invoices make a one-person studio look like an agency twice its size.' },
+    { icon: Sparkles, title: 'Look established', desc: 'Branded, tidy invoices make a one-person studio look like an agency twice its size.' },
     { icon: Eye, title: 'Know who owes you', desc: 'A live view of paid, pending, and overdue means no more chasing blind or forgetting dues.' },
-    { icon: CreditCard, title: 'Built for India', desc: 'Rupee amounts and GST details out of the box — no wrestling a foreign tool into shape.' },
+    { icon: CreditCard, title: 'Bills the way you do', desc: '38 currencies and your own tax rate per line, and GST-compliant invoices for India.' },
   ],
   whereHeading: 'Where invoicing fits',
   where: [
     { title: 'Freelancers billing monthly', desc: 'Tired of copying last month’s invoice from a Word template every single time.' },
-    { title: 'GST-registered businesses', desc: 'Needing tax and business details on every invoice, done correctly.' },
+    { title: 'Studios with clients abroad', desc: 'Billing each client in their own currency, with the right tax and business details on every invoice.' },
     { title: 'Agencies tracking dues', desc: 'Juggling many invoices and needing to see outstanding payments at a glance.' },
   ],
   capabilitiesHeading: 'What’s included',
   capabilities: [
     'Line items with quantity, rate & tax',
-    'GST & business details on every invoice',
+    'Business & tax details on every invoice',
     'One-click branded PDF export',
-    'Amounts in ₹ by default',
+    'Per-client currency, 38 supported',
     'Linked to clients & projects',
     'Paid / pending / overdue tracking',
   ],
   faqHeading: 'Invoicing FAQs',
   faqs: [
-    { q: 'Can I add GST to invoices?', a: 'Yes. Invoices support tax and carry your GST and business details, with amounts in ₹ by default, so your invoices are ready to send to Indian clients.' },
+    { q: 'Can I add GST to invoices?', a: 'Yes. Invoices carry your GSTIN and business details with the CGST/SGST split, so they are GST-compliant for India. Outside India, set your own tax rate on each line and bill in your client’s currency.' },
     { q: 'Do invoices link to payments?', a: 'Yes. Each invoice is tied to its client and project, and as you record payments the dashboard updates to show what’s paid, pending, and overdue automatically.' },
     { q: 'Is there a free invoice generator?', a: 'Yes — Clienter also offers a free, no-signup invoice generator you can use in your browser, and full invoicing (linked to clients and payments) is built into the app on every plan.' },
   ],
   ctaTitle: 'Send invoices that get you paid',
-  ctaSubtitle: 'Start free and raise your first GST-ready invoice in minutes.',
+  ctaSubtitle: 'Start free and raise your first invoice in minutes.',
 }
 
 // ── Client Portal ────────────────────────────────────────────────────────────
@@ -365,9 +367,13 @@ const CLIENT_PORTAL: FeaturePageConfig = {
   slug: 'client-portal',
   path: '/features/client-portal',
   navLabel: 'Client Portal',
-  navDescription: 'A white-label login where clients view work & pay',
+  navDescription: 'A branded login where clients follow work and see invoices',
+  relatedLink: {
+    href: '/client-portal-for-web-design-clients',
+    label: 'Portals for web design and development clients',
+  },
   icon: LayoutDashboard,
-  metaTitle: 'White-Label Client Portal — A Branded Space for Clients',
+  metaTitle: 'Client Portal for Web and Software Clients',
   metaDescription:
     'How the client portal works in Clienter: give each client a branded login to follow the project, download invoices, open files and sign documents.',
   keywords: [
@@ -384,17 +390,17 @@ const CLIENT_PORTAL: FeaturePageConfig = {
   h1: 'A branded portal your clients will',
   h1Highlight: 'love',
   subheading:
-    'Give every client a secure, white-label login — your name and logo, not ours — where they view projects, download invoices, access files, and sign documents themselves.',
+    'Give every client a secure login under your agency name and logo, where they view projects, download invoices, access files and sign documents.',
   intro: {
-    heading: 'What is the white-label client portal?',
+    heading: 'What is the client portal?',
     body: [
-      'The client portal is a branded space where your clients log in to see everything about their work with you. It carries your agency’s name and logo — not Clienter’s — so it feels like a premium tool you built. You invite a client by email; they get their own password and set a new one the first time they sign in.',
-      'Inside, clients can follow project progress, download their invoice PDFs, open files through secure links, and sign proposals and documents digitally. That self-serve experience cuts down the endless “can you send me that again?” emails and makes even a solo freelancer feel like an established agency.',
+      'Clienter’s client portal is a private login for your web or software clients. They follow project progress, open files, download invoices and sign documents under your agency name and logo. Every plan includes a portal. The Free plan shows a small “Powered by Clienter” line, which paid plans remove.',
+      'You invite a client by email; they get a temporary password and set their own the first time they sign in. From then on they find things themselves. That self-serve experience cuts down the endless “can you send me that again?” emails and makes even a solo freelancer feel like an established agency.',
     ],
   },
   stepsHeading: 'How to use the client portal',
   steps: [
-    { title: 'Brand it', desc: 'Add your agency name and logo so the portal looks like your own product, not Clienter’s.' },
+    { title: 'Brand it', desc: 'Add your agency name and logo so the portal carries your brand.' },
     { title: 'Invite your client', desc: 'Switch on their portal and we email them a sign-in link and a temporary password — they choose their own on first use.' },
     { title: 'Share the work', desc: 'Projects, invoices, and files appear in their portal automatically as you work.' },
     { title: 'Let them self-serve', desc: 'Clients download invoices, open files, and sign documents themselves — no back-and-forth.' },
@@ -414,7 +420,8 @@ const CLIENT_PORTAL: FeaturePageConfig = {
   ],
   capabilitiesHeading: 'What’s included',
   capabilities: [
-    'White-label branding (your name & logo)',
+    'Your agency name and logo on every plan',
+    'White label in your brand colour on Ultra',
     'Your own domain on Ultra — portal.youragency.com',
     'Private sign-in for each client, with password reset',
     'Project progress for clients',

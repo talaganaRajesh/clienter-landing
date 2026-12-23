@@ -69,9 +69,11 @@ export const metadata: Metadata = {
   category: 'business software',
   formatDetection: { telephone: false, email: false, address: false },
   icons: {
-    icon: '/logo.png',
-    shortcut: '/logo.png',
-    apple: '/logo.png',
+    icon: [
+      { url: '/favicon.ico', sizes: '48x48' },
+      { url: '/icon-192.png', sizes: '192x192', type: 'image/png' },
+    ],
+    apple: { url: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' },
   },
   robots: {
     index: true,

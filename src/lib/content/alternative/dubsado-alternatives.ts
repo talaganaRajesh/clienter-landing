@@ -1,5 +1,7 @@
 import { Zap, FolderKanban, Wallet, Globe2, Users, Sparkles } from 'lucide-react'
 import type { AlternativePageConfig } from './_type'
+import { SUMMARY_ROWS } from './_summary'
+import { priceSentence } from '@/lib/pricing'
 import { SOURCES, VERIFIED_2026_10 } from '@/lib/content/sources'
 
 /**
@@ -17,9 +19,9 @@ export const DUBSADO_ALTERNATIVES: AlternativePageConfig = {
   path: '/alternatives/dubsado-alternatives',
   competitor: 'Dubsado',
   tagline: 'Five real Dubsado alternatives, sorted by how long they take to set up.',
-  metaTitle: 'Best Dubsado Alternatives in 2026 (5 Compared)',
+  metaTitle: 'Dubsado Alternatives: 5 Compared by Setup Time',
   metaDescription:
-    'Five real Dubsado alternatives compared on setup time, price, teams and tax — Clienter, HoneyBook, Bonsai, Plutio and Moxie, with checkable sources.',
+    'Dubsado alternatives compared on setup time, price, teams and tax: Clienter, HoneyBook, Bonsai, Plutio and Moxie, with a link to each pricing page.',
   keywords: [
     'dubsado alternatives',
     'best dubsado alternatives',
@@ -27,7 +29,7 @@ export const DUBSADO_ALTERNATIVES: AlternativePageConfig = {
     'dubsado competitors',
     'simpler than dubsado',
   ],
-  ogTitle: 'The best Dubsado alternatives in 2026',
+  ogTitle: 'The best Dubsado alternatives',
   ogDescription:
     'Dubsado is powerful and setup-heavy. Five alternatives compared on how fast you can actually start, plus price, teams and tax.',
   breadcrumbLabel: 'Dubsado Alternatives',
@@ -35,13 +37,24 @@ export const DUBSADO_ALTERNATIVES: AlternativePageConfig = {
   h1: 'The best Dubsado',
   h1Highlight: 'alternatives',
   subheading:
-    'Dubsado has the deepest forms and automation in its category. The reason people leave is rarely a missing feature — it is that the tool only pays off once it is fully configured, and a half-built workflow helps nobody. Here are five alternatives, with prices read from each vendor’s own pricing page on 4 October 2026.',
+    `Dubsado has the deepest forms and automation in its category. The reason people leave is rarely a missing feature — it is that the tool only pays off once it is fully configured, and a half-built workflow helps nobody. Clienter is usable the same day, has a free plan, and paid plans start at ${priceSentence('Pro')}. Here are five alternatives, with prices read from each vendor’s own pricing page on 4 October 2026.`,
+  summaryTable: {
+    caption: 'Five Dubsado alternatives at a glance. Prices read on 4 October 2026.',
+    rows: [
+      SUMMARY_ROWS.clienter,
+      SUMMARY_ROWS.honeybook,
+      SUMMARY_ROWS.bonsai,
+      SUMMARY_ROWS.plutio,
+      SUMMARY_ROWS.moxie,
+    ],
+  },
   intro: {
     heading: 'Why people look for a Dubsado alternative',
     body: [
       'Dubsado is a serious piece of software. Its form builder is the best in this category, its workflows can carry a client from enquiry form through contract, questionnaire, invoice and offboarding without you touching anything, and people who have invested the time in it are often evangelical about it. If you want to engineer a hands-off client process, it is the tool to beat.',
       'That strength is also the reason people leave. Dubsado is setup-heavy by design: the value lives in the configuration, so the tool is at its least useful on day one and most useful in month three. Plenty of freelancers and small agencies never reach month three — they half-build a workflow, keep doing the rest by hand, and end up paying for depth they are not using. "Too complicated" is the most common thing said about Dubsado, and it is a fair description of a trade-off rather than a flaw.',
       'The second reason is that there is no free-forever plan: a free trial, then a paid tier. The third, for anyone outside the US, is that its invoicing follows US conventions and GST-compliant invoicing is not listed on its pricing page.',
+      'If you build websites or software, look past the booking. You need stages for design, build and launch, a deposit and milestone invoices, and somewhere the client can see progress. That is the job Clienter was made for.',
       'Five alternatives follow, ordered loosely from "usable today" to "worth the configuration". Ours is first because this is our site; where another tool is the better buy, the page says so. Every pricing page is linked at the bottom.',
     ],
   },
@@ -79,7 +92,7 @@ export const DUBSADO_ALTERNATIVES: AlternativePageConfig = {
       {
         icon: Zap,
         title: 'Automation where it pays',
-        desc: 'Auto-invoiced retainers, payment reminders and lead follow-up prompts — not a visual workflow builder.',
+        desc: 'Lead follow-up prompts on every plan, auto-invoiced retainers and invoice reminders on Pro and Ultra. Not a visual workflow builder.',
       },
       {
         icon: Wallet,
@@ -93,7 +106,7 @@ export const DUBSADO_ALTERNATIVES: AlternativePageConfig = {
       },
       {
         icon: Globe2,
-        title: 'About 30 currencies',
+        title: '38 currencies',
         desc: 'A different currency per client, a custom tax rate per line item, GST-compliant invoices for India.',
       },
       {
@@ -109,7 +122,7 @@ export const DUBSADO_ALTERNATIVES: AlternativePageConfig = {
     items: [
       {
         name: '1. Clienter — best if you want to start today',
-        desc: 'Leads, AI-assisted quotes, e-signed contracts, projects with budgets, a branded client portal, invoices in ~30 currencies, team payouts and payroll. Free forever, then $19 or $39 a month flat (₹399 / ₹799 in India). The honest trade against Dubsado: you lose the form builder and branching workflows entirely, and there is no time tracking or payment processing. Choose it if "I never finished setting it up" is why you are reading this page.',
+        desc: 'Leads, AI-assisted quotes, e-signed contracts, projects with budgets, a branded client portal, invoices in 38 currencies, team payouts and payroll. Free forever, then $19 or $39 a month flat (₹399 / ₹799 in India). The honest trade against Dubsado: you lose the form builder and branching workflows entirely, and there is no time tracking or payment processing. Choose it if "I never finished setting it up" is why you are reading this page.',
       },
       {
         name: '2. Moxie — best gentler suite for one person',
@@ -143,7 +156,7 @@ export const DUBSADO_ALTERNATIVES: AlternativePageConfig = {
       'Clienter: no form builder, no branching workflows',
       'Usable the same day — client, quote, invoice',
       'Free forever, no card, no countdown',
-      'Invoices in ~30 currencies, GST-compliant for India',
+      'Invoices in 38 currencies, GST-compliant for India',
       'Team payouts, and payroll on Ultra',
     ],
   },
@@ -164,11 +177,11 @@ export const DUBSADO_ALTERNATIVES: AlternativePageConfig = {
     },
     {
       q: 'Is there a simpler alternative to Dubsado?',
-      a: 'Yes, and it is the main reason this page exists. Clienter has no workflow builder at all: you add a client, send a quote, run the project on a board and raise an invoice, with automation limited to retainer invoicing and payment reminders. That is less powerful than Dubsado by design. Moxie and HoneyBook also sit well short of Dubsado’s configuration depth while offering more polish than either of us.',
+      a: 'Yes, and it is the main reason this page exists. Clienter has no workflow builder at all: you add a client, send a quote, run the project on a board and raise an invoice, with automation limited to retainer invoicing and invoice reminders, both on Pro and Ultra. That is less powerful than Dubsado by design. Moxie and HoneyBook also sit well short of Dubsado’s configuration depth while offering more polish than either of us.',
     },
     {
       q: 'Is there a free Dubsado alternative?',
-      a: 'Of the five here, only Clienter has a free-forever plan — the whole product for up to 3 clients and 5 projects, no card. HoneyBook, Bonsai, Plutio and Moxie all list free trials rather than free tiers, between 7 and 14 days. Dubsado itself offers a trial.',
+      a: 'Of the five here, only Clienter has a free-forever plan — the core tools, no card. HoneyBook, Bonsai, Plutio and Moxie all list free trials rather than free tiers, between 7 and 14 days. Dubsado itself offers a trial.',
     },
     {
       q: 'Which Dubsado alternative works for a team?',
@@ -187,8 +200,8 @@ export const DUBSADO_ALTERNATIVES: AlternativePageConfig = {
     },
     {
       href: '/alternatives/dubsado-alternative',
-      label: 'Switching from Dubsado',
-      desc: 'What moving across actually involves.',
+      label: 'Dubsado alternative for India',
+      desc: 'INR billing and GST invoices, specifically.',
     },
     {
       href: '/alternatives/honeybook-alternatives',

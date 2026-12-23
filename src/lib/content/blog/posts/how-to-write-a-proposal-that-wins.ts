@@ -1,7 +1,7 @@
 import type { BlogPost } from '../_type'
 
 /**
- * DRAFT — see `draft` in ../_type.ts. Written 2026-10-04, unpublished.
+ * Written 2026-10-04, published 2026-11-22.
  * Cluster: proposals and quotes (docs/content-plan.md). Middle of funnel.
  */
 export const POST: BlogPost = {
@@ -10,7 +10,7 @@ export const POST: BlogPost = {
   metaTitle: 'How to Write a Proposal That Wins the Work',
   description:
     'A proposal structure that wins: what goes in each of the eight sections, how to present price, and the three mistakes that lose work you should have won.',
-  date: '2026-10-04',
+  date: '2026-11-22',
   author: 'Talagana Rajesh',
   category: 'Freelance business',
   categorySlug: 'freelance-business',
@@ -219,5 +219,6 @@ export const POST: BlogPost = {
       label: 'Preventing scope creep',
       desc: 'Why the exclusions section earns its place.',
     },
+    { href: '/templates/scope-of-work-template', label: 'Scope of work template', desc: 'Attach the detail to the proposal.' },
   ],
 }

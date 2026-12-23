@@ -1,7 +1,7 @@
 import type { BlogPost } from '../_type'
 
 /**
- * DRAFT — see `draft` in ../_type.ts. Written 2026-10-04, unpublished.
+ * Written 2026-10-04, published 2026-11-22.
  * Cluster: pricing (docs/content-plan.md). Middle of funnel. Sits above the
  * published retainers-vs-project post, which it links to for the detail.
  */
@@ -11,7 +11,7 @@ export const POST: BlogPost = {
   metaTitle: 'Agency Pricing Models: Five Ways to Charge',
   description:
     'Hourly, fixed-fee, retainer, value-based and productised pricing compared on risk, cash flow and ceiling — with the one question that picks the right model.',
-  date: '2026-10-04',
+  date: '2026-11-22',
   author: 'Talagana Rajesh',
   category: 'Agency operations',
   categorySlug: 'agency-operations',
@@ -153,7 +153,7 @@ export const POST: BlogPost = {
     },
     {
       type: 'p',
-      text: 'In Clienter, a retainer project raises and emails its own invoice on its billing day, fixed-fee projects carry a budget you can watch against actual, out-of-scope work is logged against the project rather than lost in your inbox, and each project shows its own profit alongside the overall forecast. That is the point at which running three pricing models stops being an administrative tax.',
+      text: 'In Clienter, a retainer project raises and emails its own invoice on its billing day (on Pro and Ultra), fixed-fee projects carry a budget you can watch against actual, out-of-scope work is logged against the project rather than lost in your inbox, and each project shows its own profit alongside the overall forecast. That is the point at which running three pricing models stops being an administrative tax.',
     },
   ],
   faqs: [

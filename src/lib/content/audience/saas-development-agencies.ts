@@ -14,7 +14,7 @@ export const SAAS_DEVELOPMENT_AGENCIES: AudiencePageConfig = {
   audience: 'SaaS development agencies',
   metaTitle: 'SaaS Development Agency CRM & Project Software',
   metaDescription:
-    'Run product builds, sprint retainers and long client engagements in one workspace — signed scopes, phase boards, team roles, milestone invoicing and client portals. Free to start.',
+    'Run product builds and sprint retainers in one workspace: signed scopes, phase boards, team roles, milestone invoices and client portals. Start free.',
   keywords: [
     'SaaS development agency CRM',
     'software development agency management software',
@@ -27,7 +27,7 @@ export const SAAS_DEVELOPMENT_AGENCIES: AudiencePageConfig = {
     'milestone invoicing for software projects',
     'software agency operations software',
   ],
-  ogTitle: 'SaaS Development Agency CRM & Project Software — Clienter',
+  ogTitle: 'SaaS development agency CRM and project software',
   ogDescription:
     'Product builds, sprint retainers, signed scopes, milestone invoices and client portals in one workspace built for software studios.',
   breadcrumbLabel: 'For SaaS Development Agencies',
@@ -137,8 +137,8 @@ export const SAAS_DEVELOPMENT_AGENCIES: AudiencePageConfig = {
   pricing: {
     heading: 'One flat price for the whole studio',
     body: [
-      'Free covers 3 clients and 5 projects with every feature on — pipeline, SOWs, phase boards, change logs, milestone and recurring invoicing, client portals. Free forever and no card to begin.',
-      'A small studio fits Pro at $19/month (₹399 in India) with 20 clients, 40 projects, 5 team members and branded portals. A shop running several long engagements at once takes Ultra at $39/month (₹799 in India) for unlimited clients, projects and team members. Nothing is charged per seat, so a hiring round never changes the software bill.',
+      'Free covers the pipeline, SOWs, phase boards, change logs, milestone invoicing and a client portal for one client. It is free forever, with no card to begin. The core tools are on every plan, including Free. Paid plans raise the limits and add automation.',
+      'A small studio fits Pro at $19/month (₹399 in India), with higher limits, auto-invoiced retainers and a branded portal for every client. A shop running several long engagements at once takes Ultra at $39/month (₹799 in India) for unlimited clients, projects and team members. Nothing is charged per seat.',
     ],
   },
   faqHeading: 'SaaS development agency FAQs',
@@ -165,6 +165,7 @@ export const SAAS_DEVELOPMENT_AGENCIES: AudiencePageConfig = {
     { href: '/for/app-development-agencies', label: 'For App Development Agencies', desc: 'Mobile builds, phases and change control.' },
     { href: '/features/client-portal', label: 'Client Portal', desc: 'Stakeholder-readable progress without a status call.' },
     { href: '/blog/software-development-statement-of-work', label: 'Writing a Statement of Work', desc: 'The scope document that settles month-six arguments.' },
+    { href: '/compare/clienter-vs-linear', label: 'Clienter vs Linear for client work', desc: 'Issue tracking next to client management.' },
   ],
   ctaTitle: 'Run the studio, not just the sprints',
   ctaSubtitle: 'Create a free account and put clients, scopes, phases and billing in one workspace.',

@@ -206,7 +206,7 @@ export function SeoLanding({ config }: { config: SeoLandingConfig }) {
         <Reveal className="mx-auto max-w-2xl text-center">
           <Title size="sm">Keep exploring</Title>
         </Reveal>
-        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className={`mt-10 grid gap-4 sm:grid-cols-2 ${related.length % 4 ? 'lg:grid-cols-3' : 'lg:grid-cols-4'}`}>
           {related.map(({ href, label, desc }, i) => (
             <Reveal key={href} delay={i * 70}>
               <Link href={href} className="group block h-full">

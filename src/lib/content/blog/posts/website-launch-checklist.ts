@@ -5,7 +5,7 @@ export const POST: BlogPost = {
   title: 'The Website Launch Checklist Every Developer Should Run',
   metaTitle: 'Website Launch Checklist for Developers',
   description:
-    'A practical go-live checklist for client websites — redirects, indexing, forms, analytics, performance, security, backups and handover — plus the steps that cost real money when missed.',
+    'A go-live checklist for client websites: redirects, indexing, forms, analytics, speed, security, backups and the steps that cost money when missed.',
   date: '2026-11-22',
   author: 'Talagana Rajesh',
   category: 'Web & software projects',
@@ -119,5 +119,6 @@ export const POST: BlogPost = {
     { href: '/for/web-development-agencies', label: 'For Web Development Agencies', desc: 'Running parallel builds through to go-live.' },
     { href: '/blog/website-handover-checklist', label: 'Website handover checklist', desc: 'What to give the client after go-live.' },
     { href: '/blog/wordpress-maintenance-plan-pricing', label: 'Maintenance plan pricing', desc: 'Turning a launch into recurring revenue.' },
+    { href: '/templates/website-sign-off-form', label: 'Website sign-off form', desc: 'Get written approval before you go live.' },
   ],
 }

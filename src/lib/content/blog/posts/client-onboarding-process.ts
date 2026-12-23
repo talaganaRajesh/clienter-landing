@@ -1,8 +1,7 @@
 import type { BlogPost } from '../_type'
 
 /**
- * DRAFT — see `draft` in ../_type.ts. Written 2026-10-04, unpublished: noindex,
- * out of the sitemap, not linked from anywhere, draft banner on the page.
+ * Written 2026-10-04, published 2026-11-22.
  *
  * Cluster: client onboarding (see docs/content-plan.md). Middle of funnel.
  * No invented statistics, no fabricated quotes, no named customers.
@@ -13,7 +12,7 @@ export const POST: BlogPost = {
   metaTitle: 'Client Onboarding Process: A Step-by-Step Guide',
   description:
     'A client onboarding process you can run the same way every time: the eight steps, who does what, what to automate, and the mistakes that cost you trust.',
-  date: '2026-10-04',
+  date: '2026-11-22',
   author: 'Talagana Rajesh',
   category: 'Agency operations',
   categorySlug: 'agency-operations',
@@ -212,5 +211,6 @@ export const POST: BlogPost = {
       label: 'Contract template',
       desc: 'A starting point for step one.',
     },
+    { href: '/client-management-software', label: 'Client management software', desc: 'Keep every new client on one record.' },
   ],
 }

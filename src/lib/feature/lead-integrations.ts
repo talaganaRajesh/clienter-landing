@@ -9,7 +9,7 @@ export const LEAD_INTEGRATIONS: FeaturePageConfig = {
   icon: Plug,
   metaTitle: 'Lead Integrations — Auto-Import Leads from Meta & Google',
   metaDescription:
-    'Connect Meta Lead Ads, Google Ads, IndiaMART and custom webhooks so every new lead lands in your Clienter pipeline automatically — no CSV exports, no copy-paste.',
+    'Connect Meta Lead Ads, Google Ads, IndiaMART and custom webhooks so new leads land in your pipeline automatically, with no CSV exports. On Pro and Ultra.',
   keywords: [
     'lead integrations',
     'Meta lead ads integration',
@@ -58,13 +58,14 @@ export const LEAD_INTEGRATIONS: FeaturePageConfig = {
     'Custom webhooks for any source',
     'Source tagged on every lead',
     'Leads land straight in your pipeline',
+    'On the Pro and Ultra plans',
   ],
   faqHeading: 'Lead integrations FAQs',
   faqs: [
     { q: 'Which lead sources can I connect?', a: 'Meta Lead Ads, Google Ads, and IndiaMART have ready-made connections, and a custom webhook lets you pull leads from your own website, chatbot, or any tool that can post data — so most sources are covered.' },
     { q: 'Do new leads really arrive automatically?', a: 'Yes. Once a source is connected, each new enquiry becomes a card in your pipeline on its own, with its source tagged — there’s no exporting, importing, or copy-paste once setup is done.' },
-    { q: 'Is this included on every plan?', a: 'Yes — lead integrations are free on every plan. Limits only ever apply to how many leads you track at once, never to connecting your sources.' },
+    { q: 'Is this included on every plan?', a: 'No. Lead integrations are on Pro and Ultra. On Free you add leads to the pipeline yourself, and follow-up reminders are included. The pricing page shows what each plan includes.' },
   ],
   ctaTitle: 'Stop losing leads between the ad and the reply',
-  ctaSubtitle: 'Start free and connect your first lead source in minutes. No credit card required.',
+  ctaSubtitle: 'Start free with the pipeline, and connect your lead sources on Pro or Ultra.',
 }

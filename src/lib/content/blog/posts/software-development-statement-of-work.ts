@@ -5,7 +5,7 @@ export const POST: BlogPost = {
   title: 'Writing a Statement of Work for a Software Project',
   metaTitle: 'Statement of Work for Software Projects',
   description:
-    'How to write an SOW that survives a long build — deliverables, assumptions, exclusions, acceptance criteria, the change control process, and the sections that settle month-six disagreements.',
+    'How to write an SOW that survives a long build: deliverables, assumptions, exclusions, acceptance criteria and a change control process.',
   date: '2026-11-22',
   author: 'Talagana Rajesh',
   category: 'Web & software projects',
@@ -68,5 +68,6 @@ export const POST: BlogPost = {
     { href: '/blog/web-development-contract-essentials', label: 'Web development contract essentials', desc: 'The shorter agreement for website builds.' },
     { href: '/blog/how-to-prevent-scope-creep', label: 'How to prevent scope creep', desc: 'Change control in daily practice.' },
     { href: '/for/app-development-agencies', label: 'For App Development Agencies', desc: 'Phases, change logs and milestone billing.' },
+    { href: '/for/software-agencies', label: 'For Software Agencies', desc: 'Running SOW-based work in one workspace.' },
   ],
 }

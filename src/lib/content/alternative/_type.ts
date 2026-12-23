@@ -1,6 +1,14 @@
 import type { Faq, IconItem, PlainItem, RelatedLink, CompareLedger } from '@/lib/content/types'
 import type { CompetitorSource } from '@/lib/content/sources'
 
+/** One row of the at-a-glance table on the plural "X alternatives" pages. */
+export type AlternativeSummaryRow = {
+  tool: string
+  bestFor: string
+  startingPrice: string
+  freePlan: string
+}
+
 /**
  * One `/alternatives/<slug>` page — targets the "X alternative" query pattern.
  * Framed around why someone is looking to switch and how Clienter fits, with an
@@ -29,6 +37,9 @@ export type AlternativePageConfig = {
   h1: string
   h1Highlight: string
   subheading: string
+
+  /** Optional at-a-glance table under the hero, for listicle-intent pages. */
+  summaryTable?: { caption: string; rows: AlternativeSummaryRow[] }
 
   intro: { heading: string; body: string[] }
 

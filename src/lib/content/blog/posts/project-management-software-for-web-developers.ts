@@ -2,10 +2,10 @@ import type { BlogPost } from '../_type'
 
 export const POST: BlogPost = {
   slug: 'project-management-software-for-web-developers',
-  title: 'Project Management Software for Web Development Freelancers (2026)',
+  title: 'Project Management Software for Web Development Freelancers',
   metaTitle: 'Project Management Software for Web Dev Freelancers',
   description:
-    'Why generic project tools fail freelance web developers, what a website project actually needs tracked, and how the main options — Linear, Notion, Trello, ClickUp, Clienter — compare for client work.',
+    'What a website project needs tracked, where generic tools fall short for freelance developers, and how Linear, Notion, Trello and ClickUp compare.',
   date: '2026-11-22',
   author: 'Talagana Rajesh',
   category: 'Web & software projects',
@@ -86,5 +86,7 @@ export const POST: BlogPost = {
     { href: '/features/project-management', label: 'Project Management', desc: 'Boards, stages, launch checklists and deadlines.' },
     { href: '/blog/how-to-manage-multiple-website-projects', label: 'Managing multiple website projects', desc: 'Running four builds without dropping one.' },
     { href: '/blog/website-launch-checklist', label: 'Website launch checklist', desc: 'The go-live steps worth running every time.' },
+    { href: '/crm-for-web-development-agency', label: 'CRM for web development agencies', desc: 'When you also need the lead and client side.' },
+    { href: '/for/app-development-agencies', label: 'For App Development Agencies', desc: 'When you ship apps as well as sites.' },
   ],
 }

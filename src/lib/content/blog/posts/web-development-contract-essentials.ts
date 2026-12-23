@@ -5,7 +5,7 @@ export const POST: BlogPost = {
   title: 'What Every Web Development Contract Should Contain',
   metaTitle: 'Web Development Contract Essentials',
   description:
-    'The clauses that protect a website project — scope and exclusions, revisions, content deadlines, payment and late terms, IP and ownership, warranty, termination and the hold clause most contracts omit.',
+    'The clauses that protect a website project: scope, exclusions, revisions, content deadlines, payment terms, IP, warranty, termination and holds.',
   date: '2026-11-22',
   author: 'Talagana Rajesh',
   category: 'Web & software projects',
@@ -90,6 +90,8 @@ export const POST: BlogPost = {
     { href: '/blog/how-to-write-a-proposal-that-wins', label: 'How to write a proposal that wins', desc: 'The document the contract follows.' },
     { href: '/blog/how-to-prevent-scope-creep', label: 'How to prevent scope creep', desc: 'Using the scope clause in practice.' },
     { href: '/blog/website-project-milestone-payments', label: 'Milestone payments', desc: 'Structuring the payment clause.' },
-    { href: '/templates', label: 'Free templates', desc: 'Proposal and invoice templates to start from.' },
+    { href: '/templates/freelance-contract-template', label: 'Contract template for web projects', desc: 'These clauses, ready to copy and adapt.' },
+    { href: '/blog/website-warranty-period', label: 'Website warranty period', desc: 'How long to guarantee the work, with a clause.' },
+    { href: '/templates/nda-template-freelancers', label: 'NDA template', desc: 'When a client shares confidential plans.' },
   ],
 }

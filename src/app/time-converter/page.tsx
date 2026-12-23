@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useEffect, useCallback, useRef, useMemo } from 'react'
+import { useState, useEffect, useCallback, useId, useRef, useMemo } from 'react'
 import { ArrowLeftRight, Globe, ChevronDown, RotateCcw, Search, Star } from 'lucide-react'
 import { SiteHeader } from '@/components/marketing/SiteHeader'
 
@@ -486,6 +486,7 @@ function TimePanel({
   onZoneChange: (tz: string) => void
   onTimeChange: (value: string) => void
 }) {
+  const inputId = useId()
   const [query, setQuery] = useState('')
   const searchRef = useRef<HTMLInputElement>(null)
 
@@ -598,10 +599,11 @@ function TimePanel({
 
       {/* Edit input */}
       <div className="mt-3">
-        <label className="mb-1 block text-xs font-semibold text-lp-muted">
+        <label htmlFor={inputId} className="mb-1 block text-xs font-semibold text-lp-muted">
           Edit time
         </label>
         <input
+          id={inputId}
           type="datetime-local"
           value={inputVal}
           onChange={(e) => onTimeChange(e.target.value)}

@@ -14,7 +14,7 @@ export const WORDPRESS_DEVELOPERS: AudiencePageConfig = {
   audience: 'WordPress developers',
   metaTitle: 'CRM & Project Software for WordPress Developers',
   metaDescription:
-    'Run WordPress builds, care plans and clients in one place — pipeline, project boards, launch checklists, maintenance retainers, invoices and a client portal. Free to start.',
+    'Run WordPress builds and care plans in one place: project boards, launch checklists, maintenance retainers, invoices and a client portal. Start free.',
   keywords: [
     'CRM for WordPress developers',
     'WordPress agency management software',
@@ -27,7 +27,7 @@ export const WORDPRESS_DEVELOPERS: AudiencePageConfig = {
     'website maintenance retainer software',
     'WordPress project tracking',
   ],
-  ogTitle: 'CRM & Project Software for WordPress Developers — Clienter',
+  ogTitle: 'CRM and project software for WordPress developers',
   ogDescription:
     'Builds, care plans, hosting renewals and clients in one workspace — with launch checklists, recurring retainer invoices and a client portal.',
   breadcrumbLabel: 'For WordPress Developers',
@@ -108,7 +108,7 @@ export const WORDPRESS_DEVELOPERS: AudiencePageConfig = {
       { icon: FolderKanban, title: 'Build boards', desc: 'Design, build, content, QA and launch stages for every site, with blockers made visible.' },
       { icon: ListChecks, title: 'Reusable launch checklists', desc: 'The same go-live steps every time, so nothing gets missed in production at 11pm.' },
       { icon: RefreshCw, title: 'Care-plan retainers', desc: 'Recurring monthly or annual invoices that raise themselves on the renewal date.' },
-      { icon: ReceiptText, title: 'Deposit & balance invoicing', desc: 'GST-ready invoices tied to milestones, with outstanding amounts visible per client.' },
+      { icon: ReceiptText, title: 'Deposit & balance invoicing', desc: 'Invoices tied to milestones, with outstanding amounts visible per client.' },
       { icon: ShieldCheck, title: 'Client portal', desc: 'A branded space where clients see progress, send content and read invoices without emailing you.' },
     ],
   },
@@ -133,15 +133,15 @@ export const WORDPRESS_DEVELOPERS: AudiencePageConfig = {
   pricing: {
     heading: 'Free while you’re small, cheap when you’re not',
     body: [
-      'The Free plan covers 3 clients and 5 projects with the whole product — pipeline, proposals, launch checklists, invoicing and the client portal. Nothing is paywalled behind a tier; only the usage limits move. It’s free forever, and no card is needed to start.',
-      'A working WordPress freelancer usually fits Pro at $19/month (₹399 in India): up to 20 clients, 40 projects, 5 team members, and a branded portal for every client. A studio running many builds alongside twenty care plans takes Ultra at $39/month (₹799 in India) for unlimited clients, projects and team members. Since there’s no per-seat pricing, bringing in a second developer doesn’t change the bill.',
+      'The Free plan covers the pipeline, proposals, launch checklists, invoicing and a client portal for one client. It’s free forever, and no card is needed to start. The core tools are on every plan, including Free. Paid plans raise the limits and add automation.',
+      'A working WordPress freelancer usually fits Pro at $19/month (₹399 in India), with higher limits and a branded portal for every client. A studio running many builds alongside its care plans takes Ultra at $39/month (₹799 in India) for unlimited clients, projects and team members. There’s no per-seat pricing.',
     ],
   },
   faqHeading: 'WordPress developer FAQs',
   faqs: [
     {
       q: 'What’s the best CRM for a WordPress developer?',
-      a: 'The useful one is whichever holds builds and care plans in the same place as clients and invoices. A sales CRM stops at contacts; a project tool ignores the money. Clienter covers the whole arc — pipeline, project boards with launch checklists, milestone invoicing, recurring care-plan retainers, and a client portal — and is free to start with 3 clients and 5 projects.',
+      a: 'The useful one is whichever holds builds and care plans in the same place as clients and invoices. A sales CRM stops at contacts; a project tool ignores the money. Clienter covers the whole arc — pipeline, project boards with launch checklists, milestone invoicing, recurring care-plan retainers, and a client portal — and is free to start.',
     },
     {
       q: 'Can I manage WordPress maintenance plans and recurring billing?',
@@ -165,6 +165,8 @@ export const WORDPRESS_DEVELOPERS: AudiencePageConfig = {
     { href: '/features/project-management', label: 'Project Management', desc: 'Boards, stages, launch checklists and deadlines.' },
     { href: '/blog/wordpress-maintenance-plan-pricing', label: 'WordPress Maintenance Plan Pricing', desc: 'What to charge for a care plan, and what to put in it.' },
     { href: '/for/web-developers', label: 'For Web Developers', desc: 'The same workspace for freelance developers of any stack.' },
+    { href: '/client-portal-for-web-design-clients', label: 'A portal for your website clients', desc: 'Progress, approvals and invoices in one login.' },
+    { href: '/compare/clienter-vs-jetpack-crm', label: 'Jetpack CRM or a hosted workspace?', desc: 'A plugin next to a separate workspace.' },
   ],
   ctaTitle: 'Put your builds and care plans in one place',
   ctaSubtitle: 'Create a free account and bring every WordPress client, project and renewal together today.',

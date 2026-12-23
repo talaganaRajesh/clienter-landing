@@ -1,5 +1,7 @@
 import { Users, FolderKanban, ReceiptText, Globe2, Wallet, Sparkles } from 'lucide-react'
 import type { AlternativePageConfig } from './_type'
+import { SUMMARY_ROWS } from './_summary'
+import { priceSentence } from '@/lib/pricing'
 import { SOURCES, VERIFIED_2026_10 } from '@/lib/content/sources'
 
 /**
@@ -20,9 +22,9 @@ export const HONEYBOOK_ALTERNATIVES: AlternativePageConfig = {
   path: '/alternatives/honeybook-alternatives',
   competitor: 'HoneyBook',
   tagline: 'Five real HoneyBook alternatives compared, with prices from their own pages.',
-  metaTitle: 'Best HoneyBook Alternatives in 2026 (5 Compared)',
+  metaTitle: 'HoneyBook Alternatives: 5 Compared, With Prices',
   metaDescription:
-    'Five real HoneyBook alternatives compared on price, team billing and tax — Clienter, Dubsado, Bonsai, Plutio and Moxie. Prices from their own pages.',
+    'HoneyBook alternatives for small web teams: five tools compared on price, free plan, team billing and projects, with links to each pricing page.',
   keywords: [
     'honeybook alternatives',
     'best honeybook alternatives',
@@ -30,7 +32,7 @@ export const HONEYBOOK_ALTERNATIVES: AlternativePageConfig = {
     'honeybook competitors',
     'honeybook alternative free',
   ],
-  ogTitle: 'The best HoneyBook alternatives in 2026',
+  ogTitle: 'The best HoneyBook alternatives',
   ogDescription:
     'Five genuine HoneyBook alternatives, compared on price, per-user billing, teams and tax — with every price read from the vendor’s own pricing page.',
   breadcrumbLabel: 'HoneyBook Alternatives',
@@ -38,12 +40,23 @@ export const HONEYBOOK_ALTERNATIVES: AlternativePageConfig = {
   h1: 'The best HoneyBook',
   h1Highlight: 'alternatives',
   subheading:
-    'HoneyBook is very good at what it does. People still leave it for three concrete reasons: there is no free plan, its built-in payments are designed for the US and Canada, and list pricing starts at $36 a month. Here are five real alternatives, with prices read from each company’s own pricing page on 4 October 2026.',
+    `People leave HoneyBook for three concrete reasons: there is no free plan, its built-in payments are designed for the US and Canada, and list pricing starts at $36 a month. Clienter has a free plan, and paid plans start at ${priceSentence('Pro')}. Here are five alternatives, with prices read from each company’s own pricing page on 4 October 2026.`,
+  summaryTable: {
+    caption: 'Five HoneyBook alternatives at a glance. Prices read on 4 October 2026.',
+    rows: [
+      SUMMARY_ROWS.clienter,
+      SUMMARY_ROWS.dubsado,
+      SUMMARY_ROWS.bonsai,
+      SUMMARY_ROWS.plutio,
+      SUMMARY_ROWS.moxie,
+    ],
+  },
   intro: {
     heading: 'Why people look for a HoneyBook alternative',
     body: [
       'HoneyBook is one of the best client-flow tools on the market for creatives. A branded enquiry form, a beautiful proposal, a contract signed in the same window, a deposit taken on the spot, and automations that move all of it along without you. If that is the job you need doing and you are in the US or Canada, HoneyBook is likely to stay the right answer, and this page is not going to pretend otherwise.',
       'The three reasons people go looking anyway are specific rather than vague. First, there is no free-forever plan: a trial, then a paid tier, which is uncomfortable if your income is lumpy. Second, the built-in payment processing — a large part of what the subscription buys — is designed for US and Canadian businesses, so if you bill from London, Sydney, Toronto’s neighbour or Bengaluru you may be paying for a feature you cannot fully use. Third, list pricing read on 4 October 2026 started at $36 a month and reached $129, which is a lot if you are using half the product.',
+      'If you build websites or software, look past the booking. You need stages for design, build and launch, a deposit and milestone invoices, and somewhere the client can see progress. That is the job Clienter was made for.',
       'What follows is five tools that genuinely overlap with HoneyBook, starting with ours because this is our site — but with the cases where each of the others is the better buy stated plainly. Every price was read from the vendor’s own pricing page on the date above, and every page is linked at the bottom so you can check it yourself.',
     ],
   },
@@ -76,7 +89,7 @@ export const HONEYBOOK_ALTERNATIVES: AlternativePageConfig = {
       {
         icon: Sparkles,
         title: 'A free plan, forever',
-        desc: 'The whole product for up to 3 clients and 5 projects, no card, no countdown. Upgrade only when you outgrow it.',
+        desc: 'The core tools, no card, no countdown. Upgrade only when you outgrow it.',
       },
       {
         icon: Wallet,
@@ -90,13 +103,13 @@ export const HONEYBOOK_ALTERNATIVES: AlternativePageConfig = {
       },
       {
         icon: Globe2,
-        title: 'About 30 currencies',
+        title: '38 currencies',
         desc: 'A different currency per client, a custom tax rate per line item, and GST-compliant invoices for India.',
       },
       {
         icon: ReceiptText,
         title: 'Invoices that chase themselves',
-        desc: 'Reminders, part-payments, proof-of-payment review and auto-invoiced retainers.',
+        desc: 'Part-payments and proof-of-payment review on every plan. Reminders and auto-invoiced retainers on Pro and Ultra.',
       },
       {
         icon: Users,
@@ -111,7 +124,7 @@ export const HONEYBOOK_ALTERNATIVES: AlternativePageConfig = {
     items: [
       {
         name: '1. Clienter — best if there are a few of you',
-        desc: 'Leads, AI-assisted quotes, e-signed contracts, projects, a branded portal, invoices in ~30 currencies, team payouts and payroll. Free forever, then $19 or $39 a month flat (₹399 / ₹799 in India), with five team members included on Pro. Honest limits: no payment processing — it tracks what clients owe and they pay you directly — no time tracking, and far fewer templates than HoneyBook. Choose it if you run several clients at once or have anyone working with you.',
+        desc: 'Leads, AI-assisted quotes, e-signed contracts, projects, a branded portal, invoices in 38 currencies, team payouts and payroll. Free forever, then $19 or $39 a month flat (₹399 / ₹799 in India), with five team members included on Pro. Honest limits: no payment processing — it tracks what clients owe and they pay you directly — no time tracking, and far fewer templates than HoneyBook. Choose it if you run several clients at once or have anyone working with you.',
       },
       {
         name: '2. Dubsado — best for deep, custom workflows',
@@ -166,11 +179,11 @@ export const HONEYBOOK_ALTERNATIVES: AlternativePageConfig = {
     },
     {
       q: 'Is there a free HoneyBook alternative?',
-      a: 'Of the five here, Clienter is the only one with a free-forever plan: the whole product for up to 3 clients and 5 projects, no card. Dubsado, Bonsai, Plutio and Moxie all offer free trials rather than free tiers, ranging from 7 to 14 days as listed on their own pages. If a genuinely free starting point matters, that narrows the list quickly.',
+      a: 'Of the five here, Clienter is the only one with a free-forever plan: the core tools, no card. Dubsado, Bonsai, Plutio and Moxie all offer free trials rather than free tiers, ranging from 7 to 14 days as listed on their own pages. If a genuinely free starting point matters, that narrows the list quickly.',
     },
     {
       q: 'Which HoneyBook alternative works outside the US?',
-      a: 'All five are usable outside the US, but what differs is money. HoneyBook’s built-in payment processing is designed for US and Canadian businesses, and Bonsai, Plutio and Moxie list prices only in US dollars. Clienter bills in USD through PayPal worldwide or INR through Razorpay in India, and invoices your clients in about 30 currencies with a different one per client. For Indian invoicing specifically, Clienter is the only one of the five that lists GST-compliant invoicing.',
+      a: 'All five are usable outside the US, but what differs is money. HoneyBook’s built-in payment processing is designed for US and Canadian businesses, and Bonsai, Plutio and Moxie list prices only in US dollars. Clienter bills in USD through PayPal worldwide or INR through Razorpay in India, and invoices your clients in 38 currencies with a different one per client. For Indian invoicing specifically, Clienter is the only one of the five that lists GST-compliant invoicing.',
     },
     {
       q: 'Which is cheapest?',

@@ -14,7 +14,7 @@ import { TEMPLATES } from '@/lib/content/templates'
 export const metadata: Metadata = buildMetadata({
   title: 'Free Templates for Freelancers — Contracts, Proposals & More',
   description:
-    'Free, copyable templates for freelancers and agencies: freelance contract, proposal, scope of work, NDA, invoice, quotation, onboarding, and retainer templates.',
+    'Free templates for website and software projects: contract, proposal, scope of work, change request, client sign-off, handover and retainer. Copy, no signup.',
   path: '/templates',
   keywords: ['freelance templates', 'freelance contract template', 'proposal template'],
 })
@@ -52,6 +52,12 @@ export default function TemplatesHubPage() {
 
       <Band tone="page" className="py-16 sm:py-24">
         <div className="mx-auto max-w-5xl">
+          <p className="mx-auto mb-12 max-w-3xl text-[17px] leading-[1.7] text-lp-copy">
+            They follow the order of a website or software project. Start with the proposal and the
+            scope of work, sign the contract before any design begins, and use the change request form
+            when the scope moves. At the end, the sign-off form records that the client approved the
+            build, and the handover document gives them everything they own.
+          </p>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {TEMPLATES.map((t, i) => (
               <Reveal key={t.slug} delay={(i % 3) * 60}>

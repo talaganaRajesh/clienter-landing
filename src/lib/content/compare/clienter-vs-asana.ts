@@ -5,9 +5,9 @@ export const CLIENTER_VS_ASANA: ComparePageConfig = {
   path: '/compare/clienter-vs-asana',
   competitor: 'Asana',
   competitorCategory: 'polished team task & project management',
-  metaTitle: 'Clienter vs Asana: a simple CRM for Freelancers (2026)',
+  metaTitle: 'Clienter vs Asana for Client Work',
   metaDescription:
-    'Clienter vs Asana for freelancers and small agencies — features, pricing in ₹, and who each is really built for. An honest, no-hype breakdown.',
+    'Clienter vs Asana for freelancers and small agencies who do client work: features, pricing, and who each tool is really built for. A plain comparison.',
   keywords: [
     'clienter vs asana',
     'asana alternative for freelancers',
@@ -72,7 +72,7 @@ export const CLIENTER_VS_ASANA: ComparePageConfig = {
     heading: 'Pricing: per-seat project tool vs one flat freelancer plan',
     body: [
       'Asana offers a free tier that works well for individuals and small teams, and its paid plans are priced per seat. That is fair for a growing team, but a solo freelancer pays for team-oriented capacity — and none of those seats add up to GST invoicing, payment collection, or a client portal, so those stay as separate tools and separate costs.',
-      'Clienter is priced for a client-services business rather than a software team: a Free plan forever (up to 3 clients and 5 projects, with the full pipeline, invoicing, and meetings), Pro at $19/month (₹399 in India) — up to 20 clients, 40 projects, 5 team members, and the branded portal for every client), and Ultra at $39/month (₹799 in India) for unlimited everything. One flat plan covers the whole client-services workflow.',
+      'Clienter is priced for a client-services business rather than a software team: a Free plan forever (the full pipeline, invoicing, and meetings included), Pro at $19/month (₹399 in India) with higher limits and the branded portal for every client, and Ultra at $39/month (₹799 in India) with unlimited clients, projects and team members. One flat plan covers the whole client-services workflow.',
       'The honest summary: if all you need is excellent task and project management for a team, Asana’s free tier is a great start — but you will still bolt on invoicing, payments, and a client portal. Clienter bundles that client-business stack into one low monthly price.',
     ],
   },

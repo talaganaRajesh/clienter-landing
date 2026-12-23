@@ -45,7 +45,7 @@ export const CLIENTER_VS_LINEAR: ComparePageConfig = {
     { feature: 'Branded client portal', clienter: 'Built in', other: 'Not available' },
     { feature: 'Issue & sprint tracking', clienter: 'Project boards & tasks, not a dev issue tracker', other: 'Excellent — issues, cycles, roadmaps' },
     { feature: 'Speed & keyboard UX', clienter: 'Clean and focused', other: 'Exceptional — fast, keyboard-first' },
-    { feature: 'Pricing model', clienter: 'Free plan with every feature; paid raises limits', other: 'Free tier for small teams; paid per user' },
+    { feature: 'Pricing model', clienter: 'Free plan with the core tools; paid raises limits and adds automation', other: 'Free tier for small teams; paid per user' },
     { feature: 'Best for', clienter: 'Running the client side of the business', other: 'Shipping software as a product team' },
   ],
   clienterPros: [
@@ -76,7 +76,7 @@ export const CLIENTER_VS_LINEAR: ComparePageConfig = {
     heading: 'Pricing: per-user tracker vs one free client workspace',
     body: [
       'Linear offers a free tier that works for a small team, with paid plans priced per user. For an engineering team that is a fair model — but it is priced to track issues, and the per-user cost adds up as the team grows. None of it covers the client-business side, so invoicing, a CRM, and a portal still live in other paid tools alongside it.',
-      'Clienter has a genuinely free plan that includes every feature — the pipeline, client records, invoicing, quotes, contracts, and the client portal. The paid plans do not unlock extra features; they only raise usage limits as you take on more clients and projects. So you can run the full client workflow for free and only pay when your volume grows.',
+      'The core tools are on every plan, including Free: the pipeline, client records, invoicing, quotes, contracts, and a client portal. Paid plans raise the limits and add automation, such as auto-invoiced retainers and invoice reminders. So you can run a client from enquiry to invoice for free and pay when you need more.',
       'The honest summary: Linear is money well spent if you are an engineering team that needs a great tracker. But it is not where the client business runs. Clienter puts that whole side — clients, invoices, a portal — in one workspace that starts free.',
     ],
   },
@@ -122,7 +122,7 @@ export const CLIENTER_VS_LINEAR: ComparePageConfig = {
     },
     {
       q: 'Is Clienter really free?',
-      a: 'Yes. Clienter has a free plan that includes every feature — the pipeline, client records, invoicing, quotes, contracts, and the client portal. The paid plans don’t unlock extra features; they only raise usage limits as you take on more clients and projects. No card is needed to start.',
+      a: 'Yes. The free plan includes the core tools: the pipeline, client records, invoicing, quotes, contracts, and a client portal. Paid plans raise the limits and add automation. No card is needed to start.',
     },
   ],
   related: [

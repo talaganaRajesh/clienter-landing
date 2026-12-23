@@ -90,5 +90,6 @@ export const POST: BlogPost = {
     { href: '/tools/gst-invoice-generator', label: 'GST Invoice Generator', desc: 'Build a correct GST invoice draft.' },
     { href: '/templates/invoice-template-india', label: 'Invoice Template (India)', desc: 'A free invoice layout to copy.' },
     { href: '/features/invoicing', label: 'Invoicing', desc: 'Automatic GST invoices in Clienter.' },
+    { href: '/compare/clienter-vs-refrens', label: 'Clienter vs Refrens', desc: 'An invoicing tool or a client workspace.' },
   ],
 }

@@ -14,9 +14,9 @@ import { TOOLS } from '@/lib/content/tools'
 export const metadata: Metadata = buildMetadata({
   title: 'Free Tools for Freelancers — Calculators & Generators',
   description:
-    'Free tools for freelancers and agencies in India: invoice and GST generators, a rate and GST calculator, TDS, retainer, and project cost tools. No signup.',
+    'Free tools for freelancers and agencies who build websites: rate, project cost and retainer calculators, plus invoice and contract generators. No signup.',
   path: '/tools',
-  keywords: ['free tools for freelancers', 'freelance calculators india', 'invoice generator'],
+  keywords: ['free tools for freelancers', 'freelance rate calculator', 'invoice generator'],
 })
 
 export default function ToolsHubPage() {

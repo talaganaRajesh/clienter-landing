@@ -17,52 +17,52 @@ export const MISC_DOCS: Record<string, DocPage> = {
         id: 'overview',
         heading: 'What Is the Clienter Marketplace?',
         level: 2,
-        content: 'The Clienter Marketplace is a public directory where agencies and freelancers can showcase their work, collect verified reviews, and attract new clients. Every Clienter account includes a free business profile that you can publish to the directory. Potential clients browse the marketplace to find trusted professionals, compare services, and reach out directly through your profile.',
-        callout: { type: 'info', text: 'The marketplace is available to all Clienter users. Free plan users get a basic profile; Pro and Ultra plans unlock enhanced profile features, priority placement, and detailed analytics.' }
+        content: 'The Clienter Marketplace is a public directory at clienter.co.in/agencies where agencies and freelancers show their work, collect reviews from real clients, and win new ones. Every Clienter account includes a business page. Visitors browse the marketplace, compare services, and send you an enquiry from your page.',
+        callout: { type: 'info', text: 'The marketplace is available to all Clienter users on every plan.' }
       },
       {
         id: 'key-features',
         heading: 'Key Marketplace Features',
         level: 2,
-        content: 'The marketplace brings together everything a potential client needs to evaluate and contact you. Your profile acts as a mini-website within the Clienter ecosystem, complete with service listings, portfolio highlights, and social proof from verified reviews.',
+        content: 'Your business page holds what a potential client needs to evaluate and contact you: services, portfolio, reviews, and an enquiry form.',
         steps: [
-          'Public business profile with your branding, services, and contact details',
-          'Portfolio section to showcase completed projects and case studies',
-          'Verified client reviews with trust scoring',
-          'Service category tags for discoverability',
-          'Direct inquiry form so prospects can reach you without leaving Clienter'
+          'Public business page with your branding, services, and contact details',
+          'Portfolio section for finished projects and case studies',
+          'Star ratings and written reviews from real client projects',
+          'Category and city pages that help people find you',
+          'Enquiry form that adds the person to your leads in Clienter'
         ]
       },
       {
         id: 'getting-started',
         heading: 'Getting Started with the Marketplace',
         level: 2,
-        content: 'To appear in the marketplace, you need to complete your business profile and toggle it to public. Navigate to your workspace settings in the Clienter app and select "Business Profile" to begin. Once your profile is at least 80% complete, you can publish it to the directory.',
+        content: 'Open your business page in the app and fill in the tabs: Profile, Services, Portfolio, Reviews, and Visibility & share. A checklist shows what is still missing. Pages with nothing on them sit at the end of the directory, so add your details first.',
         steps: [
-          'Log in to app.clienter.co.in and open your workspace settings',
-          'Select "Business Profile" from the sidebar',
-          'Fill in your business name, description, services, and portfolio items',
-          'Upload your logo and cover image',
-          'Toggle "Publish to Marketplace" to make your profile visible'
+          'Log in to app.clienter.co.in and open your business page',
+          'Add your logo, cover image, headline, and description',
+          'Choose what you do and add your city',
+          'List your services and add portfolio items',
+          'On the Visibility & share tab, check that "List me in the Clienter marketplace" is on'
         ],
-        callout: { type: 'tip', text: 'Complete profiles rank higher in the directory. Add at least three portfolio items and request reviews from existing clients to improve your placement.' }
+        callout: { type: 'tip', text: 'Complete pages rank higher in the directory. Add services and portfolio items, and ask past clients for reviews.' }
       },
       {
         id: 'visibility',
         heading: 'Profile Visibility & Controls',
         level: 2,
-        content: 'You have full control over what appears on your public profile. You can hide specific projects, choose which services to list, and pause your marketplace presence at any time without losing your data. Pausing your profile removes it from search results and the directory but preserves all your reviews and settings for when you republish.'
+        content: 'The Visibility & share tab controls what people see. You can switch off the marketplace listing and keep the page as a link you share yourself, show or hide your team, and show or hide the number of projects you have delivered on Clienter. Portfolio items can stay as drafts until you are ready to publish them. Turning the listing off does not delete anything.'
       }
     ],
     faqs: [
-      { q: 'Is the marketplace free to use?', a: 'Yes. Every Clienter account includes a free marketplace profile. Pro and Ultra plans add enhanced features like priority placement and analytics.' },
-      { q: 'Can clients book services directly from my profile?', a: 'Currently clients can send an inquiry through your profile. Direct booking and payment integration are on the roadmap.' },
-      { q: 'How do I remove my profile from the marketplace?', a: 'Go to Business Profile in your workspace settings and toggle off "Publish to Marketplace." Your profile data is preserved and can be republished anytime.' }
+      { q: 'Is the marketplace free to use?', a: 'Yes. Every Clienter account includes a business page and a marketplace listing.' },
+      { q: 'Can clients book services directly from my page?', a: 'No. They send an enquiry from your page, and it arrives as a lead in Clienter.' },
+      { q: 'How do I remove my page from the marketplace?', a: 'Open your business page in the app, go to the Visibility & share tab, and turn off "List me in the Clienter marketplace". Your page and reviews are kept, and you can turn it back on any time.' }
     ],
     relatedLinks: [
       { title: 'Your Public Business Profile', href: '/docs/marketplace/profile' },
       { title: 'Agency Directory', href: '/docs/marketplace/directory' },
-      { title: 'Reviews & Trust Scoring', href: '/docs/marketplace/reviews' },
+      { title: 'Client Reviews', href: '/docs/marketplace/reviews' },
       { title: 'Partner Program', href: '/docs/partner-program' }
     ]
   },
@@ -71,7 +71,7 @@ export const MISC_DOCS: Record<string, DocPage> = {
     slug: 'marketplace/profile',
     title: 'Your Public Business Profile',
     metaTitle: 'Public Business Profile — Clienter Marketplace',
-    metaDescription: 'Set up and customize your Clienter business profile. Add your services, portfolio, team info, and branding to attract new clients from the marketplace.',
+    metaDescription: 'Set up your Clienter business page. Add your services, portfolio, team and contact details, and choose whether it appears in the marketplace.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Marketplace', href: '/docs/marketplace' },
@@ -82,61 +82,53 @@ export const MISC_DOCS: Record<string, DocPage> = {
         id: 'profile-overview',
         heading: 'Your Business Profile',
         level: 2,
-        content: 'Your business profile is your public-facing page on the Clienter marketplace. It displays your agency or freelance brand, the services you offer, portfolio highlights, and reviews from past clients. Think of it as a verified landing page that lives inside a trusted ecosystem where potential clients are actively looking for professionals.'
+        content: 'Your business page is your public page on Clienter. It shows who you are, the services you offer, your portfolio, and reviews from past clients. You can share the link anywhere, and it also appears in the marketplace unless you turn the listing off.'
       },
       {
         id: 'setting-up',
         heading: 'Setting Up Your Profile',
         level: 2,
-        content: 'A complete profile significantly increases your chances of being discovered. The profile editor walks you through each section and shows a completion percentage so you know what is left to fill in.',
+        content: 'A complete page ranks higher in the marketplace. The editor shows a checklist of what is still missing.',
         steps: [
-          'Open workspace settings and navigate to "Business Profile"',
-          'Add your business name, tagline (up to 120 characters), and a detailed description',
-          'Upload a square logo (recommended 400×400px) and a cover image (1200×400px)',
-          'Select your primary and secondary service categories from the predefined list',
-          'Add your location, timezone, and languages you support',
-          'List your starting rates or pricing tiers if you want them visible'
+          'Open your business page in the app and go to the Profile tab',
+          'Write a short headline and a description of what you build and for whom',
+          'Upload your logo and a cover image',
+          'Choose what you do and add your city, state, and country',
+          'Add contact details, languages, and social links',
+          'On the Services tab, list each service with a price or price range if you want to show one'
         ],
-        callout: { type: 'tip', text: 'Write your tagline for humans, not search engines. A clear, specific tagline like "Shopify stores for DTC brands" outperforms generic ones like "Full-service digital agency."' }
+        callout: { type: 'tip', text: 'Write your headline for people, not search engines. A clear, specific line like "Shopify stores for D2C brands" says more than "Full-service digital agency".' }
       },
       {
         id: 'portfolio',
         heading: 'Adding Portfolio Items',
         level: 2,
-        content: 'The portfolio section lets you showcase completed projects with images, descriptions, and client testimonials. Each portfolio item can include up to six images, a project summary, the services delivered, and an optional link to the live project. You can reorder portfolio items by dragging them in the editor.',
+        content: 'The Portfolio tab holds your finished work. Each item can have a title, description, category, tags, up to 12 images, and a link to the live project. Link an item to a finished Clienter project and it is marked as a verified project. You can turn any item into a full case study, or keep it as a draft.',
         steps: [
-          'Click "Add Portfolio Item" in the profile editor',
-          'Enter the project title, client name (with permission), and a brief description',
-          'Upload project images — the first image becomes the thumbnail in the directory',
-          'Tag the services used in this project for category filtering',
-          'Optionally link to the live project URL'
+          'Open the Portfolio tab and add an item',
+          'Enter the project title and a short description',
+          'Name the client, or keep the client anonymous',
+          'Upload images and pick the cover',
+          'Add a link to the live project if there is one',
+          'Publish the item, and feature your best work at the top'
         ]
       },
       {
         id: 'team-section',
         heading: 'Team & About Section',
         level: 2,
-        content: 'If you run an agency, the team section lets you introduce key members. Each team member entry includes a name, role, photo, and optional bio. For solo freelancers, this section can be used as an extended bio with your background, certifications, and areas of expertise.',
-        planBadge: 'Pro'
-      },
-      {
-        id: 'profile-analytics',
-        heading: 'Profile Analytics',
-        level: 2,
-        content: 'Track how your profile performs with built-in analytics. See how many people viewed your profile, clicked through to your portfolio items, and submitted inquiry forms. Analytics data is updated daily and available in your workspace dashboard under the Marketplace tab.',
-        planBadge: 'Ultra',
-        callout: { type: 'info', text: 'Profile analytics are available on the Ultra plan. Free and Pro users can see total profile views but not detailed engagement metrics.' }
+        content: 'The About text on the Profile tab is where you introduce yourself. If you run an agency, turn on "Show my team" under Visibility & share to list the names, roles, and photos of your active teammates. Their email, phone, and pay are never shown.'
       }
     ],
     faqs: [
-      { q: 'Can I use my own domain for the profile?', a: 'Not currently. Your profile lives at a Clienter URL. You can link to it from your own website.' },
-      { q: 'How many portfolio items can I add?', a: 'Free plan allows up to 3 portfolio items. Pro allows 10, and Ultra is unlimited.' },
-      { q: 'Can I hide my pricing from the profile?', a: 'Yes. Pricing display is optional. You can choose to show starting rates, custom pricing tiers, or hide pricing entirely.' }
+      { q: 'Can I use my own domain for the profile?', a: 'Yes, on the Ultra plan. The Clienter team sets it up with you. Ask from the Visibility & share tab. On other plans your page has a Clienter address.' },
+      { q: 'How many portfolio items can I add?', a: 'A page can hold up to 60 portfolio items on any plan.' },
+      { q: 'Can I hide my pricing from the profile?', a: 'Yes. Service prices and the "Projects from" amount are optional. Leave them blank and they are not shown.' }
     ],
     relatedLinks: [
       { title: 'Marketplace Overview', href: '/docs/marketplace' },
       { title: 'Agency Directory', href: '/docs/marketplace/directory' },
-      { title: 'Reviews & Trust Scoring', href: '/docs/marketplace/reviews' }
+      { title: 'Client Reviews', href: '/docs/marketplace/reviews' }
     ]
   },
 
@@ -144,7 +136,7 @@ export const MISC_DOCS: Record<string, DocPage> = {
     slug: 'marketplace/directory',
     title: 'The Agency Directory',
     metaTitle: 'Agency & Freelancer Directory — Clienter Marketplace',
-    metaDescription: 'Browse the Clienter agency directory to find verified freelancers and agencies by service, location, rating, and budget. Learn how directory ranking works.',
+    metaDescription: 'How the Clienter agency directory works: search by service, city, rating and budget, what affects your ranking, and what "verified" means.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Marketplace', href: '/docs/marketplace' },
@@ -155,59 +147,59 @@ export const MISC_DOCS: Record<string, DocPage> = {
         id: 'directory-overview',
         heading: 'How the Directory Works',
         level: 2,
-        content: 'The Clienter directory is a searchable, filterable listing of all published business profiles. Potential clients use it to find agencies and freelancers by service category, location, budget range, and rating. Every listing links to the full business profile where clients can review portfolios and submit inquiries.'
+        content: 'The directory at clienter.co.in/agencies lists the business pages of agencies and freelancers on Clienter. Visitors search it by service, place, budget, and rating. Every listing opens the full business page, where they can look at the work and send an enquiry.'
       },
       {
         id: 'search-filters',
         heading: 'Search & Filters',
         level: 2,
-        content: 'The directory supports both keyword search and structured filters. Clients can search by business name or service keyword, then narrow results using filters for service category, location or timezone, minimum rating, budget range, and team size. Filter combinations are saved in the URL so clients can bookmark specific searches.',
+        content: 'Visitors can search by name or keyword and narrow the results with filters. The filters are part of the page address, so a search can be bookmarked or shared.',
         steps: [
-          'Enter a keyword or service name in the search bar',
-          'Use the category dropdown to filter by service type (e.g., Web Development, Branding, SEO)',
-          'Set location or timezone filters if you need someone in a specific region',
-          'Adjust the budget slider to match your project range',
-          'Sort results by rating, relevance, or newest profiles'
+          'Type a business name or keyword in the search bar',
+          'Pick a category, such as web design or web development',
+          'Choose a city',
+          'Set a minimum rating, or show only businesses with reviews',
+          'Set a maximum budget'
         ]
       },
       {
         id: 'ranking',
         heading: 'Directory Ranking Factors',
         level: 2,
-        content: 'Listings are ranked by a combination of factors designed to surface the most relevant and trustworthy profiles. The algorithm considers profile completeness, review score and volume, response rate to inquiries, and recency of activity. There is no paid placement — rankings are entirely merit-based.',
-        callout: { type: 'info', text: 'Pro and Ultra profiles receive a small ranking boost as a benefit of their plan, but this does not override strong reviews or completeness from free profiles.' }
+        content: 'The order depends on how complete the page is, client reviews (rating and number), how many services and portfolio items it has, and how recently the page was updated. Pages with nothing filled in come last. There is no paid placement.',
+        callout: { type: 'info', text: 'Your plan does not affect your ranking.' }
       },
       {
         id: 'category-pages',
         heading: 'Category Pages',
         level: 2,
-        content: 'Each service category has its own landing page within the directory. These pages feature top-rated professionals in that category along with curated filters. If you tag your profile with the right service categories, you appear on the relevant category pages automatically.'
+        content: 'Each category has its own page in the directory, and so do category and city combinations. Set your category and city on the Profile tab and you appear on the matching pages.'
       },
       {
         id: 'claiming-profile',
-        heading: 'Verified & Claimed Profiles',
+        heading: 'What "Verified" Means',
         level: 2,
-        content: 'All directory listings are verified Clienter accounts. The "Verified" badge confirms that the business has completed identity verification and has at least one confirmed client project on the platform. This helps potential clients distinguish established professionals from newly created accounts.',
-        callout: { type: 'tip', text: 'To earn the Verified badge, complete your profile, verify your email and phone number, and deliver at least one project through Clienter.' }
+        content: 'Clienter marks work and reviews as verified, not businesses. A review is verified because only the client of a real project in Clienter can leave it. A portfolio item is verified when it is linked to a finished Clienter project. Reviews and portfolio items cannot be bought or boosted.',
+        callout: { type: 'tip', text: 'Link portfolio items to finished Clienter projects and ask those clients for a review. Both show up as verified on your page.' }
       }
     ],
     faqs: [
-      { q: 'How do I get listed in the directory?', a: 'Complete your business profile and toggle "Publish to Marketplace" in your workspace settings. Your profile appears in the directory within 24 hours.' },
-      { q: 'Can I pay for a higher directory ranking?', a: 'No. Directory rankings are based on profile quality, reviews, and activity. There is no paid placement.' },
-      { q: 'How often are directory listings updated?', a: 'Listings are refreshed daily. Changes to your profile appear within 24 hours.' }
+      { q: 'How do I get listed in the directory?', a: 'Your page is listed by default. Fill it in so it does not sit at the end, and check that "List me in the Clienter marketplace" is on under Visibility & share.' },
+      { q: 'Can I pay for a higher directory ranking?', a: 'No. There is no paid placement, and your plan makes no difference.' },
+      { q: 'Can visitors report a page?', a: 'Yes. Anyone can report a business page for spam, a fake business, offensive content, or impersonation. The Clienter team looks at the reports.' }
     ],
     relatedLinks: [
       { title: 'Your Public Business Profile', href: '/docs/marketplace/profile' },
-      { title: 'Reviews & Trust Scoring', href: '/docs/marketplace/reviews' },
+      { title: 'Client Reviews', href: '/docs/marketplace/reviews' },
       { title: 'Marketplace Overview', href: '/docs/marketplace' }
     ]
   },
 
   'marketplace/reviews': {
     slug: 'marketplace/reviews',
-    title: 'Reviews & Trust Scoring',
-    metaTitle: 'Client Reviews & Trust Score — Clienter Marketplace',
-    metaDescription: 'Learn how Clienter reviews and trust scores work. Verified reviews from real clients build your reputation and improve your marketplace ranking.',
+    title: 'Client Reviews',
+    metaTitle: 'Client Reviews: How They Work | Clienter Marketplace',
+    metaDescription: 'How client reviews work in Clienter: who can leave one, how to ask for it, where it appears, and how to reply in public.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Marketplace', href: '/docs/marketplace' },
@@ -218,46 +210,53 @@ export const MISC_DOCS: Record<string, DocPage> = {
         id: 'reviews-overview',
         heading: 'How Reviews Work',
         level: 2,
-        content: 'Clienter reviews are tied to real projects. When a project is marked as delivered and the client confirms completion, the client receives an invitation to leave a review. Reviews include a 1-5 star rating across multiple dimensions (communication, quality, timeliness, value) and an optional written testimonial. Because reviews are linked to verified projects, they carry more weight than reviews on open platforms.'
+        content: 'Reviews on Clienter come from real projects. The client leaves the review from inside their client portal, on their own project, so nobody else can post one. A review is a rating from 1 to 5 stars, an optional comment, and the reviewer\'s name.'
       },
       {
-        id: 'trust-score',
-        heading: 'Your Trust Score',
+        id: 'when-clients-can-review',
+        heading: 'When a Client Can Leave a Review',
         level: 2,
-        content: 'The trust score is a composite metric that combines your review ratings, response rate, project completion rate, and account verification status. It is displayed as a score out of 100 on your public profile and in directory listings. A higher trust score improves your directory ranking and signals reliability to potential clients.',
-        callout: { type: 'info', text: 'Trust scores are recalculated weekly. A single negative review will not drastically change your score if you have a strong history of positive reviews.' }
+        content: 'For a one-off project, the client can leave one review once you mark the project as Completed. It cannot be changed after it is sent. For a retainer, the client can leave a review at any time and update it later as the work goes on.',
+        callout: { type: 'info', text: 'The client needs access to the client portal, so turn the portal on for them first.' }
       },
       {
         id: 'requesting-reviews',
         heading: 'Requesting Reviews from Clients',
         level: 2,
-        content: 'After delivering a project, Clienter automatically sends a review request to your client. You can also manually request a review from the project settings page. Clients receive an email with a direct link to the review form. Review requests expire after 30 days, but you can resend them once.',
+        content: 'Clienter does not email the request for you. You send the client a link, and there is no expiry date on it.',
         steps: [
-          'Complete and deliver the project through Clienter',
-          'The client receives an automatic review invitation via email',
-          'Alternatively, go to the project page and click "Request Review"',
-          'The client fills out the rating form and submits their review',
-          'The review appears on your public profile within 24 hours'
-        ]
+          'Mark the project as Completed',
+          'Open the project and find the Reviews card',
+          'Copy the link, or send it by WhatsApp',
+          'The client opens the project in their portal, picks a rating, writes a comment if they want to, and submits',
+          'You get a notification, and the review appears on your page'
+        ],
+        callout: { type: 'tip', text: 'Ask soon after handover, while the work is fresh in the client\'s mind.' }
+      },
+      {
+        id: 'where-reviews-appear',
+        heading: 'Where Reviews Appear',
+        level: 2,
+        content: 'New reviews go live right away on your business page and your public reviews page. Your average rating and review count also appear in the marketplace, where they affect your ranking, and in the review badge on your website.'
       },
       {
         id: 'responding-to-reviews',
         heading: 'Responding to Reviews',
         level: 2,
-        content: 'You can post a public response to any review on your profile. Responses are visible to anyone viewing your profile and show that you engage with client feedback. Keep responses professional and constructive — they reflect on your brand just as much as the reviews themselves.'
+        content: 'You can reply publicly to any review from the Reviews tab of your business page. The reply appears under the review, and you can edit or remove it later. Keep replies short and professional, because future clients read them too.'
       },
       {
         id: 'review-moderation',
-        heading: 'Review Moderation & Disputes',
+        heading: 'Negative Reviews & Disputes',
         level: 2,
-        content: 'Clienter moderates reviews to prevent abuse. Reviews that contain spam, offensive language, or are clearly fraudulent are removed. If you believe a review is unfair or inaccurate, you can flag it for manual review by the Clienter team. Flagged reviews remain visible during the investigation but are marked as "Under Review."',
-        callout: { type: 'warning', text: 'Attempting to manipulate reviews — including paying for positive reviews or creating fake accounts to review yourself — violates the Clienter Terms of Service and may result in account suspension.' }
+        content: 'You cannot edit, hide, or delete a review. That is what makes the rating worth something to a future client. If a review is unfair, reply to it calmly with your side. If you think it breaks the rules, write to support@clienter.co.in.',
+        callout: { type: 'warning', text: 'Do not post fake reviews about your own business or pay for positive ones.' }
       }
     ],
     faqs: [
-      { q: 'Can I delete a negative review?', a: 'No. You cannot delete legitimate reviews. You can respond to them publicly or flag them for moderation if they violate review guidelines.' },
-      { q: 'Do reviews from free plan clients count?', a: 'Yes. All verified project reviews count equally regardless of the reviewer\'s plan.' },
-      { q: 'How is the trust score calculated?', a: 'The trust score combines review ratings (50%), response rate (20%), project completion rate (20%), and account verification status (10%).' }
+      { q: 'Can I delete a negative review?', a: 'No. You can reply to it publicly.' },
+      { q: 'Can a client change a review?', a: 'Only on a retainer project. A review of a one-off project is final once it is sent.' },
+      { q: 'Does it cost anything to collect reviews?', a: 'No. Reviews work on every plan. Your client needs portal access to leave one, and how many clients can have a portal depends on your plan.' }
     ],
     relatedLinks: [
       { title: 'Your Public Business Profile', href: '/docs/marketplace/profile' },
@@ -314,7 +313,7 @@ export const MISC_DOCS: Record<string, DocPage> = {
     faqs: [
       { q: 'Do I need a paid plan to refer others?', a: 'No. Any verified Clienter account can join the partner program and earn referral commissions.' },
       { q: 'What happens if my referral cancels their subscription?', a: 'Commissions stop when the referred user cancels. You keep all commissions earned up to that point.' },
-      { q: 'Is there a minimum payout threshold?', a: 'Yes. The minimum withdrawal amount is ₹500. Earnings below this threshold accumulate until the minimum is reached.' }
+      { q: 'Is there a minimum payout threshold?', a: 'Yes. The minimum withdrawal amount is ₹100. Earnings below this threshold accumulate until the minimum is reached.' }
     ],
     relatedLinks: [
       { title: 'How Referrals Work', href: '/docs/partner-program/how-it-works' },
@@ -360,7 +359,7 @@ export const MISC_DOCS: Record<string, DocPage> = {
         heading: 'Commission Timeline',
         level: 2,
         content: 'Commissions are earned on each successful billing cycle. For monthly subscribers, that means a commission every month. Commissions start on the referral\'s first paid invoice and continue for up to 12 consecutive billing cycles. If the referral pauses their subscription, the commission pause too but the 12-cycle clock continues.',
-        callout: { type: 'tip', text: 'Referring Ultra plan users is four times more rewarding — ₹160 per cycle versus ₹40 for Pro. Highlight Ultra features like encrypted vault and advanced analytics when promoting Clienter.' }
+        callout: { type: 'tip', text: 'Referring Ultra plan users is four times more rewarding — ₹160 per cycle versus ₹40 for Pro. Highlight Ultra features like team payroll and white-label branding when promoting Clienter.' }
       },
       {
         id: 'plan-changes',
@@ -387,7 +386,7 @@ export const MISC_DOCS: Record<string, DocPage> = {
     slug: 'partner-program/dashboard',
     title: 'Partner Dashboard',
     metaTitle: 'Partner Dashboard — Earnings & Withdrawals | Clienter',
-    metaDescription: 'Track your Clienter referral earnings, view active referrals, and withdraw commissions from the partner dashboard. Minimum withdrawal is ₹500.',
+    metaDescription: 'Track your Clienter referral earnings, view active referrals, and withdraw commissions from the partner dashboard. Minimum withdrawal is ₹100.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Partner Program', href: '/docs/partner-program' },
@@ -398,13 +397,13 @@ export const MISC_DOCS: Record<string, DocPage> = {
         id: 'dashboard-overview',
         heading: 'Partner Dashboard Overview',
         level: 2,
-        content: 'The partner dashboard is your central hub for tracking referral performance. Access it from Account Settings under "Partner Program." The dashboard shows your total earnings, pending commissions, active referrals, and withdrawal history at a glance.'
+        content: 'The partner dashboard is your central hub for tracking referral performance. Access it from Account Settings under "Partner Program." The dashboard shows your available balance, total earnings, referrals, and withdrawal history at a glance.'
       },
       {
         id: 'earnings-breakdown',
         heading: 'Earnings Breakdown',
         level: 2,
-        content: 'The earnings section shows three key metrics: total earned (all-time commissions credited to your account), pending (commissions from the current billing cycle not yet confirmed), and available balance (amount you can withdraw). Pending commissions are confirmed after the referral\'s payment clears, typically within 3-5 business days of their billing date.'
+        content: 'The dashboard shows what is available to withdraw and what you have earned so far. A commission is added when your referral\'s payment goes through. There is no holding period, so you can withdraw it as soon as your balance reaches the minimum shown on the page.'
       },
       {
         id: 'referral-list',
@@ -416,13 +415,13 @@ export const MISC_DOCS: Record<string, DocPage> = {
         id: 'withdrawals',
         heading: 'Withdrawing Earnings',
         level: 2,
-        content: 'You can withdraw your available balance once it reaches the minimum threshold of ₹500. Withdrawals are processed to your linked bank account via UPI or NEFT. Processing takes 3-7 business days depending on your bank.',
+        content: 'You can withdraw your available balance once it reaches the minimum of ₹100. Payouts are made by UPI or bank transfer to an Indian account. We send them by hand, usually within a week.',
         steps: [
-          'Open the Partner Dashboard and verify your available balance is at least ₹500',
+          'Open the Partner Dashboard and verify your available balance is at least ₹100',
           'Click "Withdraw" and enter the amount',
           'Confirm your linked bank account or UPI ID',
           'Submit the withdrawal request',
-          'Funds arrive in your account within 3-7 business days'
+          'We send the payout, usually within a week'
         ],
         callout: { type: 'info', text: 'You can link your bank account or UPI ID in Account Settings under "Payment Methods." Make sure the name on your bank account matches your Clienter account name.' }
       },
@@ -430,13 +429,13 @@ export const MISC_DOCS: Record<string, DocPage> = {
         id: 'tax-info',
         heading: 'Tax Information',
         level: 2,
-        content: 'Referral commissions are taxable income. Clienter does not deduct TDS on partner payouts below ₹15,000 in a financial year. For payouts exceeding ₹15,000 annually, TDS at the applicable rate is deducted unless you submit a valid lower-deduction certificate. You are responsible for reporting referral income in your tax filings.',
-        callout: { type: 'warning', text: 'Consult a tax professional for advice on reporting referral income. Clienter provides an annual earnings summary in April that you can use for filing.' }
+        content: 'Referral commissions are taxable income. TDS may be deducted under Section 194H once your payouts in a financial year pass the statutory threshold. You are responsible for reporting referral income in your tax filings.',
+        callout: { type: 'warning', text: 'Consult a tax professional for advice on reporting referral income.' }
       }
     ],
     faqs: [
-      { q: 'What is the minimum withdrawal amount?', a: '₹500. Earnings below this amount accumulate until the threshold is reached.' },
-      { q: 'How long do withdrawals take?', a: '3-7 business days after submitting the withdrawal request.' },
+      { q: 'What is the minimum withdrawal amount?', a: '₹100. Earnings below this amount accumulate until the threshold is reached.' },
+      { q: 'How long do withdrawals take?', a: 'Payouts are sent by hand, usually within a week of your request.' },
       { q: 'Can I withdraw to PayPal?', a: 'Currently withdrawals are supported via UPI and NEFT to Indian bank accounts. PayPal support for international partners is planned.' }
     ],
     relatedLinks: [
@@ -538,19 +537,19 @@ export const MISC_DOCS: Record<string, DocPage> = {
         id: 'data-handling',
         heading: 'How We Handle Your Data',
         level: 2,
-        content: 'Your workspace data is stored in Supabase infrastructure. We do not sell, share, or use your data for advertising. Access to production databases is restricted to essential operations and all access is logged. Backups are encrypted and retained according to our data retention policy.',
+        content: 'Your workspace data is stored in Supabase infrastructure. We do not sell your data or use it for advertising. Every workspace is separated from the others by access rules in the database.',
         callout: { type: 'info', text: 'Clienter operates on a zero-knowledge model for vault data. Encrypted content in the vault cannot be read by Clienter staff — only you and the people you explicitly share with can decrypt it.' }
       },
       {
         id: 'reporting-vulnerabilities',
         heading: 'Reporting Security Issues',
         level: 2,
-        content: 'If you discover a security vulnerability, please report it to support@clienter.co.in with the subject line "Security Report." We take all reports seriously and will respond within 48 hours. Do not publicly disclose vulnerabilities until we have had a chance to investigate and patch them.',
+        content: 'If you discover a security vulnerability, please report it to support@clienter.co.in with the subject line "Security Report." We take all reports seriously. Do not publicly disclose vulnerabilities until we have had a chance to investigate and patch them.',
         callout: { type: 'warning', text: 'Never include sensitive data like passwords or encryption keys in a bug report. Describe the vulnerability and how to reproduce it without including actual secrets.' }
       }
     ],
     faqs: [
-      { q: 'Is Clienter SOC 2 certified?', a: 'Not yet. We are working toward SOC 2 Type II certification. Our current security practices align with SOC 2 requirements.' },
+      { q: 'Is Clienter SOC 2 certified?', a: 'No. Clienter is not SOC 2 certified.' },
       { q: 'Where is my data stored?', a: 'Data is stored in Supabase-managed infrastructure. Vault data is encrypted end-to-end and cannot be read server-side.' },
       { q: 'Does Clienter have access to my passwords?', a: 'No. Passwords are hashed using bcrypt. We never store or have access to plaintext passwords.' }
     ],
@@ -565,8 +564,8 @@ export const MISC_DOCS: Record<string, DocPage> = {
   'security/encryption': {
     slug: 'security/encryption',
     title: 'End-to-End Encryption',
-    metaTitle: 'E2E Encryption — ECDH P-256 + AES-256-GCM | Clienter Security',
-    metaDescription: 'Clienter vault uses ECDH P-256 key exchange and AES-256-GCM encryption for zero-knowledge end-to-end encryption. Your sensitive data is encrypted before it leaves your browser.',
+    metaTitle: 'E2E Encryption: ECDH P-256 and AES-256-GCM',
+    metaDescription: 'Clienter\'s vault uses ECDH P-256 key exchange and AES-256-GCM encryption. Your secrets are encrypted before they leave your browser.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Security', href: '/docs/security' },
@@ -577,51 +576,51 @@ export const MISC_DOCS: Record<string, DocPage> = {
         id: 'encryption-overview',
         heading: 'How Vault Encryption Works',
         level: 2,
-        content: 'The Clienter vault uses end-to-end encryption to protect your most sensitive data — API keys, passwords, credentials, and confidential documents. Data is encrypted in your browser before it is sent to the server, and decrypted only in your browser when you access it. The server never sees plaintext vault content.',
-        callout: { type: 'info', text: 'This is a zero-knowledge architecture. Clienter cannot read your vault data, reset your encryption keys, or recover encrypted content. You are the sole custodian of your keys.' }
+        content: 'The Clienter vault uses end-to-end encryption to protect your most sensitive data — API keys, passwords, tokens, and other credentials. Data is encrypted in your browser before it is sent to the server, and decrypted only in your browser when you access it. The server never sees plaintext vault content.',
+        callout: { type: 'info', text: 'This is a zero-knowledge architecture. Clienter cannot read your vault data, reset your passphrase, or recover encrypted content. Your passphrase and recovery code are the only ways in.' }
       },
       {
         id: 'key-exchange',
         heading: 'ECDH P-256 Key Exchange',
         level: 2,
-        content: 'When you enable the vault, your browser generates an ECDH (Elliptic Curve Diffie-Hellman) key pair using the P-256 curve. The private key never leaves your device — only the public key is stored on the server. When sharing vault entries with team members, ECDH is used to derive a shared secret between your private key and the recipient\'s public key without either party revealing their private key.',
+        content: 'When you set up the vault, your browser generates an ECDH (Elliptic Curve Diffie-Hellman) key pair using the P-256 curve. The private key is encrypted in your browser with a key derived from your passphrase before it is stored, so the server only ever holds an encrypted copy it cannot open. ECDH is also used to give teammates access to a project\'s secrets without revealing anyone\'s private key.',
         steps: [
-          'Your browser generates an ECDH P-256 key pair (private + public)',
-          'The public key is stored server-side; the private key stays on your device',
-          'When sharing, ECDH derives a shared secret from your private key and the recipient\'s public key',
-          'The shared secret is used to encrypt/decrypt the data encryption key for that vault entry',
-          'Neither party\'s private key is ever transmitted'
+          'Your browser generates an ECDH P-256 key pair (private and public)',
+          'The public key is stored as is; the private key is encrypted with your passphrase before it is stored',
+          'When you give a teammate access, ECDH derives a shared secret for their public key',
+          'That secret is used to encrypt the data key they need',
+          'Your passphrase and unencrypted private key never leave your browser'
         ]
       },
       {
         id: 'aes-gcm',
         heading: 'AES-256-GCM Data Encryption',
         level: 2,
-        content: 'Each vault entry is encrypted with a unique AES-256-GCM data encryption key (DEK). AES-256-GCM provides both confidentiality and integrity — any tampering with the ciphertext is detected during decryption. A unique 96-bit initialization vector (IV) is generated for each encryption operation to ensure that identical plaintext produces different ciphertext.'
+        content: 'Secrets are encrypted with AES-256-GCM. AES-256-GCM provides both confidentiality and integrity, so any tampering with the ciphertext is detected during decryption. A unique 96-bit initialization vector (IV) is generated for each encryption operation to ensure that identical plaintext produces different ciphertext.'
       },
       {
         id: 'key-management',
         heading: 'Key Storage & Recovery',
         level: 2,
-        content: 'Your private key is stored in your browser\'s IndexedDB, protected by the Web Crypto API which prevents JavaScript from extracting the raw key material. If you clear your browser data or switch devices, you need to re-establish your encryption keys. We strongly recommend exporting your recovery key when you first set up the vault.',
-        callout: { type: 'warning', text: 'If you lose your private key and have not saved your recovery key, your encrypted vault data is permanently inaccessible. Clienter cannot recover it for you. Export and safely store your recovery key immediately after setup.' },
+        content: 'Your private key is protected by a passphrase that only you know. While the vault is unlocked, the key is held in the memory of your browser tab, and the vault locks again after 20 minutes without use. Because the encrypted key is stored with your account, you can unlock the vault on another device with your passphrase. When you set up the vault you also get a one-time recovery code.',
+        callout: { type: 'warning', text: 'If you forget your passphrase and have not saved your recovery code, your encrypted vault data is permanently inaccessible. Clienter cannot recover it for you. Save the recovery code as soon as you set up the vault.' },
         steps: [
-          'Open the vault settings page in app.clienter.co.in',
-          'Click "Export Recovery Key"',
-          'Save the recovery key file in a secure location (password manager, encrypted USB drive)',
-          'Do not store the recovery key in the vault itself or in unencrypted cloud storage'
+          'Open the secrets vault on a project and choose a passphrase you do not use anywhere else',
+          'Copy the recovery code shown at the end of setup',
+          'Save it in a secure location, such as a password manager',
+          'Do not store the recovery code in the vault itself'
         ]
       },
       {
         id: 'technical-specs',
         heading: 'Technical Specifications',
         level: 2,
-        content: 'The encryption implementation uses the Web Crypto API available in all modern browsers. Key exchange: ECDH with the NIST P-256 curve (also known as secp256r1). Data encryption: AES-256-GCM with 96-bit random IVs. Key derivation for the shared secret uses HKDF-SHA-256. All cryptographic operations run client-side in the browser — no encryption or decryption happens on the server.'
+        content: 'The encryption implementation uses the Web Crypto API available in all modern browsers. Key exchange: ECDH with the NIST P-256 curve (also known as secp256r1). Data encryption: AES-256-GCM with 96-bit random IVs. The passphrase key is derived with PBKDF2-SHA-256 (600,000 iterations), and shared secrets use HKDF-SHA-256. All cryptographic operations run client-side in the browser — no encryption or decryption happens on the server.'
       }
     ],
     faqs: [
       { q: 'Can Clienter staff read my vault data?', a: 'No. The vault uses zero-knowledge end-to-end encryption. Data is encrypted in your browser and only you (and people you share with) can decrypt it.' },
-      { q: 'What happens if I clear my browser data?', a: 'Your private key is stored in the browser. If you clear all site data, you need your recovery key to re-establish access to encrypted vault entries.' },
+      { q: 'What happens if I clear my browser data?', a: 'Nothing is lost. Your encrypted key is stored with your account, so you unlock the vault again with your passphrase.' },
       { q: 'Is the encryption open source?', a: 'The encryption uses standard Web Crypto API primitives (ECDH P-256, AES-256-GCM). The implementation follows well-documented cryptographic patterns.' }
     ],
     relatedLinks: [
@@ -629,14 +628,13 @@ export const MISC_DOCS: Record<string, DocPage> = {
       { title: 'Data Protection (DPDP)', href: '/docs/security/data-protection' },
       { title: 'Row Level Security', href: '/docs/security/rls' }
     ],
-    planBadge: 'Pro'
   },
 
   'security/data-protection': {
     slug: 'security/data-protection',
     title: 'DPDP Act 2023 Compliance',
     metaTitle: 'DPDP Act 2023 Compliance — Clienter Data Protection',
-    metaDescription: 'How Clienter complies with India\'s Digital Personal Data Protection Act 2023. Understand your data rights, consent management, and our data processing practices.',
+    metaDescription: 'How Clienter follows India\'s Digital Personal Data Protection Act 2023: your data rights, consent, data retention, and how to make a request.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Security', href: '/docs/security' },
@@ -667,7 +665,7 @@ export const MISC_DOCS: Record<string, DocPage> = {
         heading: 'Consent & Purpose Limitation',
         level: 2,
         content: 'Under the DPDP Act, we process your data based on consent you provide at signup and for legitimate purposes specified in our Privacy Policy. We use your data only for the purposes disclosed — providing the Clienter service, processing payments, sending transactional communications, and improving the product. We do not repurpose your data for unrelated activities.',
-        callout: { type: 'info', text: 'You can withdraw consent at any time by deleting your account. Withdrawal of consent triggers deletion of your personal data within 30 days, subject to legal retention requirements.' }
+        callout: { type: 'info', text: 'You can withdraw consent at any time. This stops future processing. If you delete your account, we delete or anonymize your data within 90 days, except records we must keep by law.' }
       },
       {
         id: 'your-rights',
@@ -686,13 +684,13 @@ export const MISC_DOCS: Record<string, DocPage> = {
         id: 'data-retention',
         heading: 'Data Retention & Deletion',
         level: 2,
-        content: 'We retain your personal data only as long as your account is active and for a reasonable period afterward for legal and business purposes (such as invoice records required under tax law). When you delete your account, personal data is purged within 30 days. Anonymized analytics data that cannot identify you may be retained indefinitely.',
-        callout: { type: 'tip', text: 'Before deleting your account, export your data from Account Settings. Once deletion is processed, your data cannot be recovered.' }
+        content: 'We keep your account and business records for as long as your account is open. After you delete it, we delete or irreversibly anonymize the data within 90 days, except records we are legally required to keep. Billing and tax records are kept for up to 8 years, because Indian tax and accounting law requires it. The Privacy Policy lists every category.',
+        callout: { type: 'tip', text: 'You can ask for a machine-readable copy of your data in Settings, under Account. Do this before you delete your account.' }
       }
     ],
     faqs: [
       { q: 'Does Clienter transfer data outside India?', a: 'Clienter uses Supabase for data storage. Data may be processed in regions where Supabase operates. We ensure adequate protection for any cross-border data transfers as required by the DPDP Act.' },
-      { q: 'How do I request my data?', a: 'Email support@clienter.co.in with the subject "Data Access Request" from your registered email address. We will respond within 30 days.' },
+      { q: 'How do I request my data?', a: 'Send a request from Settings, under Account, or email support@clienter.co.in from your registered email address. We acknowledge requests within 72 hours and aim to resolve them within 30 days. If a request will take longer, we tell you before then and explain why.' },
       { q: 'Who is the Data Protection Officer?', a: 'For data protection inquiries, contact support@clienter.co.in. Our team handles all DPDP-related requests.' }
     ],
     relatedLinks: [
@@ -706,7 +704,7 @@ export const MISC_DOCS: Record<string, DocPage> = {
     slug: 'security/rls',
     title: 'Data Isolation — Row Level Security',
     metaTitle: 'Row Level Security (RLS) — Clienter Data Isolation',
-    metaDescription: 'Clienter uses Supabase Row Level Security to ensure complete data isolation between workspaces. No user can access another workspace\'s data, even at the database level.',
+    metaDescription: 'Clienter uses Supabase Row Level Security to keep every workspace separate, so no user can read another workspace\'s data.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Security', href: '/docs/security' },
@@ -763,7 +761,7 @@ export const MISC_DOCS: Record<string, DocPage> = {
     slug: 'security/captcha',
     title: 'Login Protection — hCaptcha',
     metaTitle: 'hCaptcha Login Protection — Clienter Security',
-    metaDescription: 'Clienter uses hCaptcha to protect login and signup forms from automated attacks, credential stuffing, and bot abuse. Privacy-friendly CAPTCHA for secure authentication.',
+    metaDescription: 'Clienter uses hCaptcha to protect login and signup forms from bots, credential stuffing, and other automated attacks.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Security', href: '/docs/security' },
@@ -1114,13 +1112,13 @@ export const MISC_DOCS: Record<string, DocPage> = {
         id: 'automation',
         heading: 'Workflow Automation',
         level: 2,
-        content: 'Certain workflow steps can be automated to save time. Automatic welcome emails when a new client is onboarded, status notifications when project milestones are completed, and payment reminders for overdue invoices are all configurable in your workspace settings.',
+        content: 'Some follow-up can run on its own. On Pro and Ultra, Clienter emails a payment reminder on an invoice\'s due date and can generate the monthly invoice for a retainer.',
         planBadge: 'Pro'
       }
     ],
     faqs: [
       { q: 'Can I create custom workflows?', a: 'You can customize the built-in workflows by adding, removing, or reordering steps. Fully custom workflow creation from scratch is on the roadmap.' },
-      { q: 'Do workflows work on the free plan?', a: 'Basic workflows are available on all plans. Advanced automation and workflow customization require Pro or Ultra.' }
+      { q: 'Do workflows work on the free plan?', a: 'Yes. Workflows are available on all plans. Automatic invoice reminders and retainer auto-invoicing are on Pro and Ultra.' }
     ],
     relatedLinks: [
       { title: 'Client Onboarding', href: '/docs/agency-workflows/onboarding' },
@@ -1132,8 +1130,8 @@ export const MISC_DOCS: Record<string, DocPage> = {
   'agency-workflows/onboarding': {
     slug: 'agency-workflows/onboarding',
     title: 'Client Onboarding',
-    metaTitle: 'Client Onboarding Workflow — Discovery Form, Welcome Page & Share Page',
-    metaDescription: 'Onboard new clients professionally with Clienter. Use discovery forms to gather requirements, welcome pages to introduce your process, and share pages for deliverables.',
+    metaTitle: 'Client Onboarding Workflow for Agencies',
+    metaDescription: 'Onboard new clients with Clienter. Use discovery forms to gather requirements, welcome pages to explain your process, and share pages for deliverables.',
     breadcrumbs: [
       { label: 'Docs', href: '/docs' },
       { label: 'Agency Workflows', href: '/docs/agency-workflows' },
@@ -1172,7 +1170,6 @@ export const MISC_DOCS: Record<string, DocPage> = {
           'Include links to the discovery form, your calendar for scheduling calls, and your communication channels',
           'Share the welcome page link with your client via email or messaging'
         ],
-        planBadge: 'Pro'
       },
       {
         id: 'share-page',
@@ -1183,17 +1180,16 @@ export const MISC_DOCS: Record<string, DocPage> = {
       },
       {
         id: 'onboarding-automation',
-        heading: 'Automating Onboarding',
+        heading: 'Standardising Onboarding',
         level: 2,
-        content: 'On Pro and Ultra plans, you can automate parts of the onboarding flow. When you create a new client, Clienter can automatically send a welcome email with the discovery form link, create the welcome page from a template, and set up the share page. This turns a multi-step manual process into a one-click action.',
-        planBadge: 'Pro',
-        callout: { type: 'tip', text: 'Set up your onboarding automation once and every new client gets a consistent, professional experience. Go to Workflows and enable "Auto-onboarding" to get started.' }
+        content: 'Keep a standard set of onboarding steps so every new client gets the same start: send the discovery form, share the welcome page, and invite them to the client portal.',
+        callout: { type: 'tip', text: 'Write your onboarding steps down once and reuse them, so every new client gets a consistent, professional experience.' }
       }
     ],
     faqs: [
       { q: 'Do clients need a Clienter account to fill out the discovery form?', a: 'No. The discovery form is a public link that anyone can fill out without an account.' },
-      { q: 'Can I customize the welcome page branding?', a: 'Yes. Welcome pages use your workspace branding (logo, colors, fonts). Pro and Ultra plans allow full design customization.' },
-      { q: 'How many discovery form templates can I create?', a: 'Free plan allows one template. Pro allows five templates. Ultra allows unlimited templates.' }
+      { q: 'Can I customize the welcome page branding?', a: 'Yes. Welcome pages use your workspace branding.' },
+      { q: 'How many discovery form templates can I create?', a: 'There is no plan-based limit on discovery form templates.' }
     ],
     relatedLinks: [
       { title: 'Agency Workflows Overview', href: '/docs/agency-workflows' },
@@ -1253,7 +1249,6 @@ export const MISC_DOCS: Record<string, DocPage> = {
           'Publish the handoff package to the client\'s share page',
           'Mark the project as delivered'
         ],
-        planBadge: 'Pro',
         callout: { type: 'tip', text: 'Include a brief maintenance guide or FAQ in your handoff package. Clients appreciate knowing how to manage what you have built for them.' }
       },
       {
@@ -1266,13 +1261,13 @@ export const MISC_DOCS: Record<string, DocPage> = {
     faqs: [
       { q: 'Can clients request revisions through Clienter?', a: 'Yes. When reviewing a deliverable, clients can leave comments requesting changes. The deliverable status updates to "Revision Requested" and you are notified.' },
       { q: 'Are handoff packages downloadable?', a: 'Yes. Clients can download the entire handoff package as a ZIP file from the share page.' },
-      { q: 'What happens to project files after delivery?', a: 'Files remain in your workspace indefinitely. You can archive completed projects to keep your workspace organized without losing data.' }
+      { q: 'What happens to project files after delivery?', a: 'Files remain in your workspace indefinitely. Mark finished projects as completed to keep your workspace organized without losing data.' }
     ],
     relatedLinks: [
       { title: 'Agency Workflows Overview', href: '/docs/agency-workflows' },
       { title: 'Client Onboarding', href: '/docs/agency-workflows/onboarding' },
       { title: 'Case Studies', href: '/docs/agency-workflows/case-studies' },
-      { title: 'Reviews & Trust Scoring', href: '/docs/marketplace/reviews' }
+      { title: 'Client Reviews', href: '/docs/marketplace/reviews' }
     ]
   },
 
@@ -1291,56 +1286,56 @@ export const MISC_DOCS: Record<string, DocPage> = {
         id: 'case-studies-overview',
         heading: 'From Projects to Portfolio',
         level: 2,
-        content: 'Every completed project is an opportunity to build your portfolio. Clienter makes it easy to turn delivered projects into case studies that showcase your skills, process, and results. Case studies appear on your marketplace profile and can be shared independently via a direct link. They serve as powerful social proof when potential clients are evaluating your services.'
+        content: 'Every finished project can become a portfolio piece. In Clienter, a case study is a portfolio item with more depth: the problem, your solution, and the results. It appears on your business page and has its own link that you can send to a prospect.'
       },
       {
         id: 'creating-case-study',
         heading: 'Creating a Case Study',
         level: 2,
-        content: 'You can create a case study from any completed project. Clienter pre-fills the case study template with project details from your workspace — services delivered, timeline, deliverables, and client information (with their permission). You then add the narrative: the challenge, your approach, and the results.',
+        content: 'Case studies are written in the Portfolio tab of your business page.',
         steps: [
-          'Open a completed project and click "Create Case Study"',
-          'Review the pre-filled project details and adjust as needed',
-          'Write the Challenge section: what problem the client came to you with',
-          'Write the Approach section: how you tackled the project and what tools/methods you used',
-          'Write the Results section: measurable outcomes and client satisfaction',
-          'Add images, screenshots, or before/after comparisons',
-          'Request client approval if you are using their name or brand'
+          'Open your business page and go to the Portfolio tab',
+          'Add an item, and link it to a finished Clienter project if there is one',
+          'Add a title, a short description, and images',
+          'Open "Make it a case study"',
+          'Write the problem and your solution',
+          'Add results as short headline numbers',
+          'Fill in the services, tech stack, and project duration',
+          'Add a client testimonial, and a PDF version if you have one'
         ],
-        callout: { type: 'tip', text: 'The best case studies include specific, measurable results. "Increased organic traffic by 140% in 6 months" is more compelling than "improved SEO performance."' }
+        callout: { type: 'tip', text: 'Specific results are the most convincing. "Page load time cut from 6 seconds to 2" says more than "improved performance".' }
       },
       {
         id: 'client-permission',
         heading: 'Client Permission & Privacy',
         level: 2,
-        content: 'Before publishing a case study that names your client or shows their proprietary work, you should obtain their permission. Clienter includes a built-in permission request that you can send to the client via email. The client can approve, request modifications, or decline. You can also create anonymous case studies that describe the project without naming the client.',
-        callout: { type: 'warning', text: 'Never publish a case study with client-identifying information without their explicit permission. Use the built-in permission request flow to get documented approval.' }
+        content: 'Ask your client before you publish work that names them or shows something private. Clienter does not send this request for you, so get a yes in writing by email or message. If they prefer not to be named, tick "Keep the client anonymous" on the item.',
+        callout: { type: 'warning', text: 'Never publish a case study with client-identifying information without the client\'s permission.' }
       },
       {
         id: 'publishing',
         heading: 'Publishing & Sharing',
         level: 2,
-        content: 'Published case studies appear on your marketplace profile under the Portfolio section. Each case study also gets its own shareable URL that you can use in proposals, emails, or social media. You can feature up to three case studies at the top of your profile — choose the ones most relevant to the clients you want to attract.',
+        content: 'A portfolio item can be a draft or published. Drafts are never shown to the public. A published case study appears on your business page and has its own page you can link to from proposals, emails, or social media.',
         steps: [
-          'Review the case study preview to see how it will appear on your profile',
-          'Click "Publish" to make it live on your marketplace profile',
-          'Copy the direct link to share it in proposals or on social media',
-          'Optionally feature it on your profile by clicking the star icon',
-          'Update the case study anytime — changes go live immediately'
+          'Check the text and images',
+          'Publish the item',
+          'Copy the link to share it',
+          'Tick "Feature this" to put it at the top of your portfolio',
+          'Edit it any time after that'
         ]
       },
       {
-        id: 'case-study-templates',
-        heading: 'Case Study Templates',
+        id: 'what-to-write',
+        heading: 'What to Write',
         level: 2,
-        content: 'Clienter provides case study templates tailored to different service types — web development, branding, marketing campaigns, and more. Templates include suggested sections and prompts to help you write compelling narratives. You can also create your own templates that match your agency\'s style.',
-        planBadge: 'Pro'
+        content: 'Keep it short. Say what the client was struggling with, what you built and why, and what changed afterwards. Two or three results with numbers are enough. Good images of the finished site or app do the rest.'
       }
     ],
     faqs: [
-      { q: 'How many case studies can I publish?', a: 'Free plan allows up to 3 case studies. Pro allows 10. Ultra allows unlimited case studies.' },
-      { q: 'Can I create a case study from a project I did outside Clienter?', a: 'Yes. You can create a case study from scratch without linking it to a Clienter project. Manually enter the project details and upload your own images.' },
-      { q: 'Do case studies help with marketplace ranking?', a: 'Yes. Profiles with published case studies rank higher in the directory because they demonstrate real work and results.' }
+      { q: 'How many case studies can I publish?', a: 'Case studies are part of your portfolio, which can hold up to 60 items on any plan.' },
+      { q: 'Can I create a case study from a project I did outside Clienter?', a: 'Yes. Add it without linking a project. Only items linked to a finished Clienter project are marked as verified.' },
+      { q: 'Do case studies help with marketplace ranking?', a: 'Yes. The number of services and portfolio items on your page is one of the things that affects ranking.' }
     ],
     relatedLinks: [
       { title: 'Agency Workflows Overview', href: '/docs/agency-workflows' },

@@ -23,7 +23,7 @@ import { breadcrumbSchema, pricingProductSchema, faqSchema } from '@/lib/structu
 export const metadata: Metadata = pageMetadata({
   title: 'Pricing — Free Forever, Pro from $19/mo',
   description:
-    'Clienter pricing: a free forever plan, Pro from $19/month and Ultra from $39/month (₹399 and ₹799 in India). Every plan includes the whole product.',
+    'Clienter pricing: a free forever plan, Pro from $19/month and Ultra from $39/month (₹399 and ₹799 in India). Core tools on every plan, no card to start.',
   path: '/pricing',
   keywords: [
     'Clienter pricing',
@@ -65,7 +65,7 @@ const PLANS: Plan[] = [
   {
     name: 'Free',
     tagline: 'For getting started',
-    bestFor: 'Best for your first few clients — the whole app, smaller numbers.',
+    bestFor: 'Best for your first few clients — the core tools, smaller numbers.',
     limits: [
       { value: '3', label: 'clients' },
       { value: '5', label: 'projects' },
@@ -78,9 +78,9 @@ const PLANS: Plan[] = [
     features: [
       'Client portal for 1 client — your name and logo',
       'Google Calendar & Meet sync',
-      'Invoices, payments & quotations in ~30 currencies',
+      'Invoices, payments & quotations in 38 currencies',
       'Leads pipeline, documents & e-signatures',
-      'Meetings, reminders & task boards',
+      'Meetings, task boards & lead follow-up reminders',
       'Community support',
     ],
     cta: 'Start free',
@@ -103,7 +103,8 @@ const PLANS: Plan[] = [
       'Client portal for every client',
       'No “Powered by Clienter” mark on your portal',
       'Auto-invoicing for monthly retainers',
-      'Automatic lead follow-up reminders',
+      'Automatic invoice payment reminders to clients',
+      'Lead integrations: Meta, Google Ads, IndiaMART & WhatsApp',
       '25 AI-written quotes & contracts a month',
       'Email support',
     ],
@@ -127,7 +128,6 @@ const PLANS: Plan[] = [
       'Team payroll — monthly salaries & payslips',
       'White label — your brand colour and logo across the app',
       'Client portal on your own domain — we set it up for you',
-      'Lead integrations: Meta, Google Ads, IndiaMART & webhooks (region-dependent)',
       '100 AI-written quotes & contracts a month',
       'Priority support',
     ],
@@ -139,7 +139,7 @@ const PLANS: Plan[] = [
 /**
  * The floor under all three plans. Stated once, loudly, because the single most
  * useful thing a visitor can learn here is that Free is not a crippled trial —
- * the only paid-only features are the six listed on the Pro and Ultra cards.
+ * the only paid-only features are the ones listed on the Pro and Ultra cards.
  */
 const EVERY_PLAN: string[] = [
   'Clients, projects & task boards',
@@ -161,7 +161,7 @@ const GUARANTEES: { icon: LucideIcon; label: string }[] = [
   { icon: CreditCard, label: 'No credit card to start' },
   { icon: CalendarX, label: 'Cancel anytime' },
   { icon: Download, label: 'Export your data anytime' },
-  { icon: FileText, label: 'Invoices in ~30 currencies' },
+  { icon: FileText, label: 'Invoices in 38 currencies' },
 ]
 
 // Product-fact stats — no usage/traction claims, only truths about the app.
@@ -182,9 +182,10 @@ type CompareRow = {
 
 /**
  * Comparison matrix, grouped so a visitor can find the one line they care
- * about. Gating mirrors PLAN_FEATURES in the app: only auto-invoicing, lead
- * reminders and the unbranded portal (Pro+), plus payroll, white label and
- * lead integrations (Ultra), are paid-only. Everything else is on every plan.
+ * about. Gating mirrors PLAN_FEATURES in the app (last checked 2026-12-22):
+ * auto-invoicing, invoice reminders, lead integrations, the MCP connector and
+ * the unbranded portal are Pro and up; payroll, white label and the custom
+ * domain are Ultra. Everything else is on every plan.
  */
 const COMPARE_GROUPS: { group: string; rows: CompareRow[] }[] = [
   {
@@ -240,6 +241,13 @@ const COMPARE_GROUPS: { group: string; rows: CompareRow[] }[] = [
         pro: true,
         ultra: true,
       },
+      {
+        label: 'Automatic invoice payment reminders',
+        hint: 'Emails your client when an invoice is due',
+        free: false,
+        pro: true,
+        ultra: true,
+      },
       { label: 'Team payroll & payslips', free: false, pro: false, ultra: true },
     ],
   },
@@ -249,18 +257,12 @@ const COMPARE_GROUPS: { group: string; rows: CompareRow[] }[] = [
       { label: 'Lead pipeline, import & export', free: true, pro: true, ultra: true },
       { label: 'Meetings & meeting reminders', free: true, pro: true, ultra: true },
       { label: 'Google Calendar & Meet sync', free: true, pro: true, ultra: true },
-      {
-        label: 'Automatic lead follow-up reminders',
-        hint: 'Free stores the date; paid plans notify you',
-        free: false,
-        pro: true,
-        ultra: true,
-      },
+      { label: 'Automatic lead follow-up reminders', free: true, pro: true, ultra: true },
       {
         label: 'Lead integrations',
-        hint: 'Meta, Google Ads, IndiaMART & webhooks',
+        hint: 'Meta, Google Ads, IndiaMART, WhatsApp & webhooks',
         free: false,
-        pro: false,
+        pro: true,
         ultra: true,
       },
     ],
@@ -269,6 +271,13 @@ const COMPARE_GROUPS: { group: string; rows: CompareRow[] }[] = [
     group: 'Team & brand',
     rows: [
       { label: 'Teammate logins & permissions', free: true, pro: true, ultra: true },
+      {
+        label: 'Connect Claude, ChatGPT or Cursor',
+        hint: 'Your workspace as an MCP connector',
+        free: false,
+        pro: true,
+        ultra: true,
+      },
       {
         label: 'White label',
         hint: 'Your brand colour & logo across the whole app',
@@ -298,7 +307,7 @@ const COMPARE_GROUPS: { group: string; rows: CompareRow[] }[] = [
 const PRICING_FAQS = [
   {
     q: 'Is the Free plan really free?',
-    a: 'Yes — free forever, no credit card. It is the whole product, not a trial: up to 3 clients, 5 projects, 1 teammate and 20 active leads, plus the client portal for one client, Google Calendar sync, GST invoicing, documents and e-signatures, meetings, task boards and 3 AI-written quotes a month.',
+    a: 'Yes — free forever, no credit card. It is a permanent plan, not a trial: up to 3 clients, 5 projects, 1 teammate and 20 active leads, plus the client portal for one client, Google Calendar sync, GST invoicing, documents and e-signatures, meetings, task boards and 3 AI-written quotes a month.',
   },
   {
     q: 'What counts as an “active lead”?',
@@ -334,7 +343,7 @@ const PRICING_FAQS = [
   },
   {
     q: 'Does Clienter collect payments from my clients?',
-    a: 'No, and this is worth being clear about. Your clients pay you directly, by bank transfer, UPI, card or however you already work. Clienter issues the invoice, sends the reminders, lets you record the payment and review proof of payment, and keeps the running total of what each client owes. The money never passes through us, so there is no payment fee and no settlement delay.',
+    a: 'No, and this is worth being clear about. Your clients pay you directly, by bank transfer, UPI, card or however you already work. Clienter issues the invoice, can send payment reminders on Pro and Ultra, lets you record the payment and review proof of payment, and keeps the running total of what each client owes. The money never passes through us, so there is no payment fee and no settlement delay.',
   },
   {
     q: 'Can I change or cancel my plan anytime?',
@@ -342,7 +351,7 @@ const PRICING_FAQS = [
   },
   {
     q: 'Do you offer refunds?',
-    a: 'Plans are billed monthly rather than annually, so the most you are ever exposed to is one month. Cancelling stops all future charges, and we do not refund a charge that has already been taken. The Free plan exists so you can try the whole product before you pay anything. Full terms are in the Refund & Cancellation Policy.',
+    a: 'Plans are billed monthly rather than annually, so the most you are ever exposed to is one month. Cancelling stops all future charges, and we do not refund a charge that has already been taken. The Free plan exists so you can try Clienter properly before you pay anything. Full terms are in the Refund & Cancellation Policy.',
   },
 ]
 
@@ -446,7 +455,7 @@ export default function PricingPage() {
         eyebrow="Pricing"
         title="Simple, honest"
         highlight="pricing"
-        subtitle="Every plan includes the whole product — leads, clients, quotes, e-signed contracts, projects, invoicing and the client portal. Paid plans lift the limits and add automation. Billed in USD worldwide or INR in India, monthly, with no card to start."
+        subtitle="Clienter is client management software for people who build websites and software for clients. Start on the Free plan, or take Pro at $19 a month or Ultra at $39 (₹399 and ₹799 in India). Paid plans lift the limits and add automation, payroll and white label."
       />
 
       {/* Plan cards */}
@@ -520,11 +529,11 @@ export default function PricingPage() {
           <div className="overflow-hidden rounded-lp-card border border-lp-line bg-white shadow-lp-card">
             <div className="border-b border-lp-line bg-lp-tint px-6 py-5 text-center sm:px-8">
               <h2 className="font-display text-xl font-semibold tracking-tight text-lp-heading sm:text-2xl">
-                Every plan includes the whole product
+                Every plan includes the core product
               </h2>
               <p className="mx-auto mt-2 max-w-2xl text-sm text-lp-copy">
-                Free is not a stripped-down trial. You get the same tools on every plan — paid plans
-                raise the limits and add automation, payroll and white label.
+                Free is not a trial. These tools are on every plan. Paid plans raise the limits and
+                add automation, payroll and white label.
               </p>
             </div>
             <ul className="grid grid-cols-1 gap-x-8 gap-y-3.5 px-6 py-7 sm:grid-cols-2 sm:px-8 lg:grid-cols-3">
