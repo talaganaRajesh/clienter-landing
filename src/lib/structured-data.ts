@@ -243,27 +243,6 @@ export function articleSchema(opts: {
   }
 }
 
-/**
- * Product + plan offers for the pricing page. Plain Offers rather than an
- * AggregateOffer, which Google documents for one product sold by several
- * merchants, not for plan tiers. aggregateRating is deliberately omitted: we do
- * not fabricate ratings without real reviews.
- */
-export function pricingProductSchema() {
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'Product',
-    '@id': `${SITE_URL}/pricing#product`,
-    name: SITE_NAME,
-    description: SITE_DESCRIPTION,
-    brand: { '@type': 'Brand', name: SITE_NAME },
-    image: LOGO,
-    url: `${SITE_URL}/pricing`,
-    isRelatedTo: { '@id': APP_ID },
-    offers: planOffers(),
-  }
-}
-
 /** One glossary term, as a member of the Clienter glossary. */
 export function definedTermSchema(t: { term: string; definition: string; path: string }) {
   return {

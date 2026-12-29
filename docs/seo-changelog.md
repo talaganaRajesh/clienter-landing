@@ -1,5 +1,16 @@
 # SEO overhaul — changelog
 
+> **29 December 2026 — Merchant listings fix (`/pricing`).** Google Search Console flagged
+> `/pricing` as a Merchant listing missing `shippingDetails` and `hasMerchantReturnPolicy` (both
+> non-critical), first detected 12/26 — right after the 12/28 audit (c141f60) switched the plan
+> offers from `AggregateOffer` to plain `Offer`. A `Product` + `Offer` node makes Google parse the
+> page as a shopping listing, and those two fields have no truthful value for a SaaS subscription.
+> **Fix:** removed the dedicated `Product` node (`pricingProductSchema`) entirely. The root layout's
+> `SoftwareApplication` — the correct type — still carries the plan offers (USD + INR) on every page,
+> so pricing stays in the structured data. `/pricing` leaves both the Merchant listings and Product
+> snippets reports. Files: `src/app/pricing/page.tsx`, `src/lib/structured-data.ts`.
+> **After deploy + recrawl**, click *Validate Fix* on both GSC issues.
+
 > **22 December 2026 — claude-seo audit and fix pass.** Eight specialist audits (technical,
 > content, schema, speed, images and links, AI search, search intent, keyword clusters),
 > then fixes. Summary: **`docs/seo-audit-2026-12-22.md`**. Checked by building the site and

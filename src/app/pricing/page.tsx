@@ -18,7 +18,7 @@ import {
   PriceAmount,
   PriceNote,
 } from '@/components/marketing/BillingRegion'
-import { breadcrumbSchema, pricingProductSchema, faqSchema } from '@/lib/structured-data'
+import { breadcrumbSchema, faqSchema } from '@/lib/structured-data'
 
 export const metadata: Metadata = pageMetadata({
   title: 'Pricing — Free Forever, Pro from $19/mo',
@@ -438,11 +438,14 @@ export default function PricingPage() {
   return (
     <PageShell>
       <JsonLd
-        // softwareApplicationSchema() is NOT repeated here: the root layout
-        // already emits it on every page, and two copies of the same node made
-        // Rich Results Test report the product twice.
+        // No Product node here, and softwareApplicationSchema() is NOT repeated:
+        // the root layout already emits SoftwareApplication (with the plan
+        // offers) on every page. A dedicated Product + Offer node made Google
+        // treat /pricing as a Merchant listing and demand shippingDetails /
+        // hasMerchantReturnPolicy — fields that have no truthful value for a
+        // SaaS subscription. SoftwareApplication is the correct type and still
+        // carries the pricing.
         data={[
-          pricingProductSchema(),
           faqSchema(PRICING_FAQS),
           breadcrumbSchema([
             { name: 'Home', path: '/' },
